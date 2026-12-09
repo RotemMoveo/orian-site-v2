@@ -379,15 +379,15 @@ location.replace(f.replace(/\.html$/,'-en.html')+location.search+location.hash)}
      and not a stack written into that part's rule. */
   --ff:"Narkiss Block","Assistant",system-ui,Arial,sans-serif;
 
-  --fs-h1:clamp(48px,7.45vw,128px);        /* 107  at 1440 · 40.6 at 390 (the ≤1180/≤640 steps reset it) */
-  --fs-h2:clamp(28px,3.9vw,58px);         /* 56.2 at 1440 · 28   at 390 */
-  --fs-name:clamp(22px,2.25vw,34px);      /* 32.4 at 1440 · 22   at 390 */
+  --fs-h1:clamp(39.36px,6.11vw,104.96px);        /* 107  at 1440 · 40.6 at 390 (the ≤1180/≤640 steps reset it) */
+  --fs-h2:clamp(22.96px,3.2vw,47.56px);         /* 56.2 at 1440 · 28   at 390 */
+  --fs-name:clamp(19.8px,2.02vw,30.6px);      /* 32.4 at 1440 · 22   at 390 */
   --fs-lede:clamp(17.5px,1.46vw,23px);    /* 21.0 at 1440 · 17.5 at 390 */
   --fs-text:clamp(15px,1.11vw,17.5px);    /* 16.0 at 1440 · 15   at 390 */
   /* EVERY SECTION HEADING, ONE SIZE (2026-09-30, "שכל הכותרות של הסקשנים יהיו באותו
      הגודל מלבד ההירו"): the midpoint of the two it replaces - פתרונות' 3.9vw
      (too small) and the others' 7.4vw (too big). 81.4 at 1440. */
-  --fs-sec:clamp(30px,5.65vw,115px);
+  --fs-sec:clamp(24.6px,4.63vw,94.3px);
 
   /* ---- 4 · THE WEIGHTS, THE LEADING AND THE TRACKING.
      FOUR WEIGHTS, each one a role — which is what the page was already doing
@@ -6760,7 +6760,7 @@ h1 .rl::after{content:"";position:absolute;right:0;left:0;bottom:.02em;height:.0
   .pz-copy{grid-column:1 / span 2}
   /* two squares wide here, and line 1 wraps at the 7.45vw of 2026-09-30:
      the old size holds it on one line */
-  :root{--fs-h1:clamp(44px,6.2vw,108px)}
+  :root{--fs-h1:clamp(36.08px,5.08vw,88.56px)}
   .pz-card{grid-column:3}
 }
 @media(max-width:820px){
@@ -6778,7 +6778,7 @@ h1 .rl::after{content:"";position:absolute;right:0;left:0;bottom:.02em;height:.0
      הסקשנים, לפחות כפול"): every section title was on --fs-sec's 30px floor
      here, now 15.4vw = 60 at 390. The hero keeps its rule of standing ABOVE
      them, so it goes to 17.4vw = 68 at 390 (was 10.4vw / 40.6). */
-  :root{--fs-h1:clamp(54px,17.4vw,104px);--fs-sec:clamp(50px,15.4vw,92px)}
+  :root{--fs-h1:clamp(44.28px,14.27vw,85.28px);--fs-sec:clamp(41px,12.63vw,75.44px)}
 }
 /* THE FILM TAKES THE WHOLE FIRST SCREEN ON A PHONE (2026-10-07, "הירו - צריך
    להתפרס על חלק גדול יותר מהמסך"): the 2x3 puzzle used to fit 100svh, so the

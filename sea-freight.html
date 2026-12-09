@@ -379,15 +379,15 @@ location.replace(f.replace(/\.html$/,'-en.html')+location.search+location.hash)}
      and not a stack written into that part's rule. */
   --ff:"Google Sans","Open Sans","Narkiss Block",system-ui,Arial,sans-serif;
 
-  --fs-h1:clamp(48px,7.45vw,128px);        /* 107  at 1440 · 40.6 at 390 (the ≤1180/≤640 steps reset it) */
-  --fs-h2:clamp(28px,3.9vw,58px);         /* 56.2 at 1440 · 28   at 390 */
-  --fs-name:clamp(22px,2.25vw,34px);      /* 32.4 at 1440 · 22   at 390 */
+  --fs-h1:clamp(39.36px,6.11vw,104.96px);        /* 107  at 1440 · 40.6 at 390 (the ≤1180/≤640 steps reset it) */
+  --fs-h2:clamp(22.96px,3.2vw,47.56px);         /* 56.2 at 1440 · 28   at 390 */
+  --fs-name:clamp(19.8px,2.02vw,30.6px);      /* 32.4 at 1440 · 22   at 390 */
   --fs-lede:clamp(17.5px,1.46vw,23px);    /* 21.0 at 1440 · 17.5 at 390 */
   --fs-text:clamp(15px,1.11vw,17.5px);    /* 16.0 at 1440 · 15   at 390 */
   /* EVERY SECTION HEADING, ONE SIZE (2026-09-30, "שכל הכותרות של הסקשנים יהיו באותו
      הגודל מלבד ההירו"): the midpoint of the two it replaces - פתרונות' 3.9vw
      (too small) and the others' 7.4vw (too big). 81.4 at 1440. */
-  --fs-sec:clamp(30px,5.65vw,115px);
+  --fs-sec:clamp(24.6px,4.63vw,94.3px);
 
   /* ---- 4 · THE WEIGHTS, THE LEADING AND THE TRACKING.
      FOUR WEIGHTS, each one a role — which is what the page was already doing
@@ -6805,7 +6805,7 @@ h1 .rl::after{content:"";position:absolute;right:0;left:0;bottom:.02em;height:.0
   .pz-copy{grid-column:1 / span 2}
   /* two squares wide here, and line 1 wraps at the 7.45vw of 2026-09-30:
      the old size holds it on one line */
-  :root{--fs-h1:clamp(44px,6.2vw,108px)}
+  :root{--fs-h1:clamp(36.08px,5.08vw,88.56px)}
   .pz-card{grid-column:3}
 }
 @media(max-width:820px){
@@ -6819,7 +6819,7 @@ h1 .rl::after{content:"";position:absolute;right:0;left:0;bottom:.02em;height:.0
   .pz-note .ns-list{margin-top:var(--sp-2)}
 }
 @media(max-width:640px){
-  :root{--fs-h1:clamp(34px,10.4vw,72px)}
+  :root{--fs-h1:clamp(27.88px,8.53vw,59.04px)}
 }
 @media(prefers-reduced-motion:reduce){
   .pz h1 .ch{opacity:1;transform:none;transition:none}
@@ -8206,7 +8206,7 @@ section.tp{position:relative;z-index:1;isolation:isolate;background:var(--white)
      its floor (--sp-6, already the inner hero's)
    · the bar: logo + burger only; צור קשר is the menu's last row (.m-ct) */
 @media(max-width:640px){
-  :root{--fs-h1:clamp(54px,17.4vw,104px);--fs-sec:clamp(50px,15.4vw,92px)}
+  :root{--fs-h1:clamp(44.28px,14.27vw,85.28px);--fs-sec:clamp(41px,12.63vw,75.44px)}
 }
 @media(max-width:900px){
   #hero .ab-stage{height:100vh;height:100svh;min-height:560px}
@@ -8808,7 +8808,7 @@ html body #aeo + section.kp:not(.fq){padding-top:0!important}
         <span class="bd">שירות אישי ומקומי.</span>
       </h1>
     </div>
-    <p class="sol-p">אוריין היא אחת מחברות השילוח הימי המובילות בישראל, ומספקת פתרונות שילוח בינלאומי ליבוא וליצוא דרך נמלים ברחבי העולם.<br>באמצעות קשרים עם חברות ספנות מובילות, רשת שותפים בינלאומית וניסיון מעמיק בשוק הישראלי, אנו מציעים מגוון מסלולי שילוח, פתרונות למכולות מלאות ולמטענים חלקיים ושירות אישי המותאם לצורכי כל לקוח.</p>
+    <div class="sol-p hp" style="--n:2"><p class="hp-i" style="--i:0">אוריין היא אחת מחברות השילוח הימי המובילות בישראל, ומספקת פתרונות שילוח בינלאומי ליבוא וליצוא דרך נמלים ברחבי העולם.</p><p class="hp-i" style="--i:1">באמצעות קשרים עם חברות ספנות מובילות, רשת שותפים בינלאומית וניסיון מעמיק בשוק הישראלי, אנו מציעים מגוון מסלולי שילוח, פתרונות למכולות מלאות ולמטענים חלקיים ושירות אישי המותאם לצורכי כל לקוח.</p></div>
   </div>
   <div class="ix-fig" aria-hidden="true"><video src="files/sea-hero-film.mp4" poster="files/sea-hero-film-poster.jpg" muted loop playsinline autoplay preload="auto"></video></div>
 </section>
@@ -9087,9 +9087,13 @@ html body #aeo + section.kp:not(.fq){padding-top:0!important}
      the e-commerce page's own steps row (.sp), same copy, no pin, no pictures. The old conveyor is in
      _ארכיון/before-horizontal-route-2026-11-10. -->
 <div class="sp-run"><section class="sp on-grey" id="route" aria-labelledby="rteTitle">
-  <div class="kp-head">
+  <div class="rt">
     <h2 class="kp-h" id="rteTitle"><span class="lt">מהנמל ועד הדלת.</span><span class="bd">הכל תחת קורת גג אחת.</span></h2>
-    <p class="kp-p">באוריין, השירות לא מסתיים עם הגעת האונייה לנמל.<br><br>באמצעות חברת הבת <b>אוריין קונספטליין</b>, המפעילה צי משאיות משלה, אנו מספקים שירותי הובלת מכולות מנמלי ישראל ליעדי הלקוחות, כחלק ממעטפת השירותים הלוגיסטיים של אוריין.<br><br>החיבור בין השילוח הימי, עמילות המכס וההובלה היבשתית מאפשר רצף תפעולי ותיאום ישיר בין הצוותים. המידע הנדרש להמשך ההובלה, לרבות פרטי הגייט פס (<bdi dir="ltr">Gate Pass</bdi>), עובר דרך מערכות אוריין, ומאפשר תיאום יעיל יותר של שחרור ואיסוף המכולות.<br><br>גם במשלוחים חלקיים (<bdi dir="ltr">LCL</bdi>), אוריין מתאמת את המשך הטיפול במטען לאחר הגעתו לישראל, לרבות תהליכי המכס, ההובלה והמסירה ללקוח.<br><br>כך נהנים לקוחותינו מכתובת אחת לשילוח הבינלאומי ולהמשך שרשרת ההובלה בישראל.</p>
+    <div class="rt-c">
+      <p style="--i:0">באוריין, השירות לא מסתיים עם הגעת האונייה לנמל. באמצעות חברת הבת <b>אוריין קונספטליין</b>, המפעילה צי משאיות משלה, אנו מספקים שירותי הובלת מכולות מנמלי ישראל ליעדי הלקוחות, כחלק ממעטפת השירותים הלוגיסטיים של אוריין.</p>
+      <p style="--i:1">החיבור בין השילוח הימי, עמילות המכס וההובלה היבשתית מאפשר רצף תפעולי ותיאום ישיר בין הצוותים. המידע הנדרש להמשך ההובלה, לרבות פרטי הגייט פס (<bdi dir="ltr">Gate Pass</bdi>), עובר דרך מערכות אוריין, ומאפשר תיאום יעיל יותר של שחרור ואיסוף המכולות.</p>
+      <p style="--i:2">גם במשלוחים חלקיים (<bdi dir="ltr">LCL</bdi>), אוריין מתאמת את המשך הטיפול במטען לאחר הגעתו לישראל, לרבות תהליכי המכס, ההובלה והמסירה ללקוח. כך נהנים לקוחותינו מכתובת אחת לשילוח הבינלאומי ולהמשך שרשרת ההובלה בישראל.</p>
+    </div>
   </div>
 </section></div>
 
@@ -9100,7 +9104,7 @@ html body #aeo + section.kp:not(.fq){padding-top:0!important}
      The squares are ours, not the authority's mark. -->
 <section class="tp" id="aeo" aria-label="גורם כלכלי מאושר">
   <div class="tp-row">
-    <div class="tp-nm"><span class="tp-bk" aria-hidden="true"><span class="tp-a">AEO</span></span><h2 class="tp-t">גורם כלכלי מאושר <span class="tp-sr">(<bdi dir="ltr">AEO</bdi>)</span></h2></div>
+    <div class="tp-nm"><span class="tp-bk tp-lg" aria-hidden="true"><img class="tp-lgi" src="files/aeo-logo.png" alt="" width="484" height="520" loading="lazy" decoding="async"></span><h2 class="tp-t">גורם כלכלי מאושר <span class="tp-sr">(<bdi dir="ltr">AEO</bdi>)</span></h2></div>
     <p class="tp-d">אוריין מוסמכת כגורם כלכלי מאושר (<bdi dir="ltr">Authorized Economic Operator</bdi>) מטעם רשות המכס בישראל.<br><br>ההסמכה משקפת עמידה בדרישות התוכנית בתחומי אבטחת שרשרת האספקה וציות לנהלי הסחר הבינלאומי, כחלק ממחויבות החברה לניהול תהליכי שילוח ומכס מקצועיים ואחראיים.</p>
   </div>
 </section>
@@ -9860,7 +9864,7 @@ html body #aeo + section.kp:not(.fq){padding-top:0!important}
           nio.disconnect();
           nfire();
         });
-      }, {rootMargin:'0px 0px -18% 0px', threshold:.25});
+      }, {rootMargin:'0px 0px 0px 0px', threshold:.02});
       nio.observe(nmSec);
     } else { nfire(); }
   }
@@ -9906,7 +9910,7 @@ html body #aeo + section.kp:not(.fq){padding-top:0!important}
           svcSec.classList.add('in');
           svcSec.classList.add('drawn');
         }
-      }, {rootMargin:'0px 0px -22% 0px', threshold:.12});
+      }, {rootMargin:'0px 0px 0px 0px', threshold:.02});
       svcIn.observe(svcSec);
 
       var svcBack = new IntersectionObserver(function(es){
@@ -9940,7 +9944,7 @@ html body #aeo + section.kp:not(.fq){padding-top:0!important}
           svcEach.unobserve(es[j].target);
           svcOpen(es[j].target);
         }
-      }, {rootMargin:'0px 0px -18% 0px', threshold:0});
+      }, {rootMargin:'0px 0px 0px 0px', threshold:0});
       for(var m = 0; m < svcItems.length; m++) svcEach.observe(svcItems[m]);
       /* EVERY REVEAL REPLAYS THE WIPE: a window that has left the viewport
          entirely loses `.rv` (unseen, so the instant reset is never watched),
@@ -9954,7 +9958,7 @@ html body #aeo + section.kp:not(.fq){padding-top:0!important}
         for(var j = 0; j < es.length; j++)
           if(es[j].isIntersecting && es[j].target.classList.contains('on'))
             es[j].target.classList.add('rv');
-      }, {rootMargin:'0px 0px -18% 0px', threshold:0});
+      }, {rootMargin:'0px 0px 0px 0px', threshold:0});
       for(var m2 = 0; m2 < svcItems.length; m2++){
         svcRvOut.observe(svcItems[m2]); svcRvIn.observe(svcItems[m2]);
       }
@@ -9982,7 +9986,7 @@ html body #aeo + section.kp:not(.fq){padding-top:0!important}
           indSec.classList.add('in');
           ob.unobserve(e.target);
         });
-      }, {threshold:.18}).observe(indSec);
+      }, {threshold:.02}).observe(indSec);
       /* THE CARDS OPEN ON THEIR OWN ARRIVAL (2026-09-30) - see the arrival's
          note in the stylesheet: on the section's class alone the second row
          built itself below the fold. */
@@ -9992,7 +9996,7 @@ html body #aeo + section.kp:not(.fq){padding-top:0!important}
           e.target.classList.add('in');
           ob.unobserve(e.target);
         });
-      }, {threshold:.22});
+      }, {threshold:.02});
       indSec.querySelectorAll('.ind-card').forEach(function(c){ indCo.observe(c); });
     } else {
       indSec.classList.add('in');
@@ -10011,7 +10015,7 @@ html body #aeo + section.kp:not(.fq){padding-top:0!important}
           susSec.classList.add('in');
           ob.unobserve(e.target);
         });
-      }, {threshold:0, rootMargin:'0px 0px -12% 0px'}).observe(susSec);
+      }, {threshold:0, rootMargin:'0px 0px 0px 0px'}).observe(susSec);
     } else susSec.classList.add('in');
   }
 
@@ -10494,7 +10498,7 @@ html body #aeo + section.kp:not(.fq){padding-top:0!important}
           ctSec.classList.add('in');
           ob.unobserve(e.target);
         });
-      }, {threshold:.20, rootMargin:'0px 0px -22% 0px'}).observe(ctSec);
+      }, {threshold:.02, rootMargin:'0px 0px 0px 0px'}).observe(ctSec);
     } else ctSec.classList.add('in');
   }
 
@@ -10587,7 +10591,7 @@ html body #aeo + section.kp:not(.fq){padding-top:0!important}
           ftSec.classList.add('in');
           ob.unobserve(e.target);
         });
-      }, {threshold:.14}).observe(ftSec);
+      }, {threshold:.02}).observe(ftSec);
     } else ftSec.classList.add('in');
 
   }
@@ -10712,7 +10716,7 @@ html body #aeo + section.kp:not(.fq){padding-top:0!important}
   if(!('IntersectionObserver' in window)){ sec.classList.add('in'); tick.classList.add('run'); return; }
   new IntersectionObserver(function(es, ob){ es.forEach(function(e){
     if(!e.isIntersecting) return; sec.classList.add('in'); ob.unobserve(e.target); }); },
-    {threshold:.15}).observe(sec);
+    {threshold:.02}).observe(sec);
   new IntersectionObserver(function(es){ es.forEach(function(e){
     tick.classList.toggle('run', e.isIntersecting); }); }).observe(tick);
 })();
@@ -10841,7 +10845,7 @@ html body #aeo + section.kp:not(.fq){padding-top:0!important}
   var arrive = function(){ sec.classList.add('in'); if(t0 === null) t0 = performance.now() + 900; RM ? still() : kick(); };
   if(!('IntersectionObserver' in window)){ live = true; arrive(); return; }
   new IntersectionObserver(function(es){ es.forEach(function(e){
-    if(e.target === sec && e.isIntersecting) arrive(); }); }, {threshold:.2}).observe(sec);
+    if(e.target === sec && e.isIntersecting) arrive(); }); }, {threshold:.02}).observe(sec);
   new IntersectionObserver(function(es){ es.forEach(function(e){
     live = e.isIntersecting; last = 0; if(live) kick(); }); }).observe(host);
 })();
@@ -10868,7 +10872,7 @@ html body #aeo + section.kp:not(.fq){padding-top:0!important}
   if(!('IntersectionObserver' in window)){ sec.classList.add('in'); return; }
   new IntersectionObserver(function(es, ob){ es.forEach(function(e){
     if(!e.isIntersecting) return; sec.classList.add('in'); ob.unobserve(e.target); }); },
-    {threshold:.2}).observe(sec);
+    {threshold:.02}).observe(sec);
 })();
 </script>
 <script>
@@ -10879,7 +10883,7 @@ html body #aeo + section.kp:not(.fq){padding-top:0!important}
   if(!('IntersectionObserver' in window)){ sec.classList.add('in'); return; }
   new IntersectionObserver(function(es, ob){ es.forEach(function(e){
     if(!e.isIntersecting) return; sec.classList.add('in'); ob.unobserve(e.target); }); },
-    {threshold:.2}).observe(sec);
+    {threshold:.02}).observe(sec);
 })();
 </script>
 <script>
@@ -10956,13 +10960,13 @@ html body #aeo + section.kp:not(.fq){padding-top:0!important}
     .observe(s, {attributes:true, attributeFilter:['class']});
   if(!('IntersectionObserver' in window) || still){ s.classList.add('in'); return; }
   var io = new IntersectionObserver(function(e){ if(e[0].isIntersecting){ io.disconnect(); s.classList.add('in'); } },
-    {threshold:0, rootMargin:'0px 0px -20% 0px'}); io.observe(s); })();
+    {threshold:0, rootMargin:'0px 0px 0px 0px'}); io.observe(s); })();
 </script>
 <script>
 /* SOLUTION · 5: one arrival cue - words, the arrow drawn in the field, the cells */
 (function(){ var s = document.getElementById('more'); if(!s) return;
   if(!('IntersectionObserver' in window)){ s.classList.add('in'); return; }
-  var io = new IntersectionObserver(function(e){ if(e[0].isIntersecting){ s.classList.add('in'); io.disconnect(); } }, {threshold:.25});
+  var io = new IntersectionObserver(function(e){ if(e[0].isIntersecting){ s.classList.add('in'); io.disconnect(); } }, {threshold:.02});
   io.observe(s); })();
 </script>
 <script>
@@ -10970,7 +10974,7 @@ html body #aeo + section.kp:not(.fq){padding-top:0!important}
 (function(){ var s = document.getElementById('aeo'); if(!s) return;
   if(!('IntersectionObserver' in window)){ s.classList.add('in'); return; }
   /* only once it is really reached: half the band in view, above the bottom 15% of the screen */
-  var io = new IntersectionObserver(function(e){ if(e[0].isIntersecting){ s.classList.add('in'); io.disconnect(); } }, {threshold:.5, rootMargin:'0px 0px -15% 0px'});
+  var io = new IntersectionObserver(function(e){ if(e[0].isIntersecting){ s.classList.add('in'); io.disconnect(); } }, {threshold:.15, rootMargin:'0px 0px 0px 0px'});
   io.observe(s);
   /* the band's padding: at least --ab-air of field above and below the content, rounded UP
      so the field is n lattice steps + one 12px square tall (a row on each edge) */
@@ -11004,16 +11008,11 @@ html body #aeo + section.kp:not(.fq){padding-top:0!important}
   [].forEach.call(rows, function(r){ r.addEventListener('mouseenter', function(){ on(r.dataset.k); });
     r.addEventListener('focus', function(){ on(r.dataset.k); }); });
   if(!('IntersectionObserver' in window)){ s.classList.add('in'); return; }
-  var io = new IntersectionObserver(function(e){ if(e[0].isIntersecting){ s.classList.add('in'); io.disconnect(); } }, {threshold:.2});
+  var io = new IntersectionObserver(function(e){ if(e[0].isIntersecting){ s.classList.add('in'); io.disconnect(); } }, {threshold:.02});
   io.observe(s);
 })();
 </script>
-<!-- ORIAN ENTRY REVEAL (2026-11-05): sections with no entry animation of their own
-     rise and fade in, unit by unit, as they reach the screen. Units = the section's
-     content blocks (heading, text, button, picture) and, one level down, the items of
-     a grid or list. Built on `translate` + WAAPI so it never overrides a section's own
-     transform, transition, hover or tabs. Off under prefers-reduced-motion. -->
-<style>.rv-wait{opacity:0!important}
+<style>/* restored 9.12: page CSS that lived inside the reveal block (KP BENTO, inner hero...) - back in its old place */
 /* ==== INNER HERO = THE INDUSTRY HERO (copied from aerospace) ==== */
 #hero.ix{position:relative;z-index:1;background:var(--white);box-sizing:border-box;
   padding:calc(var(--gin) + var(--strip-h) + var(--sp-6)) var(--cx) var(--sp-6)}
@@ -11130,83 +11129,6 @@ section:not(#hero):not(#aeo):has(+ section:is(.on-grey,.st,.cl,.fq)),
 section:not(#hero):not(#aeo):has(+ script + section:is(.on-grey,.st,.cl,.fq)){padding-bottom:var(--sec-air)!important}
 #aeo + section:not(.fq){padding-top:var(--ab-air)}
 </style>
-<script>(function(){
-  var T=[1], STRONG='soft'==='strong';  /* the industry pages take the stronger profile (2026-11-05) */
-  if(!T.length||!('IntersectionObserver' in window)||!Element.prototype.animate) return;
-  if(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-  var RTL=(document.documentElement.getAttribute('dir')||getComputedStyle(document.documentElement).direction)==='rtl';
-  var EASE='cubic-bezier(.16,.84,.24,1)', VH=window.innerHeight,
-      DUR=STRONG?1150:1000, STEP=STRONG?150:90, MAXD=STRONG?900:720, DIST=STRONG?64:28;
-  var secs=[].filter.call(document.querySelectorAll('body section, body footer'),function(s){return !s.parentElement.closest('section')});
-  function box(e){return e.getBoundingClientRect()}
-  function kids(n){return [].filter.call(n.children,function(c){return !/^(SCRIPT|STYLE|TEMPLATE|BR)$/.test(c.tagName)})}
-  /* a picture, a line of type or a block of running text is never cut up */
-  function leaf(c){ if(/^(P|H1|H2|H3|H4|H5|H6|BUTTON|FIGURE|IMG|PICTURE|VIDEO|SVG|svg|CANVAS|IFRAME|LABEL|BLOCKQUOTE|INPUT|TEXTAREA|SELECT)$/.test(c.tagName)) return true;
-    for(var t=c.firstChild;t;t=t.nextSibling) if(t.nodeType===3&&/\S/.test(t.nodeValue)) return true;
-    var k=kids(c); return !k.length||k.every(function(x){return /^inline/.test(getComputedStyle(x).display)}) }
-  function decor(c){ var cs=getComputedStyle(c); if(cs.display==='none'||/^inline($|-)/.test(cs.display)&&cs.display!=='inline-block'&&cs.display!=='inline-flex'&&cs.display!=='inline-grid') return true;
-    if(c.getAttribute('aria-hidden')==='true'||(c instanceof SVGElement&&c.tagName.toLowerCase()!=='svg')) return true;
-    var b=box(c); if(b.width<20&&b.height<20) return true;
-    return (cs.position==='absolute'||cs.position==='fixed')&&b.width>=window.innerWidth*.8 }
-  function real(n){return kids(n).filter(function(x){return !decor(x)})}
-  function group(c){ if(leaf(c)) return false; var k=real(c); if(k.length<3) return false; 
-    /* a group = a run of LIKE items (cards, list rows): at most two kinds among them */
-    var t={}; k.forEach(function(x){t[x.tagName+'.'+(x.className||'').toString().split(' ')[0]]=1}); return Object.keys(t).length<=2 }
-  /* a row laid out side by side (text beside a picture, 2-4 columns) arrives column by column */
-  function row(c){ if(leaf(c)||!/grid|flex/.test(getComputedStyle(c).display)) return false;
-    var k=real(c), W=box(c).width; if(k.length<2||k.length>4) return false;
-    var a=box(k[0]), b=box(k[1]), ov=Math.min(a.bottom,b.bottom)-Math.max(a.top,b.top);
-    return k.every(function(x){return box(x).width>=W*.22}) && ov>Math.min(a.height,b.height)*.5 }
-  function tall(c){return !leaf(c)&&box(c).height>VH*.9&&real(c).length>1}
-  function units(s){ var root=s, k, out=[];
-    while((k=real(root)).length===1&&!leaf(k[0])) root=k[0];
-    /* a split container that paints a ground of its own (the grey lines between cards) fades
-       in with its first item, so its ground never shows up empty */
-    function ground(c){ var cs=getComputedStyle(c); return !/rgba\(0, 0, 0, 0\)|transparent/.test(cs.backgroundColor)||cs.backgroundImage!=='none'||parseFloat(cs.borderTopWidth)>0 }
-    function stack(c){ if(!STRONG||leaf(c)) return false; var k=real(c); return k.length>=2&&k.length<=5&&k.some(function(x){return /^H[1-4]$/.test(x.tagName)}) }
-    function push(c,lv){ if(lv<4&&(group(c)||row(c)||tall(c)||stack(c))){ if(ground(c)){ c.setAttribute('data-rv-ground',''); out.push(c) } real(c).forEach(function(x){push(x,lv+1)}); return } out.push(c) }
-    if(leaf(root)) out.push(root); else k.forEach(function(c){push(c,0)});
-    return out.filter(function(u){return box(u).height>0}) }
-  var wait=[], squares=[];
-  T.forEach(function(i){var s=secs[i]; if(s) units(s).forEach(function(u){u.classList.add('rv-wait'); wait.push(u)})});
-  document.documentElement.setAttribute('data-rv',wait.length);
-  function show(list){
-    list.sort(function(a,b){var A=box(a),B=box(b); return Math.abs(A.top-B.top)>24 ? A.top-B.top : (RTL ? B.right-A.right : A.left-B.left)});
-    list.forEach(function(u,n){ io.unobserve(u); var i=wait.indexOf(u); if(i<0) return; wait.splice(i,1); u.classList.remove('rv-wait');
-      if(u.hasAttribute('data-rv-ground')) u.animate([{opacity:0},{opacity:1}],{duration:700,easing:'ease-out',fill:'backwards'});
-      else if(STRONG&&pic(u)){ var d=Math.min(n*STEP,MAXD), im=u.querySelector('img,video')||u;
-        /* a picture is WIPED open from the reading edge while it settles out of a zoom */
-        u.animate([{clipPath:RTL?'inset(0 0 0 100%)':'inset(0 100% 0 0)'},{clipPath:'inset(0 0 0 0)'}],{duration:1300,delay:d,easing:'cubic-bezier(.76,0,.24,1)',fill:'backwards'});
-        im.animate([{scale:1.18},{scale:1}],{duration:1300,delay:d,easing:'cubic-bezier(.33,0,.2,1)',fill:'backwards'}) }
-      else if(STRONG&&card(u)) u.animate([{opacity:0,translate:'0 80px',scale:.92},{opacity:1,translate:'0 0',scale:1}],{duration:DUR,delay:Math.min(n*STEP,MAXD),easing:EASE,fill:'backwards'});
-      else u.animate([{opacity:0,translate:'0 '+DIST+'px'},{opacity:1,translate:'0 0'}],{duration:DUR,delay:Math.min(n*STEP,MAXD),easing:EASE,fill:'backwards'}) }) }
-  function pic(u){ if(/^(FIGURE|IMG|PICTURE|VIDEO)$/.test(u.tagName)) return true; var k=real(u); return k.length===1&&/^(IMG|PICTURE|VIDEO)$/.test(k[0].tagName) }
-  function card(u){ return u.tagName==='LI'||u.tagName==='ARTICLE' }
-  var io=new IntersectionObserver(function(es){ show(es.filter(function(e){return e.isIntersecting}).map(function(e){return e.target})) },{rootMargin:'0px 0px -8% 0px',threshold:0});
-  wait.forEach(function(u){io.observe(u)});
-  /* STRONG: a field of squares (an aria-hidden svg of rects) and the lone red point POP in, square
-     by square from the reading corner, as the field reaches the screen - the site's own motif */
-  if(STRONG) T.forEach(function(i){ var s=secs[i]; if(!s) return;
-    [].forEach.call(s.querySelectorAll('svg[aria-hidden="true"]'),function(svg){ var r=svg.querySelectorAll('rect'); if(r.length<8) return;
-      var q=[].map.call(r,function(x){ x.style.transformBox='fill-box'; x.style.transformOrigin='center'; x.classList.add('rv-wait');
-        var b=x.getBBox(), vb=svg.viewBox.baseVal, w=vb&&vb.width||svg.getBoundingClientRect().width;
-        return {el:x,k:(RTL?w-(b.x+b.width):b.x)+b.y} }).sort(function(a,b){return a.k-b.k});
-      var o=new IntersectionObserver(function(es){ if(!es[0].isIntersecting) return; o.disconnect();
-        q.forEach(function(e,n){ e.el.classList.remove('rv-wait');
-          e.el.animate([{opacity:0,scale:0},{opacity:1,scale:1}],{duration:520,delay:200+n*32,easing:'cubic-bezier(.34,1.56,.64,1)',fill:'backwards'}) }) },{rootMargin:'0px 0px -12% 0px'});
-      o.observe(svg); squares.push(function(){ o.disconnect(); q.forEach(function(e){e.el.classList.remove('rv-wait')}) }) });
-    [].forEach.call(s.querySelectorAll('i[aria-hidden="true"]'),function(pt){ var b=box(pt); if(b.width>24||b.height>24||!b.width) return;
-      pt.classList.add('rv-wait');
-      var o=new IntersectionObserver(function(es){ if(!es[0].isIntersecting) return; o.disconnect(); pt.classList.remove('rv-wait');
-        pt.animate([{opacity:0,scale:0},{opacity:1,scale:1.6,offset:.6},{opacity:1,scale:1}],{duration:700,easing:'cubic-bezier(.16,.84,.24,1)',fill:'backwards'}) },{rootMargin:'0px 0px -12% 0px'});
-      o.observe(pt); squares.push(function(){ o.disconnect(); pt.classList.remove('rv-wait') }) }) });
-  /* the safety net: anything the observer missed (a fling, a jump) is shown the moment it is above the screen's foot */
-  var pend=0; function sweep(){ pend=0; var h=window.innerHeight, due=wait.filter(function(u){var r=box(u); return r.height>0&&r.top<h*.98}); if(due.length) show(due);
-    [].forEach.call(document.querySelectorAll('rect.rv-wait,i.rv-wait'),function(x){ if(box(x).top<h*.98-200) x.classList.remove('rv-wait') }) }
-  window.addEventListener('scroll',function(){ if(!pend){ pend=1; setTimeout(sweep,120) } },{passive:true});
-  window.addEventListener('resize',sweep);
-})();</script>
-<!-- /ORIAN ENTRY REVEAL -->
 <script>
 /* SOLUTION · FAQ: arrival + one question open at a time */
 (function(){
@@ -11217,7 +11139,7 @@ section:not(#hero):not(#aeo):has(+ script + section:is(.on-grey,.st,.cl,.fq)){pa
     [].forEach.call(qs, function(x){ x.closest('.fq-i').classList.remove('open'); x.setAttribute('aria-expanded','false'); });
     if(!was){ i.classList.add('open'); b.setAttribute('aria-expanded','true'); } }); });
   if(!('IntersectionObserver' in window)){ s.classList.add('in'); return; }
-  var io = new IntersectionObserver(function(e){ if(e[0].isIntersecting){ s.classList.add('in'); io.disconnect(); } }, {rootMargin:'0px 0px -25% 0px'});
+  var io = new IntersectionObserver(function(e){ if(e[0].isIntersecting){ s.classList.add('in'); io.disconnect(); } }, {rootMargin:'0px 0px 0px 0px'});
   io.observe(s);
 })();
 </script>
@@ -11292,5 +11214,181 @@ section:not(#hero):not(#aeo):has(+ script + section:is(.on-grey,.st,.cl,.fq)){pa
   html[dir="ltr"] #hero.ix .ix-top>.sol-p,html[dir="ltr"] #hero.ix .ix-side>.sol-p:first-child{margin-top:calc(var(--fs-sec) * .185 - .464em)}
 }
 </style>
+<style>
+/* r26:hero-cols - client 30.11 ("not a static block of text in a template", "a correct division of the text"), her pick
+   2026-12-08 = option ג of _hero-p-options: the hero's paragraphs go under the heading as columns side by side, each on
+   a hairline with a red point; all one size (her ask the same day). Text untouched, split at its own line breaks. */
+#hero.ix .hp{min-width:0}
+#hero.ix .hp .hp-i{position:relative;margin:0;padding-top:var(--sp-4);border-top:1px solid rgba(20,22,25,.18);font-size:inherit;line-height:1.6;color:var(--ink);font-weight:inherit}
+#hero.ix .hp .hp-i::before{content:"";position:absolute;top:-6px;inset-inline-start:0;width:11px;height:11px;background:var(--red)}
+@media (min-width:901px){
+  #hero.ix .ix-top{grid-template-columns:minmax(0,1fr)!important}
+  #hero.ix .ix-top>.hp,#hero.ix .ix-top>.ix-side{grid-column:1/-1!important;grid-row:4!important;align-self:start;margin-top:var(--sp-5)!important;max-width:none!important}
+  #hero.ix .hp{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:var(--gin);max-width:none!important;margin-top:0}
+  #hero.ix .ix-top>.hp{margin-top:var(--sp-5)!important}
+  #hero.ix .ix-side>.hp,html[dir="ltr"] #hero.ix .ix-side>.hp{margin-top:0!important}
+}
+@media (max-width:900px){
+  #hero.ix .hp{display:grid;gap:var(--sp-4);margin-top:var(--sp-4)}
+}
+#hero.ix .ix-side .xh-cta{margin-top:var(--sp-5)}
+#hero.ix .hp .hp-i{animation:hpIn .8s cubic-bezier(.2,.7,.2,1) both;animation-delay:calc(.55s + var(--i) * .22s)}
+@keyframes hpIn{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){#hero.ix .hp .hp-i{animation:none}}
+</style>
+<style>/* r27:route-3col 2026-12-08 - her option ב of _sea-options: the five paragraphs joined into THREE (1+2, 3, 4+5, not a word changed), heading above, three equal columns, a hairline draws over each and a red point lands after it */
+#route .rt{margin-inline:var(--cx)}
+#route .rt-c{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--gin);margin-top:var(--sp-6)}
+#route .rt-c p{position:relative;margin:0;padding-top:var(--sp-4);font-size:var(--fs-text);line-height:1.7;color:var(--ink)}
+#route .rt-c p::before{content:"";position:absolute;top:-6px;inset-inline-start:0;width:11px;height:11px;background:var(--red);z-index:1;transition:transform .35s cubic-bezier(.2,.7,.2,1) calc(.5s + var(--i,0) * .25s)}
+#route .rt-c p::after{content:"";position:absolute;top:0;left:0;right:0;height:1px;background:rgba(20,22,25,.22);transform-origin:right;transition:transform .9s cubic-bezier(.62,0,.2,1) calc(var(--i,0) * .25s)}
+html[dir="ltr"] #route .rt-c p::after{transform-origin:left}
+#route .rt.pre .rt-c p::before{transform:scale(0)}
+#route .rt.pre .rt-c p::after{transform:scaleX(0)}
+@media (max-width:900px){#route .rt-c{grid-template-columns:minmax(0,1fr);row-gap:var(--sp-5);margin-top:var(--sp-5)}}
+@media (prefers-reduced-motion:reduce){#route .rt-c p::before,#route .rt-c p::after{transition:none;transform:none!important}}
+</style>
+<script>/* r27:route-3col */(function(){var r=document.querySelector('#route .rt');if(!r||!('IntersectionObserver' in window)||matchMedia('(prefers-reduced-motion:reduce)').matches)return;r.classList.add('pre');var io=new IntersectionObserver(function(e){if(e[0].isIntersecting){r.classList.remove('pre');io.disconnect()}},{threshold:.02});io.observe(r)})();</script>
+<style>/* r31:aeo-logo - Einat 30.11: "מאושר. לוגו תקין אשלח בהקדם"; her vector PDF (Israel Customs AEO) replaces the red AEO square, in its own colours */
+#aeo .tp-bk.tp-lg{width:auto;height:auto;aspect-ratio:auto;background:none;display:block}
+#aeo .tp-lgi{display:block;height:84px;width:auto}
+@media (max-width:700px){#aeo .tp-lgi{height:64px}}
+</style>
+<style>/* r39:sea-rows - 9.12: the mosaic's bottom row a little taller */
+@media (min-width:901px){#industries .ind-mos{grid-template-rows:clamp(300px,25.8vw,400px) clamp(330px,25vw,390px)!important;grid-auto-rows:auto!important}}
+</style>
+<style>/* r52:head-lh - one gap between the two lines of every two-part heading: the larger one (1.05, as in the heroes, FAQ and closing CTA) */
+:is(h1,h2,h3):has(> .bd){line-height:1.05!important}
+</style>
+<style>/* r53:mobile - client mobile round 9.12:
+   (1) numbered cards never stand two abreast on a phone - one card per row, full width;
+   (3) a card with a title only is as tall as its title, no fixed 200px floor;
+   (2) logistics centres: the list first, then the map; the centre popup floats with air around it, not edge to edge */
+@media (max-width:600px){
+  html body .kp .kp-g > .kp-i:is(.kp-i,#_r53){grid-column:1 / -1!important}
+  html body .kp .kp-g > .kp-i{min-height:0!important}
+}
+@media (max-width:900px){
+  #centres .lcm-map{order:1!important;margin-top:var(--sp-4)}
+  .lcd,.lcd[open]{width:calc(100vw - 32px)!important;max-width:calc(100vw - 32px)!important;height:fit-content!important;max-height:calc(100dvh - 64px)!important;margin:auto!important;inset:0!important}
+  .lcd-tx{padding:var(--sp-5) var(--sp-4) var(--sp-4)!important}
+  .lcd-h{padding-inline-end:44px}
+  .lcd-h{font-size:var(--fs-name)!important}
+  .lcd-l{margin-top:var(--sp-4)!important;gap:var(--sp-3)!important}
+  .lcd-l>div{padding-top:var(--sp-2)!important}
+  .lcd-l dd{font-size:var(--fs-text)!important}
+  /* the popup: the close button is a white square standing on the photo's corner, the photo fills its band edge to edge, the type has its own air under it */
+  .lcd-in{position:relative}
+  .lcd-tx{position:static!important;padding:var(--sp-5) var(--sp-4) var(--sp-5)!important}
+  .lcd-x{position:absolute!important;top:12px!important;inset-inline-end:12px!important;width:40px!important;height:40px!important;background:#fff!important;z-index:2}
+  .lcd:not(:has(.lcx-ph img)) .lcd-x{top:var(--sp-4)!important}
+  .lcd{scrollbar-width:none}
+  .lcd::-webkit-scrollbar{display:none}
+  .lcd .lcx-ph{aspect-ratio:16/9!important;padding:0!important;border:0!important;overflow:hidden}
+  .lcd .lcx-ph:has(img)::before{display:none!important}
+  .lcd .lcx-ph img{flex:1 1 auto;display:block;width:100%!important;height:100%!important;object-fit:cover!important;margin:0}
+  .lcd:has(.lcx-ph img) .lcd-h{padding-inline-end:0}
+}
+</style>
+<!-- ORIAN ENTRY REVEAL (2026-11-05, heading-first + re-audit 2026-12-09): sections with no entry animation of their own
+     rise and fade in, unit by unit, as they reach the screen. Units = the section's
+     content blocks (heading, text, button, picture) and, one level down, the items of
+     a grid or list. Built on `translate` + WAAPI so it never overrides a section's own
+     transform, transition, hover or tabs. Off under prefers-reduced-motion. -->
+<style>.rv-wait{opacity:0!important}</style>
+<script>(function(){
+  var T=[1, 2, 3, 4, 5], STRONG='soft'==='strong';  /* the industry pages take the stronger profile (2026-11-05) */
+  if(!T.length||!('IntersectionObserver' in window)||!Element.prototype.animate) return;
+  if(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  var RTL=(document.documentElement.getAttribute('dir')||getComputedStyle(document.documentElement).direction)==='rtl';
+  var EASE='cubic-bezier(.16,.84,.24,1)', VH=window.innerHeight,
+      DUR=STRONG?850:700, STEP=STRONG?80:55, MAXD=STRONG?420:330, DIST=STRONG?64:28;
+  var secs=[].filter.call(document.querySelectorAll('body section, body footer'),function(s){return !s.parentElement.closest('section')});
+  function box(e){return e.getBoundingClientRect()}
+  function kids(n){return [].filter.call(n.children,function(c){return !/^(SCRIPT|STYLE|TEMPLATE|BR)$/.test(c.tagName)})}
+  /* a picture, a line of type or a block of running text is never cut up */
+  function leaf(c){ if(/^(P|H1|H2|H3|H4|H5|H6|BUTTON|FIGURE|IMG|PICTURE|VIDEO|SVG|svg|CANVAS|IFRAME|LABEL|BLOCKQUOTE|INPUT|TEXTAREA|SELECT)$/.test(c.tagName)) return true;
+    for(var t=c.firstChild;t;t=t.nextSibling) if(t.nodeType===3&&/\S/.test(t.nodeValue)) return true;
+    var k=kids(c); return !k.length||k.every(function(x){return /^inline/.test(getComputedStyle(x).display)}) }
+  function decor(c){ var cs=getComputedStyle(c); if(cs.display==='none'||/^inline($|-)/.test(cs.display)&&cs.display!=='inline-block'&&cs.display!=='inline-flex'&&cs.display!=='inline-grid') return true;
+    if(c.getAttribute('aria-hidden')==='true'||(c instanceof SVGElement&&c.tagName.toLowerCase()!=='svg')) return true;
+    var b=box(c); if(b.width<20&&b.height<20) return true;
+    return (cs.position==='absolute'||cs.position==='fixed')&&b.width>=window.innerWidth*.8 }
+  function real(n){return kids(n).filter(function(x){return !decor(x)})}
+  function group(c){ if(leaf(c)) return false; var k=real(c); if(k.length<3) return false; 
+    /* a group = a run of LIKE items (cards, list rows): at most two kinds among them */
+    var t={}; k.forEach(function(x){t[x.tagName+'.'+(x.className||'').toString().split(' ')[0]]=1}); return Object.keys(t).length<=2 }
+  /* a row laid out side by side (text beside a picture, 2-4 columns) arrives column by column */
+  function row(c){ if(leaf(c)||!/grid|flex/.test(getComputedStyle(c).display)) return false;
+    var k=real(c), W=box(c).width; if(k.length<2||k.length>4) return false;
+    var a=box(k[0]), b=box(k[1]), ov=Math.min(a.bottom,b.bottom)-Math.max(a.top,b.top);
+    return k.every(function(x){return box(x).width>=W*.22}) && ov>Math.min(a.height,b.height)*.5 }
+  function tall(c){return !leaf(c)&&box(c).height>VH*.9&&real(c).length>1}
+  function units(s){ var root=s, k, out=[];
+    while((k=real(root)).length===1&&!leaf(k[0])) root=k[0];
+    /* a split container that paints a ground of its own (the grey lines between cards) fades
+       in with its first item, so its ground never shows up empty */
+    function ground(c){ var cs=getComputedStyle(c); return !/rgba\(0, 0, 0, 0\)|transparent/.test(cs.backgroundColor)||cs.backgroundImage!=='none'||parseFloat(cs.borderTopWidth)>0 }
+    function stack(c){ if(!STRONG||leaf(c)) return false; var k=real(c); return k.length>=2&&k.length<=5&&k.some(function(x){return /^H[1-4]$/.test(x.tagName)}) }
+    function push(c,lv){ if(lv<4&&(group(c)||row(c)||tall(c)||stack(c))){ if(ground(c)){ c.setAttribute('data-rv-ground',''); out.push(c) } real(c).forEach(function(x){push(x,lv+1)}); return } out.push(c) }
+    if(leaf(root)) out.push(root); else k.forEach(function(c){push(c,0)});
+    return out.filter(function(u){return box(u).height>0}) }
+  var wait=[], squares=[];
+  /* 9.12 (hers): EVERY section after the hero now takes part. A unit that already waits on an
+     entry of its own (it or something inside it is held at opacity 0 on load) is left to it,
+     and a section with a pinned (sticky) part is left whole, so nothing animates twice. */
+  function own(u){ if(+getComputedStyle(u).opacity<.05) return true; var a=u.querySelectorAll('*');
+    for(var i=0;i<a.length;i++){ if(+getComputedStyle(a[i]).opacity<.05&&box(a[i]).width>20) return true } return false }
+  function pinned(s){ var a=s.querySelectorAll('*'); for(var i=0;i<a.length;i++) if(getComputedStyle(a[i]).position==='sticky') return true; return false }
+  T.forEach(function(i){var s=secs[i]; if(s&&!pinned(s)) units(s).forEach(function(u){ if(own(u)) return; u.classList.add('rv-wait'); wait.push(u)})});
+  document.documentElement.setAttribute('data-rv',wait.length);
+  /* 9.12 (hers): the HEADING always arrives first. A section's heading unit is pulled into
+     whatever batch first reaches the screen, sorted ahead of it, and the rest of that
+     section waits until the heading has had a beat to land, even across batches. */
+  function sx(u){ for(var i=0;i<secs.length;i++) if(secs[i].contains(u)) return i; return -1 }
+  function head(u){ return /^H[12]$/.test(u.tagName)||!!(u.querySelector&&u.querySelector('h1,h2')) }
+  var hs={}, LAG=STRONG?160:120;
+  function show(list){
+    list.slice().forEach(function(u){ var s=sx(u); wait.forEach(function(w){ if(sx(w)===s&&head(w)&&list.indexOf(w)<0) list.push(w) }) });
+    list.sort(function(a,b){ var sa=sx(a), sb=sx(b); if(sa!==sb) return sa-sb; var ha=head(a)?0:1, hb=head(b)?0:1; if(ha!==hb) return ha-hb;
+      var A=box(a),B=box(b); return Math.abs(A.top-B.top)>24 ? A.top-B.top : (RTL ? B.right-A.right : A.left-B.left)});
+    var now=performance.now();
+    list.forEach(function(u,n){ io.unobserve(u); var i=wait.indexOf(u); if(i<0) return; wait.splice(i,1); u.classList.remove('rv-wait');
+      var s=sx(u), dl=Math.min(n*STEP,MAXD);
+      if(head(u)){ if(!(s in hs)) hs[s]=now+dl } else if(s in hs) dl=Math.max(dl,hs[s]+LAG-now);
+      if(u.hasAttribute('data-rv-ground')) u.animate([{opacity:0},{opacity:1}],{duration:700,delay:dl,easing:'ease-out',fill:'backwards'});
+      else if(STRONG&&pic(u)){ var d=dl, im=u.querySelector('img,video')||u;
+        /* a picture is WIPED open from the reading edge while it settles out of a zoom */
+        u.animate([{clipPath:RTL?'inset(0 0 0 100%)':'inset(0 100% 0 0)'},{clipPath:'inset(0 0 0 0)'}],{duration:1300,delay:d,easing:'cubic-bezier(.76,0,.24,1)',fill:'backwards'});
+        im.animate([{scale:1.18},{scale:1}],{duration:1300,delay:d,easing:'cubic-bezier(.33,0,.2,1)',fill:'backwards'}) }
+      else if(STRONG&&card(u)) u.animate([{opacity:0,translate:'0 80px',scale:.92},{opacity:1,translate:'0 0',scale:1}],{duration:DUR,delay:dl,easing:EASE,fill:'backwards'});
+      else u.animate([{opacity:0,translate:'0 '+DIST+'px'},{opacity:1,translate:'0 0'}],{duration:DUR,delay:dl,easing:EASE,fill:'backwards'}) }) }
+  function pic(u){ if(/^(FIGURE|IMG|PICTURE|VIDEO)$/.test(u.tagName)) return true; var k=real(u); return k.length===1&&/^(IMG|PICTURE|VIDEO)$/.test(k[0].tagName) }
+  function card(u){ return u.tagName==='LI'||u.tagName==='ARTICLE' }
+  var io=new IntersectionObserver(function(es){ show(es.filter(function(e){return e.isIntersecting}).map(function(e){return e.target})) },{rootMargin:'0px 0px 0px 0px',threshold:0});
+  wait.forEach(function(u){io.observe(u)});
+  /* STRONG: a field of squares (an aria-hidden svg of rects) and the lone red point POP in, square
+     by square from the reading corner, as the field reaches the screen - the site's own motif */
+  if(STRONG) T.forEach(function(i){ var s=secs[i]; if(!s) return;
+    [].forEach.call(s.querySelectorAll('svg[aria-hidden="true"]'),function(svg){ var r=svg.querySelectorAll('rect'); if(r.length<8) return;
+      var q=[].map.call(r,function(x){ x.style.transformBox='fill-box'; x.style.transformOrigin='center'; x.classList.add('rv-wait');
+        var b=x.getBBox(), vb=svg.viewBox.baseVal, w=vb&&vb.width||svg.getBoundingClientRect().width;
+        return {el:x,k:(RTL?w-(b.x+b.width):b.x)+b.y} }).sort(function(a,b){return a.k-b.k});
+      var o=new IntersectionObserver(function(es){ if(!es[0].isIntersecting) return; o.disconnect();
+        q.forEach(function(e,n){ e.el.classList.remove('rv-wait');
+          e.el.animate([{opacity:0,scale:0},{opacity:1,scale:1}],{duration:520,delay:60+n*20,easing:'cubic-bezier(.34,1.56,.64,1)',fill:'backwards'}) }) },{rootMargin:'0px 0px 0px 0px'});
+      o.observe(svg); squares.push(function(){ o.disconnect(); q.forEach(function(e){e.el.classList.remove('rv-wait')}) }) });
+    [].forEach.call(s.querySelectorAll('i[aria-hidden="true"]'),function(pt){ var b=box(pt); if(b.width>24||b.height>24||!b.width) return;
+      pt.classList.add('rv-wait');
+      var o=new IntersectionObserver(function(es){ if(!es[0].isIntersecting) return; o.disconnect(); pt.classList.remove('rv-wait');
+        pt.animate([{opacity:0,scale:0},{opacity:1,scale:1.6,offset:.6},{opacity:1,scale:1}],{duration:700,easing:'cubic-bezier(.16,.84,.24,1)',fill:'backwards'}) },{rootMargin:'0px 0px 0px 0px'});
+      o.observe(pt); squares.push(function(){ o.disconnect(); pt.classList.remove('rv-wait') }) }) });
+  /* the safety net: anything the observer missed (a fling, a jump) is shown the moment it is above the screen's foot */
+  var pend=0; function sweep(){ pend=0; var h=window.innerHeight, due=wait.filter(function(u){var r=box(u); return r.height>0&&r.top<h*.98}); if(due.length) show(due);
+    [].forEach.call(document.querySelectorAll('rect.rv-wait,i.rv-wait'),function(x){ if(box(x).top<h*.98-200) x.classList.remove('rv-wait') }) }
+  window.addEventListener('scroll',function(){ if(!pend){ pend=1; setTimeout(sweep,120) } },{passive:true});
+  window.addEventListener('resize',sweep);
+})();</script>
+<!-- /ORIAN ENTRY REVEAL -->
 </body>
 </html>

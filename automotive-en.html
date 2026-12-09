@@ -377,15 +377,15 @@ location.replace(f.replace(/\.html$/,'-en.html')+location.search+location.hash)}
      and not a stack written into that part's rule. */
   --ff:"Narkiss Block","Assistant",system-ui,Arial,sans-serif;
 
-  --fs-h1:clamp(48px,7.45vw,128px);        /* 107  at 1440 · 40.6 at 390 (the ≤1180/≤640 steps reset it) */
-  --fs-h2:clamp(28px,3.9vw,58px);         /* 56.2 at 1440 · 28   at 390 */
-  --fs-name:clamp(22px,2.25vw,34px);      /* 32.4 at 1440 · 22   at 390 */
+  --fs-h1:clamp(39.36px,6.11vw,104.96px);        /* 107  at 1440 · 40.6 at 390 (the ≤1180/≤640 steps reset it) */
+  --fs-h2:clamp(22.96px,3.2vw,47.56px);         /* 56.2 at 1440 · 28   at 390 */
+  --fs-name:clamp(19.8px,2.02vw,30.6px);      /* 32.4 at 1440 · 22   at 390 */
   --fs-lede:clamp(17.5px,1.46vw,23px);    /* 21.0 at 1440 · 17.5 at 390 */
   --fs-text:clamp(15px,1.11vw,17.5px);    /* 16.0 at 1440 · 15   at 390 */
   /* EVERY SECTION HEADING, ONE SIZE (2026-09-30, "שכל הכותרות של הסקשנים יהיו באותו
      הגודל מלבד ההירו"): the midpoint of the two it replaces - פתרונות' 3.9vw
      (too small) and the others' 7.4vw (too big). 81.4 at 1440. */
-  --fs-sec:clamp(30px,5.65vw,115px);
+  --fs-sec:clamp(24.6px,4.63vw,94.3px);
 
   /* ---- 4 · THE WEIGHTS, THE LEADING AND THE TRACKING.
      FOUR WEIGHTS, each one a role — which is what the page was already doing
@@ -6803,7 +6803,7 @@ h1 .rl::after{content:"";position:absolute;right:0;left:0;bottom:.02em;height:.0
   .pz-copy{grid-column:1 / span 2}
   /* two squares wide here, and line 1 wraps at the 7.45vw of 2026-09-30:
      the old size holds it on one line */
-  :root{--fs-h1:clamp(44px,6.2vw,108px)}
+  :root{--fs-h1:clamp(36.08px,5.08vw,88.56px)}
   .pz-card{grid-column:3}
 }
 @media(max-width:820px){
@@ -6817,7 +6817,7 @@ h1 .rl::after{content:"";position:absolute;right:0;left:0;bottom:.02em;height:.0
   .pz-note .ns-list{margin-top:var(--sp-2)}
 }
 @media(max-width:640px){
-  :root{--fs-h1:clamp(34px,10.4vw,72px)}
+  :root{--fs-h1:clamp(27.88px,8.53vw,59.04px)}
 }
 @media(prefers-reduced-motion:reduce){
   .pz h1 .ch{opacity:1;transform:none;transition:none}
@@ -8286,7 +8286,7 @@ section.tp{position:relative;z-index:1;isolation:isolate;background:var(--white)
      its floor (--sp-6, already the inner hero's)
    · the bar: logo + burger only; צור קשר is the menu's last row (.m-ct) */
 @media(max-width:640px){
-  :root{--fs-h1:clamp(54px,17.4vw,104px);--fs-sec:clamp(50px,15.4vw,92px)}
+  :root{--fs-h1:clamp(44.28px,14.27vw,85.28px);--fs-sec:clamp(41px,12.63vw,75.44px)}
 }
 @media(max-width:900px){
   #hero .ab-stage{height:100vh;height:100svh;min-height:560px}
@@ -9243,12 +9243,9 @@ h1.anh-h1,#hero .ab-h1,#hero.xh .ab-h1,h1.hx-h,h1.dh-h,h1.pph-h1{font-size:var(-
     <div class="ix-txt">
     <nav class="crumb" aria-label="Breadcrumb"><a href="concept-3-hero-en.html">Home</a><i>/</i><span>Industries</span><i>/</i><b aria-current="page">Automotive</b></nav>
     <p class="sol-k">Automotive</p>
-    <h1 class="ab-h1" id="solTitle">
-        <span class="lt">Decades</span>
-        <span class="bd">in automotive.</span>
-      </h1>
+    <h1 class="ab-h1" id="solTitle"> <span class="lt">Decades in automotive.</span> <span class="bd">Expertise that drives you forward.</span> </h1>
     </div>
-    <p class="sol-p">Orian has led logistics and forwarding for the automotive sector for decades, providing forwarding and customs brokerage to some of Israel's leading automotive companies.</p>
+    <div class="sol-p hp" style="--n:2"><p class="hp-i" style="--i:0">Orian has worked with Israel's automotive sector for decades, providing international forwarding and customs brokerage to some of its leading companies.</p><p class="hp-i" style="--i:1">Our experience importing and releasing vehicles and spare parts, together with a deep knowledge of Israel's customs and regulatory requirements, lets us give vehicle importers professional support, handle complex release processes and prepare for the sector's particular deadlines and requirements.</p></div>
   </div>
   <div class="ix-fig" aria-hidden="true"><img src="files/g-auto-port.jpg" alt="" fetchpriority="high"></div>
 </section>
@@ -9397,34 +9394,8 @@ h1.anh-h1,#hero .ab-h1,#hero.xh .ab-h1,h1.hx-h,h1.dh-h,h1.pph-h1{font-size:var(-
 })();
 </script>
 
-<section class="st" id="statement">
-  <i class="st-pt" aria-hidden="true"></i>
-  <p class="st-t">Our long experience and deep knowledge of the automotive world let us ensure <b>continuous, accurate and efficient release processes and supply chains</b>.</p>
-  <svg class="st-px" viewBox="0 0 310 240" aria-hidden="true" focusable="false"><rect x="0" y="0" width="30" height="30"/><rect x="35" y="0" width="30" height="30"/><rect x="70" y="0" width="30" height="30"/><rect x="105" y="0" width="30" height="30"/><rect x="140" y="0" width="30" height="30"/><rect x="0" y="35" width="30" height="30"/><rect x="35" y="35" width="30" height="30"/><rect x="70" y="35" width="30" height="30"/><rect x="0" y="70" width="30" height="30"/><rect x="35" y="70" width="30" height="30"/><rect x="70" y="70" width="30" height="30"/><rect x="105" y="70" width="30" height="30"/><rect x="140" y="70" width="30" height="30"/><rect class="r" x="175" y="70" width="30" height="30"/><rect x="0" y="105" width="30" height="30"/><rect x="35" y="105" width="30" height="30"/><rect x="70" y="105" width="30" height="30"/><rect x="105" y="105" width="30" height="30"/><rect x="140" y="105" width="30" height="30"/><rect x="210" y="105" width="30" height="30"/><rect x="0" y="140" width="30" height="30"/><rect x="35" y="140" width="30" height="30"/><rect x="70" y="140" width="30" height="30"/><rect x="105" y="140" width="30" height="30"/><rect x="140" y="140" width="30" height="30"/><rect class="r" x="175" y="140" width="30" height="30"/><rect x="0" y="175" width="30" height="30"/><rect x="35" y="175" width="30" height="30"/><rect x="70" y="175" width="30" height="30"/><rect x="105" y="175" width="30" height="30"/><rect x="0" y="210" width="30" height="30"/><rect x="35" y="210" width="30" height="30"/><rect x="70" y="210" width="30" height="30"/><rect x="105" y="210" width="30" height="30"/><rect x="140" y="210" width="30" height="30"/><rect x="175" y="210" width="30" height="30"/><rect x="210" y="210" width="30" height="30"/></svg>
-</section>
-
-
-
-
-<section class="tb" id="systems" aria-labelledby="tbTitle">
-  <div class="tb-g">
-    <div class="tb-txt">
-      <h2 class="tb-h" id="tbTitle"><span class="lt">Spare parts</span><span class="bd">and vehicle</span><span class="bd">release.</span></h2>
-      <p class="tb-p">Ongoing updates on regulatory requirements in the field, with full availability.</p>
-      <div class="tb-two">
-        <div class="tb-tabs" role="tablist" aria-label="Areas of activity">
-          <button type="button" role="tab" class="tb-tab on" id="tbT0" aria-selected="true" aria-controls="tbP0" data-k="0"><i>01</i>Spare parts</button>
-          <button type="button" role="tab" class="tb-tab" id="tbT1" aria-selected="false" aria-controls="tbP1" data-k="1" tabindex="-1"><i>02</i>Vehicle release</button>
-        </div>
-        <div class="tb-panes">
-          <div class="tb-pn on" role="tabpanel" id="tbP0" aria-labelledby="tbT0" data-k="0"><h3 class="tb-t">Spare parts</h3><p class="tb-d">In spare parts, we combine a full service of international forwarding and customs brokerage, with support before the customs authorities, the relevant government ministries and other bodies such as the Ministry of Communications and the Standards Institution.</p></div>
-          <div class="tb-pn" role="tabpanel" id="tbP1" aria-labelledby="tbT1" data-k="1" hidden><h3 class="tb-t">Vehicle release</h3><p class="tb-d">With years of experience releasing vehicles, our teams specialise in exemption releases, and are strong at finding logistics solutions and creative solutions with customs that help vehicle importers deal quickly and efficiently with release pressures during exchange-rate changes, at month-end and at year-end.</p></div>
-        </div>
-      </div>
-    </div>
-    <div class="tb-im" aria-hidden="true"><img class="on" data-k="0" src="files/g-auto-parts.jpg" alt=""><img class="" data-k="1" src="files/g-auto-port.jpg" alt="" loading="lazy"><i class="tb-k tr"></i><i class="tb-k tl"></i><i class="tb-k br"></i><i class="tb-k bl"></i></div>
-  </div>
-</section>
+<section class="kp hd-stack kp-photo" id="fields" aria-labelledby="fieldsT"><div class="kp-head"><h2 class="kp-h" id="fieldsT"><span class="lt">Expertise in importing</span><span class="bd">vehicles and spare parts.</span></h2></div><div class="lc lc-below"><div class="lc-g"><figure class="lc-i"><span class="lc-ph" style="background-image:url(files/v-auto-carrier.jpg)" aria-hidden="true"></span><figcaption class="lc-tx"><b class="lc-t">Vehicle import and release</b><span class="lc-d">Orian specialises in customs brokerage and vehicle release in Israel, supporting importers through customs requirements, tax questions and special release arrangements. Over the years our experience has included releasing vehicles under the relevant exemptions and arrangements, subject to eligibility and the law, alongside planning and coordinating each release around the importer's needs and timetable.</span></figcaption></figure><figure class="lc-i"><span class="lc-ph" style="background-image:url(files/g-auto-parts.jpg)" aria-hidden="true"></span><figcaption class="lc-tx"><b class="lc-t">Spare parts and transport products</b><span class="lc-d">Orian provides international forwarding and customs brokerage to importers of spare parts and transport products, specialising in customs classification, import legality requirements and the regulatory processes involved. Our teams support the importer with the customs authorities and the relevant regulators, including the Ministry of Transport, standards bodies and other authorities depending on the product, to help prepare correctly and handle the import and release process professionally.</span></figcaption></figure></div></div></section>
+<section class="kp kp-bento hd-stack kp-cap" id="timing" aria-labelledby="timingT"><div class="kp-head"><h2 class="kp-h" id="timingT"><span class="lt">When timing matters,</span><span class="bd">experience makes the difference.</span></h2><p class="kp-p">Vehicle importers often work to sensitive timetables, especially around exchange-rate changes, at month end or at year end.<br><br>Orian's customs brokerage teams know the constraints typical of the sector and work to prepare early, coordinate with the relevant bodies and move releases forward in line with the client's requirements and customs instructions.</p></div><ol class="kp-g"><li class="kp-i"><span class="kp-n">01</span><b class="kp-t">Preparing for exchange-rate changes</b><span class="kp-d">Planning and coordinating releases in periods when exchange-rate changes may affect import activity and the client's timing decisions.</span></li><li class="kp-i"><span class="kp-n">02</span><b class="kp-t">Releases at month end and year end</b><span class="kp-d">Professional preparation for periods when vehicle importers must meet activity targets and tight timetables, coordinating and prioritising shipments as circumstances require.</span></li><li class="kp-i"><span class="kp-n">03</span><b class="kp-t">Tracking regulatory change</b><span class="kp-d">Ongoing updates on customs and regulatory requirements relevant to the automotive sector, and support for clients preparing for changes that may affect import and release.</span></li></ol></section>
 
 <script>
 /* HERO FILM: plays at once; until the tiles are built, every frame of it is painted
@@ -9476,7 +9447,7 @@ h1.anh-h1,#hero .ab-h1,#hero.xh .ab-h1,h1.hx-h,h1.dh-h,h1.pph-h1{font-size:var(-
 
 <section class="fq" id="faq" aria-labelledby="fqTitle">
   <div class="fq-side">
-    <h2 class="fq-h" id="fqTitle"><span class="lt">Common</span><span class="bd">questions</span></h2>
+    <h2 class="fq-h fq-long" id="fqTitle"><span class="lt">Common questions</span><span class="bd">on vehicle import and release in Israel</span></h2>
     <p class="fq-p">The questions we hear most often.</p>
   </div>
   <div class="fq-l">
@@ -10183,7 +10154,7 @@ h1.anh-h1,#hero .ab-h1,#hero.xh .ab-h1,h1.hx-h,h1.dh-h,h1.pph-h1{font-size:var(-
           nio.disconnect();
           nfire();
         });
-      }, {rootMargin:'0px 0px -18% 0px', threshold:.25});
+      }, {rootMargin:'0px 0px 0px 0px', threshold:.02});
       nio.observe(nmSec);
     } else { nfire(); }
   }
@@ -10229,7 +10200,7 @@ h1.anh-h1,#hero .ab-h1,#hero.xh .ab-h1,h1.hx-h,h1.dh-h,h1.pph-h1{font-size:var(-
           svcSec.classList.add('in');
           svcSec.classList.add('drawn');
         }
-      }, {rootMargin:'0px 0px -22% 0px', threshold:.12});
+      }, {rootMargin:'0px 0px 0px 0px', threshold:.02});
       svcIn.observe(svcSec);
 
       var svcBack = new IntersectionObserver(function(es){
@@ -10263,7 +10234,7 @@ h1.anh-h1,#hero .ab-h1,#hero.xh .ab-h1,h1.hx-h,h1.dh-h,h1.pph-h1{font-size:var(-
           svcEach.unobserve(es[j].target);
           svcOpen(es[j].target);
         }
-      }, {rootMargin:'0px 0px -18% 0px', threshold:0});
+      }, {rootMargin:'0px 0px 0px 0px', threshold:0});
       for(var m = 0; m < svcItems.length; m++) svcEach.observe(svcItems[m]);
       /* EVERY REVEAL REPLAYS THE WIPE: a window that has left the viewport
          entirely loses `.rv` (unseen, so the instant reset is never watched),
@@ -10277,7 +10248,7 @@ h1.anh-h1,#hero .ab-h1,#hero.xh .ab-h1,h1.hx-h,h1.dh-h,h1.pph-h1{font-size:var(-
         for(var j = 0; j < es.length; j++)
           if(es[j].isIntersecting && es[j].target.classList.contains('on'))
             es[j].target.classList.add('rv');
-      }, {rootMargin:'0px 0px -18% 0px', threshold:0});
+      }, {rootMargin:'0px 0px 0px 0px', threshold:0});
       for(var m2 = 0; m2 < svcItems.length; m2++){
         svcRvOut.observe(svcItems[m2]); svcRvIn.observe(svcItems[m2]);
       }
@@ -10305,7 +10276,7 @@ h1.anh-h1,#hero .ab-h1,#hero.xh .ab-h1,h1.hx-h,h1.dh-h,h1.pph-h1{font-size:var(-
           indSec.classList.add('in');
           ob.unobserve(e.target);
         });
-      }, {threshold:.18}).observe(indSec);
+      }, {threshold:.02}).observe(indSec);
       /* THE CARDS OPEN ON THEIR OWN ARRIVAL (2026-09-30) - see the arrival's
          note in the stylesheet: on the section's class alone the second row
          built itself below the fold. */
@@ -10315,7 +10286,7 @@ h1.anh-h1,#hero .ab-h1,#hero.xh .ab-h1,h1.hx-h,h1.dh-h,h1.pph-h1{font-size:var(-
           e.target.classList.add('in');
           ob.unobserve(e.target);
         });
-      }, {threshold:.22});
+      }, {threshold:.02});
       indSec.querySelectorAll('.ind-card').forEach(function(c){ indCo.observe(c); });
     } else {
       indSec.classList.add('in');
@@ -10334,7 +10305,7 @@ h1.anh-h1,#hero .ab-h1,#hero.xh .ab-h1,h1.hx-h,h1.dh-h,h1.pph-h1{font-size:var(-
           susSec.classList.add('in');
           ob.unobserve(e.target);
         });
-      }, {threshold:0, rootMargin:'0px 0px -12% 0px'}).observe(susSec);
+      }, {threshold:0, rootMargin:'0px 0px 0px 0px'}).observe(susSec);
     } else susSec.classList.add('in');
   }
 
@@ -10817,7 +10788,7 @@ h1.anh-h1,#hero .ab-h1,#hero.xh .ab-h1,h1.hx-h,h1.dh-h,h1.pph-h1{font-size:var(-
           ctSec.classList.add('in');
           ob.unobserve(e.target);
         });
-      }, {threshold:.20, rootMargin:'0px 0px -22% 0px'}).observe(ctSec);
+      }, {threshold:.02, rootMargin:'0px 0px 0px 0px'}).observe(ctSec);
     } else ctSec.classList.add('in');
   }
 
@@ -10910,7 +10881,7 @@ h1.anh-h1,#hero .ab-h1,#hero.xh .ab-h1,h1.hx-h,h1.dh-h,h1.pph-h1{font-size:var(-
           ftSec.classList.add('in');
           ob.unobserve(e.target);
         });
-      }, {threshold:.14}).observe(ftSec);
+      }, {threshold:.02}).observe(ftSec);
     } else ftSec.classList.add('in');
 
   }
@@ -11035,7 +11006,7 @@ h1.anh-h1,#hero .ab-h1,#hero.xh .ab-h1,h1.hx-h,h1.dh-h,h1.pph-h1{font-size:var(-
   if(!('IntersectionObserver' in window)){ sec.classList.add('in'); tick.classList.add('run'); return; }
   new IntersectionObserver(function(es, ob){ es.forEach(function(e){
     if(!e.isIntersecting) return; sec.classList.add('in'); ob.unobserve(e.target); }); },
-    {threshold:.15}).observe(sec);
+    {threshold:.02}).observe(sec);
   new IntersectionObserver(function(es){ es.forEach(function(e){
     tick.classList.toggle('run', e.isIntersecting); }); }).observe(tick);
 })();
@@ -11164,7 +11135,7 @@ h1.anh-h1,#hero .ab-h1,#hero.xh .ab-h1,h1.hx-h,h1.dh-h,h1.pph-h1{font-size:var(-
   var arrive = function(){ sec.classList.add('in'); if(t0 === null) t0 = performance.now() + 900; RM ? still() : kick(); };
   if(!('IntersectionObserver' in window)){ live = true; arrive(); return; }
   new IntersectionObserver(function(es){ es.forEach(function(e){
-    if(e.target === sec && e.isIntersecting) arrive(); }); }, {threshold:.2}).observe(sec);
+    if(e.target === sec && e.isIntersecting) arrive(); }); }, {threshold:.02}).observe(sec);
   new IntersectionObserver(function(es){ es.forEach(function(e){
     live = e.isIntersecting; last = 0; if(live) kick(); }); }).observe(host);
 })();
@@ -11191,7 +11162,7 @@ h1.anh-h1,#hero .ab-h1,#hero.xh .ab-h1,h1.hx-h,h1.dh-h,h1.pph-h1{font-size:var(-
   if(!('IntersectionObserver' in window)){ sec.classList.add('in'); return; }
   new IntersectionObserver(function(es, ob){ es.forEach(function(e){
     if(!e.isIntersecting) return; sec.classList.add('in'); ob.unobserve(e.target); }); },
-    {threshold:.2}).observe(sec);
+    {threshold:.02}).observe(sec);
 })();
 </script>
 <script>
@@ -11202,7 +11173,7 @@ h1.anh-h1,#hero .ab-h1,#hero.xh .ab-h1,h1.hx-h,h1.dh-h,h1.pph-h1{font-size:var(-
   if(!('IntersectionObserver' in window)){ sec.classList.add('in'); return; }
   new IntersectionObserver(function(es, ob){ es.forEach(function(e){
     if(!e.isIntersecting) return; sec.classList.add('in'); ob.unobserve(e.target); }); },
-    {threshold:.2}).observe(sec);
+    {threshold:.02}).observe(sec);
 })();
 </script>
 <script>
@@ -11279,13 +11250,13 @@ h1.anh-h1,#hero .ab-h1,#hero.xh .ab-h1,h1.hx-h,h1.dh-h,h1.pph-h1{font-size:var(-
     .observe(s, {attributes:true, attributeFilter:['class']});
   if(!('IntersectionObserver' in window) || still){ s.classList.add('in'); return; }
   var io = new IntersectionObserver(function(e){ if(e[0].isIntersecting){ io.disconnect(); s.classList.add('in'); } },
-    {threshold:0, rootMargin:'0px 0px -20% 0px'}); io.observe(s); })();
+    {threshold:0, rootMargin:'0px 0px 0px 0px'}); io.observe(s); })();
 </script>
 <script>
 /* SOLUTION · 5: one arrival cue - words, the arrow drawn in the field, the cells */
 (function(){ var s = document.getElementById('more'); if(!s) return;
   if(!('IntersectionObserver' in window)){ s.classList.add('in'); return; }
-  var io = new IntersectionObserver(function(e){ if(e[0].isIntersecting){ s.classList.add('in'); io.disconnect(); } }, {threshold:.25});
+  var io = new IntersectionObserver(function(e){ if(e[0].isIntersecting){ s.classList.add('in'); io.disconnect(); } }, {threshold:.02});
   io.observe(s); })();
 </script>
 <script>
@@ -11293,7 +11264,7 @@ h1.anh-h1,#hero .ab-h1,#hero.xh .ab-h1,h1.hx-h,h1.dh-h,h1.pph-h1{font-size:var(-
 (function(){ var s = document.getElementById('aeo'); if(!s) return;
   if(!('IntersectionObserver' in window)){ s.classList.add('in'); return; }
   /* only once it is really reached: half the band in view, above the bottom 15% of the screen */
-  var io = new IntersectionObserver(function(e){ if(e[0].isIntersecting){ s.classList.add('in'); io.disconnect(); } }, {threshold:.5, rootMargin:'0px 0px -15% 0px'});
+  var io = new IntersectionObserver(function(e){ if(e[0].isIntersecting){ s.classList.add('in'); io.disconnect(); } }, {threshold:.15, rootMargin:'0px 0px 0px 0px'});
   io.observe(s);
   /* the band's padding: at least --ab-air of field above and below the content, rounded UP
      so the field is n lattice steps + one 12px square tall (a row on each edge) */
@@ -11333,7 +11304,7 @@ h1.anh-h1,#hero .ab-h1,#hero.xh .ab-h1,h1.hx-h,h1.dh-h,h1.pph-h1{font-size:var(-
       if(d){ e.preventDefault(); var n = (j + d + tabs.length) % tabs.length; show(n); tabs[n].focus(); } });
   });
   if(!('IntersectionObserver' in window)){ s.classList.add('in'); return; }
-  var io = new IntersectionObserver(function(e){ if(e[0].isIntersecting){ s.classList.add('in'); setTimeout(function(){ s.classList.add('ld'); }, 2600); io.disconnect(); } }, {rootMargin:'0px 0px -30% 0px'});
+  var io = new IntersectionObserver(function(e){ if(e[0].isIntersecting){ s.classList.add('in'); setTimeout(function(){ s.classList.add('ld'); }, 2600); io.disconnect(); } }, {rootMargin:'0px 0px 0px 0px'});
   io.observe(s.querySelector('.tb-g'));
 })();
 /* SOLUTION · FAQ: arrival + one question open at a time */
@@ -11345,16 +11316,11 @@ h1.anh-h1,#hero .ab-h1,#hero.xh .ab-h1,h1.hx-h,h1.dh-h,h1.pph-h1{font-size:var(-
     [].forEach.call(qs, function(x){ x.closest('.fq-i').classList.remove('open'); x.setAttribute('aria-expanded','false'); });
     if(!was){ i.classList.add('open'); b.setAttribute('aria-expanded','true'); } }); });
   if(!('IntersectionObserver' in window)){ s.classList.add('in'); return; }
-  var io = new IntersectionObserver(function(e){ if(e[0].isIntersecting){ s.classList.add('in'); io.disconnect(); } }, {rootMargin:'0px 0px -25% 0px'});
+  var io = new IntersectionObserver(function(e){ if(e[0].isIntersecting){ s.classList.add('in'); io.disconnect(); } }, {rootMargin:'0px 0px 0px 0px'});
   io.observe(s);
 })();
 </script>
-<!-- ORIAN ENTRY REVEAL (2026-11-05): sections with no entry animation of their own
-     rise and fade in, unit by unit, as they reach the screen. Units = the section's
-     content blocks (heading, text, button, picture) and, one level down, the items of
-     a grid or list. Built on `translate` + WAAPI so it never overrides a section's own
-     transform, transition, hover or tabs. Off under prefers-reduced-motion. -->
-<style>.rv-wait{opacity:0!important}
+<style>/* restored 9.12: page CSS that lived inside the reveal block (KP BENTO, inner hero...) - back in its old place */
 /* ---- THE ENGLISH STRIP RUNS AS THE HEBREW ONE (2026-11-10, client meeting):
    crumbled end on the RIGHT, links on the left; the words inside read LTR ---- */
 .ft-foot{direction:rtl}
@@ -11364,83 +11330,6 @@ h1.anh-h1,#hero .ab-h1,#hero.xh .ab-h1,h1.hx-h,h1.dh-h,h1.pph-h1{font-size:var(-
 /* the language switch at the strip's far end, as in Hebrew */
 .ft-foot .ft-legal{direction:rtl}
 </style>
-<script>(function(){
-  var T=[1, 2], STRONG='strong'==='strong';  /* the industry pages take the stronger profile (2026-11-05) */
-  if(!T.length||!('IntersectionObserver' in window)||!Element.prototype.animate) return;
-  if(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-  var RTL=(document.documentElement.getAttribute('dir')||getComputedStyle(document.documentElement).direction)==='rtl';
-  var EASE='cubic-bezier(.16,.84,.24,1)', VH=window.innerHeight,
-      DUR=STRONG?1150:1000, STEP=STRONG?150:90, MAXD=STRONG?900:720, DIST=STRONG?64:28;
-  var secs=[].filter.call(document.querySelectorAll('body section, body footer'),function(s){return !s.parentElement.closest('section')});
-  function box(e){return e.getBoundingClientRect()}
-  function kids(n){return [].filter.call(n.children,function(c){return !/^(SCRIPT|STYLE|TEMPLATE|BR)$/.test(c.tagName)})}
-  /* a picture, a line of type or a block of running text is never cut up */
-  function leaf(c){ if(/^(P|H1|H2|H3|H4|H5|H6|BUTTON|FIGURE|IMG|PICTURE|VIDEO|SVG|svg|CANVAS|IFRAME|LABEL|BLOCKQUOTE|INPUT|TEXTAREA|SELECT)$/.test(c.tagName)) return true;
-    for(var t=c.firstChild;t;t=t.nextSibling) if(t.nodeType===3&&/\S/.test(t.nodeValue)) return true;
-    var k=kids(c); return !k.length||k.every(function(x){return /^inline/.test(getComputedStyle(x).display)}) }
-  function decor(c){ var cs=getComputedStyle(c); if(cs.display==='none'||/^inline($|-)/.test(cs.display)&&cs.display!=='inline-block'&&cs.display!=='inline-flex'&&cs.display!=='inline-grid') return true;
-    if(c.getAttribute('aria-hidden')==='true'||(c instanceof SVGElement&&c.tagName.toLowerCase()!=='svg')) return true;
-    var b=box(c); if(b.width<20&&b.height<20) return true;
-    return (cs.position==='absolute'||cs.position==='fixed')&&b.width>=window.innerWidth*.8 }
-  function real(n){return kids(n).filter(function(x){return !decor(x)})}
-  function group(c){ if(leaf(c)) return false; var k=real(c); if(k.length<3) return false; 
-    /* a group = a run of LIKE items (cards, list rows): at most two kinds among them */
-    var t={}; k.forEach(function(x){t[x.tagName+'.'+(x.className||'').toString().split(' ')[0]]=1}); return Object.keys(t).length<=2 }
-  /* a row laid out side by side (text beside a picture, 2-4 columns) arrives column by column */
-  function row(c){ if(leaf(c)||!/grid|flex/.test(getComputedStyle(c).display)) return false;
-    var k=real(c), W=box(c).width; if(k.length<2||k.length>4) return false;
-    var a=box(k[0]), b=box(k[1]), ov=Math.min(a.bottom,b.bottom)-Math.max(a.top,b.top);
-    return k.every(function(x){return box(x).width>=W*.22}) && ov>Math.min(a.height,b.height)*.5 }
-  function tall(c){return !leaf(c)&&box(c).height>VH*.9&&real(c).length>1}
-  function units(s){ var root=s, k, out=[];
-    while((k=real(root)).length===1&&!leaf(k[0])) root=k[0];
-    /* a split container that paints a ground of its own (the grey lines between cards) fades
-       in with its first item, so its ground never shows up empty */
-    function ground(c){ var cs=getComputedStyle(c); return !/rgba\(0, 0, 0, 0\)|transparent/.test(cs.backgroundColor)||cs.backgroundImage!=='none'||parseFloat(cs.borderTopWidth)>0 }
-    function stack(c){ if(!STRONG||leaf(c)) return false; var k=real(c); return k.length>=2&&k.length<=5&&k.some(function(x){return /^H[1-4]$/.test(x.tagName)}) }
-    function push(c,lv){ if(lv<4&&(group(c)||row(c)||tall(c)||stack(c))){ if(ground(c)){ c.setAttribute('data-rv-ground',''); out.push(c) } real(c).forEach(function(x){push(x,lv+1)}); return } out.push(c) }
-    if(leaf(root)) out.push(root); else k.forEach(function(c){push(c,0)});
-    return out.filter(function(u){return box(u).height>0}) }
-  var wait=[], squares=[];
-  T.forEach(function(i){var s=secs[i]; if(s) units(s).forEach(function(u){u.classList.add('rv-wait'); wait.push(u)})});
-  document.documentElement.setAttribute('data-rv',wait.length);
-  function show(list){
-    list.sort(function(a,b){var A=box(a),B=box(b); return Math.abs(A.top-B.top)>24 ? A.top-B.top : (RTL ? B.right-A.right : A.left-B.left)});
-    list.forEach(function(u,n){ io.unobserve(u); var i=wait.indexOf(u); if(i<0) return; wait.splice(i,1); u.classList.remove('rv-wait');
-      if(u.hasAttribute('data-rv-ground')) u.animate([{opacity:0},{opacity:1}],{duration:700,easing:'ease-out',fill:'backwards'});
-      else if(STRONG&&pic(u)){ var d=Math.min(n*STEP,MAXD), im=u.querySelector('img,video')||u;
-        /* a picture is WIPED open from the reading edge while it settles out of a zoom */
-        u.animate([{clipPath:RTL?'inset(0 0 0 100%)':'inset(0 100% 0 0)'},{clipPath:'inset(0 0 0 0)'}],{duration:1300,delay:d,easing:'cubic-bezier(.76,0,.24,1)',fill:'backwards'});
-        im.animate([{scale:1.18},{scale:1}],{duration:1300,delay:d,easing:'cubic-bezier(.33,0,.2,1)',fill:'backwards'}) }
-      else if(STRONG&&card(u)) u.animate([{opacity:0,translate:'0 80px',scale:.92},{opacity:1,translate:'0 0',scale:1}],{duration:DUR,delay:Math.min(n*STEP,MAXD),easing:EASE,fill:'backwards'});
-      else u.animate([{opacity:0,translate:'0 '+DIST+'px'},{opacity:1,translate:'0 0'}],{duration:DUR,delay:Math.min(n*STEP,MAXD),easing:EASE,fill:'backwards'}) }) }
-  function pic(u){ if(/^(FIGURE|IMG|PICTURE|VIDEO)$/.test(u.tagName)) return true; var k=real(u); return k.length===1&&/^(IMG|PICTURE|VIDEO)$/.test(k[0].tagName) }
-  function card(u){ return u.tagName==='LI'||u.tagName==='ARTICLE' }
-  var io=new IntersectionObserver(function(es){ show(es.filter(function(e){return e.isIntersecting}).map(function(e){return e.target})) },{rootMargin:'0px 0px -8% 0px',threshold:0});
-  wait.forEach(function(u){io.observe(u)});
-  /* STRONG: a field of squares (an aria-hidden svg of rects) and the lone red point POP in, square
-     by square from the reading corner, as the field reaches the screen - the site's own motif */
-  if(STRONG) T.forEach(function(i){ var s=secs[i]; if(!s) return;
-    [].forEach.call(s.querySelectorAll('svg[aria-hidden="true"]'),function(svg){ var r=svg.querySelectorAll('rect'); if(r.length<8) return;
-      var q=[].map.call(r,function(x){ x.style.transformBox='fill-box'; x.style.transformOrigin='center'; x.classList.add('rv-wait');
-        var b=x.getBBox(), vb=svg.viewBox.baseVal, w=vb&&vb.width||svg.getBoundingClientRect().width;
-        return {el:x,k:(RTL?w-(b.x+b.width):b.x)+b.y} }).sort(function(a,b){return a.k-b.k});
-      var o=new IntersectionObserver(function(es){ if(!es[0].isIntersecting) return; o.disconnect();
-        q.forEach(function(e,n){ e.el.classList.remove('rv-wait');
-          e.el.animate([{opacity:0,scale:0},{opacity:1,scale:1}],{duration:520,delay:200+n*32,easing:'cubic-bezier(.34,1.56,.64,1)',fill:'backwards'}) }) },{rootMargin:'0px 0px -12% 0px'});
-      o.observe(svg); squares.push(function(){ o.disconnect(); q.forEach(function(e){e.el.classList.remove('rv-wait')}) }) });
-    [].forEach.call(s.querySelectorAll('i[aria-hidden="true"]'),function(pt){ var b=box(pt); if(b.width>24||b.height>24||!b.width) return;
-      pt.classList.add('rv-wait');
-      var o=new IntersectionObserver(function(es){ if(!es[0].isIntersecting) return; o.disconnect(); pt.classList.remove('rv-wait');
-        pt.animate([{opacity:0,scale:0},{opacity:1,scale:1.6,offset:.6},{opacity:1,scale:1}],{duration:700,easing:'cubic-bezier(.16,.84,.24,1)',fill:'backwards'}) },{rootMargin:'0px 0px -12% 0px'});
-      o.observe(pt); squares.push(function(){ o.disconnect(); pt.classList.remove('rv-wait') }) }) });
-  /* the safety net: anything the observer missed (a fling, a jump) is shown the moment it is above the screen's foot */
-  var pend=0; function sweep(){ pend=0; var h=window.innerHeight, due=wait.filter(function(u){var r=box(u); return r.height>0&&r.top<h*.98}); if(due.length) show(due);
-    [].forEach.call(document.querySelectorAll('rect.rv-wait,i.rv-wait'),function(x){ if(box(x).top<h*.98-200) x.classList.remove('rv-wait') }) }
-  window.addEventListener('scroll',function(){ if(!pend){ pend=1; setTimeout(sweep,120) } },{passive:true});
-  window.addEventListener('resize',sweep);
-})();</script>
-<!-- /ORIAN ENTRY REVEAL -->
 <style>
 /* ==== THE NAV KNOWS WHERE YOU ARE (2026-11-11) ==========================================
    The page you are on is marked in the bar AND in the menu, in the hover's own look:
@@ -11494,5 +11383,196 @@ h1.anh-h1,#hero .ab-h1,#hero.xh .ab-h1,h1.hx-h,h1.dh-h,h1.pph-h1{font-size:var(-
   html[dir="ltr"] #hero.ix .ix-top>.sol-p,html[dir="ltr"] #hero.ix .ix-side>.sol-p:first-child{margin-top:calc(var(--fs-sec) * .185 - .464em)}
 }
 </style>
+<style>/* r29:shared-blocks */
+/* r29:shared-blocks 2026-12-08 - three blocks reused across the industry pages, all off templates the site already has:
+   1 service link cards = contact's #routes cards (kp-4 + kp-l/kp-a), no icon
+   2 three capabilities  = the industry bento under r24:even (all grey, three across), title + line
+   3 two photo cards     = land's .lc (r28), freed from #ports so any section can carry it */
+.lc{margin-inline:var(--cx);margin-top:var(--sp-6)}
+.lc-g{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--gin)}
+.lc-i{position:relative;margin:0;min-width:0}
+.lc-ph{display:block;height:clamp(380px,34vw,520px);background-size:cover;background-position:center}
+.lc-tx{position:absolute;bottom:0;inset-inline-start:0;max-width:min(78%,30em);background:#fff;padding:var(--sp-5) var(--gin)}
+.lc-tx::before{content:"";position:absolute;top:-6px;inset-inline-start:-6px;width:12px;height:12px;background:var(--red)}
+.lc-t{display:block;font-size:var(--fs-name);font-weight:500;line-height:1.25;color:var(--ink)}
+.lc-d{display:block;font-size:var(--fs-text);line-height:1.65;color:var(--ink);margin-top:var(--sp-2,8px)}
+.lc-note{position:relative;margin:var(--sp-6) 0 0;padding-top:var(--sp-4);border-top:1px solid var(--line,#d9dadc);font-size:var(--fs-text);line-height:1.65;color:var(--ink);max-width:56em}
+.lc-note::before{content:"";position:absolute;top:-6px;inset-inline-start:0;width:11px;height:11px;background:var(--red)}
+.lc-note b{display:block;font-size:var(--fs-lede);font-weight:500;margin-bottom:var(--sp-1)}
+.lc-note a{display:inline-block;margin-top:var(--sp-2);color:var(--ink);font-weight:500;text-decoration:underline;text-underline-offset:.25em;text-decoration-color:var(--red)}
+@media (max-width:900px){.lc-g{grid-template-columns:minmax(0,1fr)}.lc-ph{height:auto;aspect-ratio:16/10}.lc-tx{position:relative;max-width:none}.lc-below .lc-ph{height:auto;width:100%}}
+/* .lc-below: when a card carries more than one line, the words stand UNDER the picture (Einat's own mockup) instead of on a tile over it; the red corner square stays on the words' corner */
+.lc-below .lc-ph{height:clamp(300px,26vw,400px)}
+.lc-below .lc-tx{position:relative;max-width:none;padding:var(--sp-4) 0 0}
+.lc-below .lc-tx::before{top:var(--sp-4);inset-inline-start:auto;inset-inline-end:calc(100% + 0px);display:none}
+.lc-below .lc-t::before{content:"";display:inline-block;width:11px;height:11px;background:var(--red);margin-inline-end:var(--sp-2);vertical-align:.15em}
+</style>
+<style>/* r30:faq-long */
+#faq .fq-h.fq-long > span{white-space:normal;hyphens:manual;-webkit-hyphens:manual}
+@media (max-width:900px){#hero.ix .ab-h1 > span{white-space:normal}}
+</style>
+<style>/* r3:red - client 30.11: the hero heading's second half in red, like every other page (industries added 9.12) */
+#hero .ab-h1 .bd{color:var(--red)!important}
+</style>
+<style>
+/* r26:hero-cols - client 30.11 ("not a static block of text in a template", "a correct division of the text"), her pick
+   2026-12-08 = option ג of _hero-p-options: the hero's paragraphs go under the heading as columns side by side, each on
+   a hairline with a red point; all one size (her ask the same day). Text untouched, split at its own line breaks. */
+#hero.ix .hp{min-width:0}
+#hero.ix .hp .hp-i{position:relative;margin:0;padding-top:var(--sp-4);border-top:1px solid rgba(20,22,25,.18);font-size:inherit;line-height:1.6;color:var(--ink);font-weight:inherit}
+#hero.ix .hp .hp-i::before{content:"";position:absolute;top:-6px;inset-inline-start:0;width:11px;height:11px;background:var(--red)}
+@media (min-width:901px){
+  #hero.ix .ix-top{grid-template-columns:minmax(0,1fr)!important}
+  #hero.ix .ix-top>.hp,#hero.ix .ix-top>.ix-side{grid-column:1/-1!important;grid-row:4!important;align-self:start;margin-top:var(--sp-5)!important;max-width:none!important}
+  #hero.ix .hp{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:var(--gin);max-width:none!important;margin-top:0}
+  #hero.ix .ix-top>.hp{margin-top:var(--sp-5)!important}
+  #hero.ix .ix-side>.hp,html[dir="ltr"] #hero.ix .ix-side>.hp{margin-top:0!important}
+}
+@media (max-width:900px){
+  #hero.ix .hp{display:grid;gap:var(--sp-4);margin-top:var(--sp-4)}
+}
+#hero.ix .ix-side .xh-cta{margin-top:var(--sp-5)}
+#hero.ix .hp .hp-i{animation:hpIn .8s cubic-bezier(.2,.7,.2,1) both;animation-delay:calc(.55s + var(--i) * .22s)}
+@keyframes hpIn{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){#hero.ix .hp .hp-i{animation:none}}
+</style>
+<style>/* r52:head-lh - one gap between the two lines of every two-part heading: the larger one (1.05, as in the heroes, FAQ and closing CTA) */
+:is(h1,h2,h3):has(> .bd){line-height:1.05!important}
+</style>
+<style>/* r53:mobile - client mobile round 9.12:
+   (1) numbered cards never stand two abreast on a phone - one card per row, full width;
+   (3) a card with a title only is as tall as its title, no fixed 200px floor;
+   (2) logistics centres: the list first, then the map; the centre popup floats with air around it, not edge to edge */
+@media (max-width:600px){
+  html body .kp .kp-g > .kp-i:is(.kp-i,#_r53){grid-column:1 / -1!important}
+  html body .kp .kp-g > .kp-i{min-height:0!important}
+}
+@media (max-width:900px){
+  #centres .lcm-map{order:1!important;margin-top:var(--sp-4)}
+  .lcd,.lcd[open]{width:calc(100vw - 32px)!important;max-width:calc(100vw - 32px)!important;height:fit-content!important;max-height:calc(100dvh - 64px)!important;margin:auto!important;inset:0!important}
+  .lcd-tx{padding:var(--sp-5) var(--sp-4) var(--sp-4)!important}
+  .lcd-h{padding-inline-end:44px}
+  .lcd-h{font-size:var(--fs-name)!important}
+  .lcd-l{margin-top:var(--sp-4)!important;gap:var(--sp-3)!important}
+  .lcd-l>div{padding-top:var(--sp-2)!important}
+  .lcd-l dd{font-size:var(--fs-text)!important}
+  /* the popup: the close button is a white square standing on the photo's corner, the photo fills its band edge to edge, the type has its own air under it */
+  .lcd-in{position:relative}
+  .lcd-tx{position:static!important;padding:var(--sp-5) var(--sp-4) var(--sp-5)!important}
+  .lcd-x{position:absolute!important;top:12px!important;inset-inline-end:12px!important;width:40px!important;height:40px!important;background:#fff!important;z-index:2}
+  .lcd:not(:has(.lcx-ph img)) .lcd-x{top:var(--sp-4)!important}
+  .lcd{scrollbar-width:none}
+  .lcd::-webkit-scrollbar{display:none}
+  .lcd .lcx-ph{aspect-ratio:16/9!important;padding:0!important;border:0!important;overflow:hidden}
+  .lcd .lcx-ph:has(img)::before{display:none!important}
+  .lcd .lcx-ph img{flex:1 1 auto;display:block;width:100%!important;height:100%!important;object-fit:cover!important;margin:0}
+  .lcd:has(.lcx-ph img) .lcd-h{padding-inline-end:0}
+}
+</style>
+<style>/* r55:en-size - Lato draws its lowercase lower than Google Sans draws Hebrew (x-height .50 vs Hebrew body .55
+   of the size), so the same font-size read about 10% smaller in English. Every face here is scaled to an
+   x-height of .53 of its size: the English grows ~6% and its capitals still stand under the Hebrew ascenders. */
+html{font-size-adjust:ex-height .53}
+</style>
+<!-- ORIAN ENTRY REVEAL (2026-11-05, heading-first + re-audit 2026-12-09): sections with no entry animation of their own
+     rise and fade in, unit by unit, as they reach the screen. Units = the section's
+     content blocks (heading, text, button, picture) and, one level down, the items of
+     a grid or list. Built on `translate` + WAAPI so it never overrides a section's own
+     transform, transition, hover or tabs. Off under prefers-reduced-motion. -->
+<style>.rv-wait{opacity:0!important}</style>
+<script>(function(){
+  var T=[1, 2, 3, 4], STRONG='strong'==='strong';  /* the industry pages take the stronger profile (2026-11-05) */
+  if(!T.length||!('IntersectionObserver' in window)||!Element.prototype.animate) return;
+  if(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  var RTL=(document.documentElement.getAttribute('dir')||getComputedStyle(document.documentElement).direction)==='rtl';
+  var EASE='cubic-bezier(.16,.84,.24,1)', VH=window.innerHeight,
+      DUR=STRONG?850:700, STEP=STRONG?80:55, MAXD=STRONG?420:330, DIST=STRONG?64:28;
+  var secs=[].filter.call(document.querySelectorAll('body section, body footer'),function(s){return !s.parentElement.closest('section')});
+  function box(e){return e.getBoundingClientRect()}
+  function kids(n){return [].filter.call(n.children,function(c){return !/^(SCRIPT|STYLE|TEMPLATE|BR)$/.test(c.tagName)})}
+  /* a picture, a line of type or a block of running text is never cut up */
+  function leaf(c){ if(/^(P|H1|H2|H3|H4|H5|H6|BUTTON|FIGURE|IMG|PICTURE|VIDEO|SVG|svg|CANVAS|IFRAME|LABEL|BLOCKQUOTE|INPUT|TEXTAREA|SELECT)$/.test(c.tagName)) return true;
+    for(var t=c.firstChild;t;t=t.nextSibling) if(t.nodeType===3&&/\S/.test(t.nodeValue)) return true;
+    var k=kids(c); return !k.length||k.every(function(x){return /^inline/.test(getComputedStyle(x).display)}) }
+  function decor(c){ var cs=getComputedStyle(c); if(cs.display==='none'||/^inline($|-)/.test(cs.display)&&cs.display!=='inline-block'&&cs.display!=='inline-flex'&&cs.display!=='inline-grid') return true;
+    if(c.getAttribute('aria-hidden')==='true'||(c instanceof SVGElement&&c.tagName.toLowerCase()!=='svg')) return true;
+    var b=box(c); if(b.width<20&&b.height<20) return true;
+    return (cs.position==='absolute'||cs.position==='fixed')&&b.width>=window.innerWidth*.8 }
+  function real(n){return kids(n).filter(function(x){return !decor(x)})}
+  function group(c){ if(leaf(c)) return false; var k=real(c); if(k.length<3) return false; 
+    /* a group = a run of LIKE items (cards, list rows): at most two kinds among them */
+    var t={}; k.forEach(function(x){t[x.tagName+'.'+(x.className||'').toString().split(' ')[0]]=1}); return Object.keys(t).length<=2 }
+  /* a row laid out side by side (text beside a picture, 2-4 columns) arrives column by column */
+  function row(c){ if(leaf(c)||!/grid|flex/.test(getComputedStyle(c).display)) return false;
+    var k=real(c), W=box(c).width; if(k.length<2||k.length>4) return false;
+    var a=box(k[0]), b=box(k[1]), ov=Math.min(a.bottom,b.bottom)-Math.max(a.top,b.top);
+    return k.every(function(x){return box(x).width>=W*.22}) && ov>Math.min(a.height,b.height)*.5 }
+  function tall(c){return !leaf(c)&&box(c).height>VH*.9&&real(c).length>1}
+  function units(s){ var root=s, k, out=[];
+    while((k=real(root)).length===1&&!leaf(k[0])) root=k[0];
+    /* a split container that paints a ground of its own (the grey lines between cards) fades
+       in with its first item, so its ground never shows up empty */
+    function ground(c){ var cs=getComputedStyle(c); return !/rgba\(0, 0, 0, 0\)|transparent/.test(cs.backgroundColor)||cs.backgroundImage!=='none'||parseFloat(cs.borderTopWidth)>0 }
+    function stack(c){ if(!STRONG||leaf(c)) return false; var k=real(c); return k.length>=2&&k.length<=5&&k.some(function(x){return /^H[1-4]$/.test(x.tagName)}) }
+    function push(c,lv){ if(lv<4&&(group(c)||row(c)||tall(c)||stack(c))){ if(ground(c)){ c.setAttribute('data-rv-ground',''); out.push(c) } real(c).forEach(function(x){push(x,lv+1)}); return } out.push(c) }
+    if(leaf(root)) out.push(root); else k.forEach(function(c){push(c,0)});
+    return out.filter(function(u){return box(u).height>0}) }
+  var wait=[], squares=[];
+  /* 9.12 (hers): EVERY section after the hero now takes part. A unit that already waits on an
+     entry of its own (it or something inside it is held at opacity 0 on load) is left to it,
+     and a section with a pinned (sticky) part is left whole, so nothing animates twice. */
+  function own(u){ if(+getComputedStyle(u).opacity<.05) return true; var a=u.querySelectorAll('*');
+    for(var i=0;i<a.length;i++){ if(+getComputedStyle(a[i]).opacity<.05&&box(a[i]).width>20) return true } return false }
+  function pinned(s){ var a=s.querySelectorAll('*'); for(var i=0;i<a.length;i++) if(getComputedStyle(a[i]).position==='sticky') return true; return false }
+  T.forEach(function(i){var s=secs[i]; if(s&&!pinned(s)) units(s).forEach(function(u){ if(own(u)) return; u.classList.add('rv-wait'); wait.push(u)})});
+  document.documentElement.setAttribute('data-rv',wait.length);
+  /* 9.12 (hers): the HEADING always arrives first. A section's heading unit is pulled into
+     whatever batch first reaches the screen, sorted ahead of it, and the rest of that
+     section waits until the heading has had a beat to land, even across batches. */
+  function sx(u){ for(var i=0;i<secs.length;i++) if(secs[i].contains(u)) return i; return -1 }
+  function head(u){ return /^H[12]$/.test(u.tagName)||!!(u.querySelector&&u.querySelector('h1,h2')) }
+  var hs={}, LAG=STRONG?160:120;
+  function show(list){
+    list.slice().forEach(function(u){ var s=sx(u); wait.forEach(function(w){ if(sx(w)===s&&head(w)&&list.indexOf(w)<0) list.push(w) }) });
+    list.sort(function(a,b){ var sa=sx(a), sb=sx(b); if(sa!==sb) return sa-sb; var ha=head(a)?0:1, hb=head(b)?0:1; if(ha!==hb) return ha-hb;
+      var A=box(a),B=box(b); return Math.abs(A.top-B.top)>24 ? A.top-B.top : (RTL ? B.right-A.right : A.left-B.left)});
+    var now=performance.now();
+    list.forEach(function(u,n){ io.unobserve(u); var i=wait.indexOf(u); if(i<0) return; wait.splice(i,1); u.classList.remove('rv-wait');
+      var s=sx(u), dl=Math.min(n*STEP,MAXD);
+      if(head(u)){ if(!(s in hs)) hs[s]=now+dl } else if(s in hs) dl=Math.max(dl,hs[s]+LAG-now);
+      if(u.hasAttribute('data-rv-ground')) u.animate([{opacity:0},{opacity:1}],{duration:700,delay:dl,easing:'ease-out',fill:'backwards'});
+      else if(STRONG&&pic(u)){ var d=dl, im=u.querySelector('img,video')||u;
+        /* a picture is WIPED open from the reading edge while it settles out of a zoom */
+        u.animate([{clipPath:RTL?'inset(0 0 0 100%)':'inset(0 100% 0 0)'},{clipPath:'inset(0 0 0 0)'}],{duration:1300,delay:d,easing:'cubic-bezier(.76,0,.24,1)',fill:'backwards'});
+        im.animate([{scale:1.18},{scale:1}],{duration:1300,delay:d,easing:'cubic-bezier(.33,0,.2,1)',fill:'backwards'}) }
+      else if(STRONG&&card(u)) u.animate([{opacity:0,translate:'0 80px',scale:.92},{opacity:1,translate:'0 0',scale:1}],{duration:DUR,delay:dl,easing:EASE,fill:'backwards'});
+      else u.animate([{opacity:0,translate:'0 '+DIST+'px'},{opacity:1,translate:'0 0'}],{duration:DUR,delay:dl,easing:EASE,fill:'backwards'}) }) }
+  function pic(u){ if(/^(FIGURE|IMG|PICTURE|VIDEO)$/.test(u.tagName)) return true; var k=real(u); return k.length===1&&/^(IMG|PICTURE|VIDEO)$/.test(k[0].tagName) }
+  function card(u){ return u.tagName==='LI'||u.tagName==='ARTICLE' }
+  var io=new IntersectionObserver(function(es){ show(es.filter(function(e){return e.isIntersecting}).map(function(e){return e.target})) },{rootMargin:'0px 0px 0px 0px',threshold:0});
+  wait.forEach(function(u){io.observe(u)});
+  /* STRONG: a field of squares (an aria-hidden svg of rects) and the lone red point POP in, square
+     by square from the reading corner, as the field reaches the screen - the site's own motif */
+  if(STRONG) T.forEach(function(i){ var s=secs[i]; if(!s) return;
+    [].forEach.call(s.querySelectorAll('svg[aria-hidden="true"]'),function(svg){ var r=svg.querySelectorAll('rect'); if(r.length<8) return;
+      var q=[].map.call(r,function(x){ x.style.transformBox='fill-box'; x.style.transformOrigin='center'; x.classList.add('rv-wait');
+        var b=x.getBBox(), vb=svg.viewBox.baseVal, w=vb&&vb.width||svg.getBoundingClientRect().width;
+        return {el:x,k:(RTL?w-(b.x+b.width):b.x)+b.y} }).sort(function(a,b){return a.k-b.k});
+      var o=new IntersectionObserver(function(es){ if(!es[0].isIntersecting) return; o.disconnect();
+        q.forEach(function(e,n){ e.el.classList.remove('rv-wait');
+          e.el.animate([{opacity:0,scale:0},{opacity:1,scale:1}],{duration:520,delay:60+n*20,easing:'cubic-bezier(.34,1.56,.64,1)',fill:'backwards'}) }) },{rootMargin:'0px 0px 0px 0px'});
+      o.observe(svg); squares.push(function(){ o.disconnect(); q.forEach(function(e){e.el.classList.remove('rv-wait')}) }) });
+    [].forEach.call(s.querySelectorAll('i[aria-hidden="true"]'),function(pt){ var b=box(pt); if(b.width>24||b.height>24||!b.width) return;
+      pt.classList.add('rv-wait');
+      var o=new IntersectionObserver(function(es){ if(!es[0].isIntersecting) return; o.disconnect(); pt.classList.remove('rv-wait');
+        pt.animate([{opacity:0,scale:0},{opacity:1,scale:1.6,offset:.6},{opacity:1,scale:1}],{duration:700,easing:'cubic-bezier(.16,.84,.24,1)',fill:'backwards'}) },{rootMargin:'0px 0px 0px 0px'});
+      o.observe(pt); squares.push(function(){ o.disconnect(); pt.classList.remove('rv-wait') }) }) });
+  /* the safety net: anything the observer missed (a fling, a jump) is shown the moment it is above the screen's foot */
+  var pend=0; function sweep(){ pend=0; var h=window.innerHeight, due=wait.filter(function(u){var r=box(u); return r.height>0&&r.top<h*.98}); if(due.length) show(due);
+    [].forEach.call(document.querySelectorAll('rect.rv-wait,i.rv-wait'),function(x){ if(box(x).top<h*.98-200) x.classList.remove('rv-wait') }) }
+  window.addEventListener('scroll',function(){ if(!pend){ pend=1; setTimeout(sweep,120) } },{passive:true});
+  window.addEventListener('resize',sweep);
+})();</script>
+<!-- /ORIAN ENTRY REVEAL -->
 </body>
 </html>
