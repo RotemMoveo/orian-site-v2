@@ -11599,6 +11599,19 @@ html body .kp.kp-bento:not(.kp-even) .kp-g .kp-i:last-child:nth-child(odd){grid-
   .lcd:has(.lcx-ph img) .lcd-h{padding-inline-end:0}
 }
 </style>
+<style>/* r56:two-beats - the sections with an entry of their own follow the same rule as the rest (hers, 10.12):
+   the heading first, then everything else together one beat later, never before it */
+.fq .fq-h{transition-delay:0s!important}
+.fq .fq-side > :not(.fq-h),.fq .fq-i{transition-delay:.2s!important}
+.fq .fq-side > *,.fq .fq-i{transition-duration:.6s,.7s!important}
+.tp .tp-t{--dl:0s!important}
+.tp .tp-bk,.tp .tp-d{--dl:.2s!important}
+.tp .tp-fx{transition-delay:.2s!important}
+.dm .dm-map{opacity:0;transition:opacity .6s ease .2s}
+.dm.in .dm-map{opacity:1}
+.dm .dm-h{transition-delay:calc(.2s + var(--i) * 40ms)!important}
+@media (prefers-reduced-motion:reduce){.dm .dm-map{opacity:1;transition:none}}
+</style>
 <!-- ORIAN ENTRY REVEAL (2026-11-05, heading-first + re-audit 2026-12-09): sections with no entry animation of their own
      rise and fade in, unit by unit, as they reach the screen. Units = the section's
      content blocks (heading, text, button, picture) and, one level down, the items of
@@ -11611,7 +11624,7 @@ html body .kp.kp-bento:not(.kp-even) .kp-g .kp-i:last-child:nth-child(odd){grid-
   if(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches) return;
   var RTL=(document.documentElement.getAttribute('dir')||getComputedStyle(document.documentElement).direction)==='rtl';
   var EASE='cubic-bezier(.16,.84,.24,1)', VH=window.innerHeight,
-      DUR=STRONG?850:700, STEP=STRONG?80:55, MAXD=STRONG?420:330, DIST=STRONG?64:28;
+      DUR=STRONG?650:600, STEP=STRONG?80:55, MAXD=STRONG?420:330, DIST=STRONG?64:28;
   var secs=[].filter.call(document.querySelectorAll('body section, body footer'),function(s){return !s.parentElement.closest('section')});
   function box(e){return e.getBoundingClientRect()}
   function kids(n){return [].filter.call(n.children,function(c){return !/^(SCRIPT|STYLE|TEMPLATE|BR)$/.test(c.tagName)})}
@@ -11656,22 +11669,24 @@ html body .kp.kp-bento:not(.kp-even) .kp-g .kp-i:last-child:nth-child(odd){grid-
      section waits until the heading has had a beat to land, even across batches. */
   function sx(u){ for(var i=0;i<secs.length;i++) if(secs[i].contains(u)) return i; return -1 }
   function head(u){ return /^H[12]$/.test(u.tagName)||!!(u.querySelector&&u.querySelector('h1,h2')) }
-  var hs={}, LAG=STRONG?160:120;
+  var hs={}, LAG=STRONG?200:180;
+  /* 10.12 (hers): TWO beats per section, no more. The moment any part of a section reaches the screen,
+     the whole section comes: its heading first, then everything else TOGETHER one beat later. No picture
+     wipe, no card zoom, no item-by-item stagger - and nothing of a section may show before its heading. */
   function show(list){
-    list.slice().forEach(function(u){ var s=sx(u); wait.forEach(function(w){ if(sx(w)===s&&head(w)&&list.indexOf(w)<0) list.push(w) }) });
-    list.sort(function(a,b){ var sa=sx(a), sb=sx(b); if(sa!==sb) return sa-sb; var ha=head(a)?0:1, hb=head(b)?0:1; if(ha!==hb) return ha-hb;
-      var A=box(a),B=box(b); return Math.abs(A.top-B.top)>24 ? A.top-B.top : (RTL ? B.right-A.right : A.left-B.left)});
+    var on={}; list.forEach(function(u){ on[sx(u)]=1 });
+    wait.slice().forEach(function(w){ if(on[sx(w)]&&list.indexOf(w)<0) list.push(w) });
+    list.sort(function(a,b){ return (head(a)?0:1)-(head(b)?0:1) });
     var now=performance.now();
-    list.forEach(function(u,n){ io.unobserve(u); var i=wait.indexOf(u); if(i<0) return; wait.splice(i,1); u.classList.remove('rv-wait');
-      var s=sx(u), dl=Math.min(n*STEP,MAXD);
-      if(head(u)){ if(!(s in hs)) hs[s]=now+dl } else if(s in hs) dl=Math.max(dl,hs[s]+LAG-now);
-      if(u.hasAttribute('data-rv-ground')) u.animate([{opacity:0},{opacity:1}],{duration:700,delay:dl,easing:'ease-out',fill:'backwards'});
-      else if(STRONG&&pic(u)){ var d=dl, im=u.querySelector('img,video')||u;
-        /* a picture is WIPED open from the reading edge while it settles out of a zoom */
-        u.animate([{clipPath:RTL?'inset(0 0 0 100%)':'inset(0 100% 0 0)'},{clipPath:'inset(0 0 0 0)'}],{duration:1300,delay:d,easing:'cubic-bezier(.76,0,.24,1)',fill:'backwards'});
-        im.animate([{scale:1.18},{scale:1}],{duration:1300,delay:d,easing:'cubic-bezier(.33,0,.2,1)',fill:'backwards'}) }
-      else if(STRONG&&card(u)) u.animate([{opacity:0,translate:'0 80px',scale:.92},{opacity:1,translate:'0 0',scale:1}],{duration:DUR,delay:dl,easing:EASE,fill:'backwards'});
+    list.forEach(function(u){ io.unobserve(u); var i=wait.indexOf(u); if(i<0) return; wait.splice(i,1); u.classList.remove('rv-wait');
+      var s=sx(u), dl;
+      if(head(u)){ dl=0; if(!(s in hs)) hs[s]=now } else dl=(s in hs)?Math.max(0,hs[s]+LAG-now):0;
+      if(u.hasAttribute('data-rv-ground')) u.animate([{opacity:0},{opacity:1}],{duration:500,delay:dl,easing:'ease-out',fill:'backwards'});
       else u.animate([{opacity:0,translate:'0 '+DIST+'px'},{opacity:1,translate:'0 0'}],{duration:DUR,delay:dl,easing:EASE,fill:'backwards'}) }) }
+  /* a decoration (a field of squares, a lone point) never beats its section's heading: it pulls the
+     section in and lands with the second beat */
+  function after(el){ var s=sx(el); if(wait.some(function(w){return sx(w)===s})) show(wait.filter(function(w){return sx(w)===s}));
+    return (s in hs)?Math.max(0,hs[s]+LAG-performance.now()):0 }
   function pic(u){ if(/^(FIGURE|IMG|PICTURE|VIDEO)$/.test(u.tagName)) return true; var k=real(u); return k.length===1&&/^(IMG|PICTURE|VIDEO)$/.test(k[0].tagName) }
   function card(u){ return u.tagName==='LI'||u.tagName==='ARTICLE' }
   var io=new IntersectionObserver(function(es){ show(es.filter(function(e){return e.isIntersecting}).map(function(e){return e.target})) },{rootMargin:'0px 0px 0px 0px',threshold:0});
@@ -11683,14 +11698,14 @@ html body .kp.kp-bento:not(.kp-even) .kp-g .kp-i:last-child:nth-child(odd){grid-
       var q=[].map.call(r,function(x){ x.style.transformBox='fill-box'; x.style.transformOrigin='center'; x.classList.add('rv-wait');
         var b=x.getBBox(), vb=svg.viewBox.baseVal, w=vb&&vb.width||svg.getBoundingClientRect().width;
         return {el:x,k:(RTL?w-(b.x+b.width):b.x)+b.y} }).sort(function(a,b){return a.k-b.k});
-      var o=new IntersectionObserver(function(es){ if(!es[0].isIntersecting) return; o.disconnect();
+      var o=new IntersectionObserver(function(es){ if(!es[0].isIntersecting) return; o.disconnect(); var base=after(svg);
         q.forEach(function(e,n){ e.el.classList.remove('rv-wait');
-          e.el.animate([{opacity:0,scale:0},{opacity:1,scale:1}],{duration:520,delay:60+n*20,easing:'cubic-bezier(.34,1.56,.64,1)',fill:'backwards'}) }) },{rootMargin:'0px 0px 0px 0px'});
+          e.el.animate([{opacity:0,scale:0},{opacity:1,scale:1}],{duration:420,delay:base+Math.min(n*5,200),easing:'cubic-bezier(.34,1.56,.64,1)',fill:'backwards'}) }) },{rootMargin:'0px 0px 0px 0px'});
       o.observe(svg); squares.push(function(){ o.disconnect(); q.forEach(function(e){e.el.classList.remove('rv-wait')}) }) });
     [].forEach.call(s.querySelectorAll('i[aria-hidden="true"]'),function(pt){ var b=box(pt); if(b.width>24||b.height>24||!b.width) return;
       pt.classList.add('rv-wait');
-      var o=new IntersectionObserver(function(es){ if(!es[0].isIntersecting) return; o.disconnect(); pt.classList.remove('rv-wait');
-        pt.animate([{opacity:0,scale:0},{opacity:1,scale:1.6,offset:.6},{opacity:1,scale:1}],{duration:700,easing:'cubic-bezier(.16,.84,.24,1)',fill:'backwards'}) },{rootMargin:'0px 0px 0px 0px'});
+      var o=new IntersectionObserver(function(es){ if(!es[0].isIntersecting) return; o.disconnect(); var base=after(pt); pt.classList.remove('rv-wait');
+        pt.animate([{opacity:0,scale:0},{opacity:1,scale:1.6,offset:.6},{opacity:1,scale:1}],{duration:500,delay:base,easing:'cubic-bezier(.16,.84,.24,1)',fill:'backwards'}) },{rootMargin:'0px 0px 0px 0px'});
       o.observe(pt); squares.push(function(){ o.disconnect(); pt.classList.remove('rv-wait') }) }) });
   /* the safety net: anything the observer missed (a fling, a jump) is shown the moment it is above the screen's foot */
   var pend=0; function sweep(){ pend=0; var h=window.innerHeight, due=wait.filter(function(u){var r=box(u); return r.height>0&&r.top<h*.98}); if(due.length) show(due);
