@@ -27,8 +27,8 @@ location.replace(f.replace(/\.html$/,'-en.html')+location.search+location.hash)}
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Assistant:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="preload" as="image" href="files/hero-video-7-poster.jpg">
-<link rel="preload" as="video" href="files/hero-video-7.mp4" type="video/mp4">
+<link rel="preload" as="image" href="files/hero-video-8-poster.jpg">
+<link rel="preload" as="video" href="files/hero-video-8.mp4" type="video/mp4">
 <style>
 /* ===== PARKED FACES (2026-09-08) =====================================
    Atlas, Almoni and NewFont below are NO LONGER SET BY ANY RULE — the page
@@ -7803,10 +7803,10 @@ main:focus{outline:none}
 
   
   <div class="pz-film" id="pzFilm" aria-hidden="true">
-    <img class="pz-src" id="pzStill" src="files/hero-video-7-poster.jpg" alt="">
+    <img class="pz-src" id="pzStill" src="files/hero-video-8-poster.jpg" alt="">
     <video class="pz-src" id="pzVid" muted loop playsinline autoplay preload="auto"
            disablepictureinpicture tabindex="-1">
-      <source src="files/hero-video-7.mp4" type="video/mp4">
+      <source src="files/hero-video-8.mp4" type="video/mp4">
     </video>
     <canvas class="pz-mosaic" id="pzMosaic"></canvas>
     <div class="pz-shade"></div>
@@ -7836,8 +7836,8 @@ main:focus{outline:none}
       
       <div class="tc-foot">
         <span class="pz-hd"><span class="nt-sq" aria-hidden="true"></span><span class="tc-eyebrow" id="trackTitle">Shipment Tracking</span></span>
-        <div class="tc-type"><button type="button" class="tt-btn" aria-haspopup="listbox" aria-expanded="false"><span class="tt-val">Shipment type</span><svg class="tt-chev" viewBox="0 0 12 8" aria-hidden="true"><path d="M1 1.5l5 5 5-5"/></svg></button><ul class="tt-list" role="listbox" aria-label="Shipment type"><li role="option" tabindex="-1" aria-selected="false">Express &amp; E-Commerce Shipments</li><li role="option" tabindex="-1" aria-selected="false">Domestic</li><li role="option" tabindex="-1" aria-selected="false">International Freight</li></ul><input type="hidden" name="shipmentType"></div>
-        <form class="tc-form" onsubmit="return false">
+        <span class="trk-dv d1" aria-hidden="true"></span><div class="tc-type"><button type="button" class="tt-btn" aria-haspopup="listbox" aria-expanded="false"><span class="tt-val">Shipment type</span><svg class="tt-chev" viewBox="0 0 12 8" aria-hidden="true"><path d="M1 1.5l5 5 5-5"/></svg></button><ul class="tt-list" role="listbox" aria-label="Shipment type"><li role="option" tabindex="-1" aria-selected="false">Express &amp; E-Commerce Shipments</li><li role="option" tabindex="-1" aria-selected="false">Domestic</li><li role="option" tabindex="-1" aria-selected="false">International Freight</li></ul><input type="hidden" name="shipmentType"></div>
+        <span class="trk-dv d2" aria-hidden="true"></span><form class="tc-form" onsubmit="return false">
           <label class="sr-only" for="trackNo">Order or bill of lading number</label>
           
           <span class="m-box">
@@ -7849,7 +7849,7 @@ main:focus{outline:none}
           </span>
           <button class="m-btn" type="submit"><span>Track Shipment</span><span class="m-ar" aria-hidden="true"><svg class="ar" viewBox="0 0 19 19" aria-hidden="true"><path d="M16.2 2.8L1.2 17.8M1.2 2.8H16.2V17.8"/></svg></span></button>
         </form>
-        <span class="tc-rule" aria-hidden="true"></span>
+        <span class="tc-rule" aria-hidden="true"></span><span class="trk-dv d3" aria-hidden="true"></span>
         
       </div>
     </aside>
@@ -10049,5 +10049,21 @@ document.addEventListener('click',function(e){if(!w.contains(e.target)&&!l.conta
   document.addEventListener('click', function(e){ if(e.target.closest && e.target.closest('.m-top, .m-btn, [aria-controls]')) setTimeout(mark, 30); }, true);
 })();
 </script>
+<style id="trk-fields-framed">/* r76:trk-fields-framed - 16.12, hers: option ו of _trk-options/board-5 ("אופציה ו").
+   The card was mostly empty: the label stays on top, each field stands in the middle of its own half (three
+   empty .trk-dv spacers with auto margins), and each field is FRAMED - a thin line, the reading edge (left here) 3px red;
+   the hairline under the form (.tc-rule) goes. Desktop only: a phone keeps its own .m-box field. */
+@media (min-width:821px){.pz-card .tc-foot{flex:1 1 auto;display:flex;flex-direction:column;margin-top:0!important;padding-top:0!important}.pz-card .tc-foot .pz-hd{margin-bottom:var(--sp-4)}.pz-card .tc-type{margin-block:0!important}.pz-card .tc-foot .pz-hd + *{margin-top:0}.pz-card .trk-dv{flex:none;display:block}.pz-card .trk-dv.d1{margin-bottom:auto}.pz-card .trk-dv.d2{margin-block:auto}.pz-card .trk-dv.d3{margin-top:auto}.pz-card .trk-dv{height:0}.pz-card .tc-rule{display:none!important}.pz-card .tc-form{margin:0!important;padding:0!important;display:flex!important;align-items:stretch}.pz-card .tc-type .tt-btn{box-sizing:border-box;height:calc(var(--sq) + 2px);padding-block:0!important;padding-inline:var(--sp-3)!important;border:0}.pz-card .tc-form input{padding-inline:var(--sp-2) 8px!important}.pz-card .tc-type .tt-btn,.pz-card .tc-form{position:relative;box-sizing:border-box}.pz-card .tc-type .tt-btn,.pz-card .tc-form{border:1px solid rgba(20,22,25,.16)!important;border-inline-start:3px solid var(--red)!important}}
+@media (max-width:820px){.pz-card .trk-dv{display:none}}
+</style>
+<style id="trk-type-open">/* r77:trk-type-open - 16.12, hers: option 1 of _trk-options/board-6 ("אופציה 1").
+   The shipment type is ALWAYS OPEN on a desktop: the dropdown button hides, its list stands in place as three rows,
+   an empty square before each, the chosen one a full red square. Its script only moves the list to <body> when the
+   button opens it, so with the button hidden it stays home; a click still sets aria-selected and the hidden input.
+   Nothing is chosen at first. A phone keeps the dropdown. */
+@media (min-width:821px){.pz-card .tc-type .tt-btn{display:none!important}.pz-card .tc-type .tt-list{position:static!important;clip-path:none!important;visibility:visible!important;width:auto!important;border:0!important;background:none!important;box-shadow:none!important;padding:0!important;margin:0!important;list-style:none}.pz-card .tc-type .tt-list li{cursor:pointer;font-size:var(--fs-text);font-weight:var(--w-light);color:var(--ink);border-top:0!important;padding:0;min-height:0;background:none}.pz-card .tc-type .tt-list li::before{opacity:1}.pz-card .tc-type::before{content:"Shipment type";display:block;font-size:14px;letter-spacing:.02em;color:#7A7F86;margin-bottom:12px}.pz-card .tc-type .tt-list li{display:flex!important;align-items:center;gap:14px;padding:13px 0!important;border-bottom:1px solid rgba(20,22,25,.1)!important}.pz-card .tc-type .tt-list li:first-child{border-top:1px solid rgba(20,22,25,.1)!important}.pz-card .tc-type .tt-list li::before{width:12px!important;height:12px!important;box-sizing:border-box;background:transparent!important;border:1px solid rgba(20,22,25,.35)}.pz-card .tc-type .tt-list li[aria-selected="true"]{color:var(--ink)!important}.pz-card .tc-type .tt-list li[aria-selected="true"]::before{background:var(--red)!important;border-color:var(--red)}.pz-card .tc-type .tt-list li:hover::before,.pz-card .tc-type .tt-list li:focus-visible::before{border-color:var(--red)}.pz-card .tc-type .tt-list li:focus-visible{outline:none}}
+</style>
+<script>/* r77: the list stands open on a desktop, so its rows join the tab order (Enter/Space already pick) */
+(function(){var m=matchMedia("(min-width:821px)");function t(){[].forEach.call(document.querySelectorAll(".tc-type .tt-list li"),function(li){li.tabIndex=m.matches?0:-1})}t();m.addEventListener("change",t)})();</script>
 </body>
 </html>

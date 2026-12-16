@@ -27,7 +27,7 @@ location.replace(f.replace(/\.html$/,'-en.html')+location.search+location.hash)}
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Assistant:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="preload" as="image" href="files/sea-hero-film-poster.jpg">
+<link rel="preload" as="image" href="files/sea-hero-still.jpg">
 <style>
 /* ===== PARKED FACES (2026-09-08) =====================================
    Atlas, Almoni and NewFont below are NO LONGER SET BY ANY RULE — the page
@@ -8968,7 +8968,7 @@ html body #aeo + section.kp:not(.fq){padding-top:0!important}
     </div>
     <div class="sol-p hp" style="--n:2"><p class="hp-i" style="--i:0">Orian is one of Israel's leading ocean freight forwarders, providing international import and export solutions through ports around the world.</p><p class="hp-i" style="--i:1">Through relationships with leading shipping lines, an international partner network and deep experience in the Israeli market, we offer a range of routings, solutions for full containers and partial loads, and personal service tailored to each customer.</p></div>
   </div>
-  <div class="ix-fig" aria-hidden="true"><video src="files/sea-hero-film.mp4" poster="files/sea-hero-film-poster.jpg" muted loop playsinline autoplay preload="auto"></video></div>
+  <div class="ix-fig" aria-hidden="true"><img src="files/sea-hero-still.jpg" alt="" width="1280" height="720" decoding="async" fetchpriority="high"></div>
 </section>
 <style>
 /* ==== INNER HERO · ONE CURTAIN, TOP DOWN (2026-11-11, second pass) ====
@@ -9244,15 +9244,8 @@ html body #aeo + section.kp:not(.fq){padding-top:0!important}
      HORIZONTAL since 2026-11-10 (the client found the pinned conveyor tiring and the 3D icons childish):
      the e-commerce page's own steps row (.sp), same copy, no pin, no pictures. The old conveyor is in
      _ארכיון/before-horizontal-route-2026-11-10. -->
-<div class="sp-run"><section class="sp on-grey" id="route" aria-labelledby="rteTitle">
-  <div class="rt">
-    <h2 class="kp-h" id="rteTitle"><span class="lt">From port to door.</span><span class="bd">All under one roof.</span></h2>
-    <div class="rt-c">
-      <p style="--i:0">At Orian, our service doesn't end when the ship reaches port. Through our subsidiary <b>Orian Concept Line</b>, which runs its own truck fleet, we provide container haulage from Israeli ports to customers' sites, as part of Orian's full range of logistics services.</p>
-      <p style="--i:1">Linking ocean freight, customs brokerage and land transport ensures operational continuity and direct coordination between teams. The information needed for onward transport, including Gate Pass details, flows through Orian's systems, making container release and pickup easier to coordinate.</p>
-      <p style="--i:2">For LCL shipments too, Orian coordinates the handling of the cargo after it arrives in Israel, including customs procedures, transport and delivery to the customer. Our customers get one point of contact for international forwarding and for the rest of the transport chain in Israel.</p>
-    </div>
-  </div>
+<div class="sp-run"><section class="sp on-grey sp-tl" id="route" aria-labelledby="rteTitle">
+  <div class="kp-head"><h2 class="kp-h" id="rteTitle"><span class="lt">From port to door.</span><span class="bd">All under one roof.</span></h2></div><ol class="spt" style="--n:3"><li class="spt-st"><div class="spt-gl" aria-hidden="true"><div class="spt-sq"><i></i></div></div><div class="spt-ph"><img src="files/real-conceptline.jpg" alt="" loading="lazy" decoding="async"></div><p class="spt-t">At Orian, our service doesn't end when the ship reaches port. Through our subsidiary <b>Orian Concept Line</b>, which runs its own truck fleet, we provide container haulage from Israeli ports to customers' sites, as part of Orian's full range of logistics services.</p></li><li class="spt-st"><div class="spt-gl" aria-hidden="true"><div class="spt-sq"><i></i><i></i></div></div><div class="spt-ph"><img src="files/air-sys-control.jpg" alt="" loading="lazy" decoding="async"></div><p class="spt-t">Linking ocean freight, customs brokerage and land transport ensures operational continuity and direct coordination between teams. The information needed for onward transport, including Gate Pass details, flows through Orian's systems, making container release and pickup easier to coordinate.</p></li><li class="spt-st"><div class="spt-gl" aria-hidden="true"><div class="spt-sq"><i></i><i></i><i></i></div></div><div class="spt-ph"><img src="files/real-conceptline-dock.jpg" alt="" loading="lazy" decoding="async"></div><p class="spt-t">For LCL shipments too, Orian coordinates the handling of the cargo after it arrives in Israel, including customs procedures, transport and delivery to the customer. Our customers get one point of contact for international forwarding and for the rest of the transport chain in Israel.</p></li></ol>
 </section></div>
 
 
@@ -11435,13 +11428,15 @@ html{font-size-adjust:ex-height .53}
      transform, transition, hover or tabs. Off under prefers-reduced-motion. -->
 <style>.rv-wait{opacity:0!important}</style>
 <script>(function(){
-  var T=[1, 2, 3, 4, 5], STRONG='soft'==='strong';  /* the industry pages take the stronger profile (2026-11-05) */
-  if(!T.length||!('IntersectionObserver' in window)||!Element.prototype.animate) return;
+  var T=[], STRONG='soft'==='strong';  /* the industry pages take the stronger profile (2026-11-05) */
+  if(!('IntersectionObserver' in window)||!Element.prototype.animate) return;
   if(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches) return;
   var RTL=(document.documentElement.getAttribute('dir')||getComputedStyle(document.documentElement).direction)==='rtl';
   var EASE='cubic-bezier(.16,.84,.24,1)', VH=window.innerHeight,
       DUR=STRONG?650:600, STEP=STRONG?80:55, MAXD=STRONG?420:330, DIST=STRONG?64:28;
   var secs=[].filter.call(document.querySelectorAll('body section, body footer'),function(s){return !s.parentElement.closest('section')});
+  /* r70 (16.12, hers): EVERY section after the hero takes part, those added since the audit too */
+  secs.forEach(function(s,i){ if(i>0&&s.tagName!=='FOOTER') T.push(i) });
   function box(e){return e.getBoundingClientRect()}
   function kids(n){return [].filter.call(n.children,function(c){return !/^(SCRIPT|STYLE|TEMPLATE|BR)$/.test(c.tagName)})}
   /* a picture, a line of type or a block of running text is never cut up */
@@ -11461,14 +11456,15 @@ html{font-size-adjust:ex-height .53}
     var k=real(c), W=box(c).width; if(k.length<2||k.length>4) return false;
     var a=box(k[0]), b=box(k[1]), ov=Math.min(a.bottom,b.bottom)-Math.max(a.top,b.top);
     return k.every(function(x){return box(x).width>=W*.22}) && ov>Math.min(a.height,b.height)*.5 }
-  function tall(c){return !leaf(c)&&box(c).height>VH*.9&&real(c).length>1}
+  function tall(c){return !leaf(c)&&box(c).height>VH*.55&&real(c).length>1}  /* r70: was .9 - a block whose foot is still out of sight when its top arrives splits, so its foot opens on arrival too */
   function units(s){ var root=s, k, out=[];
     while((k=real(root)).length===1&&!leaf(k[0])) root=k[0];
     /* a split container that paints a ground of its own (the grey lines between cards) fades
        in with its first item, so its ground never shows up empty */
     function ground(c){ var cs=getComputedStyle(c); return !/rgba\(0, 0, 0, 0\)|transparent/.test(cs.backgroundColor)||cs.backgroundImage!=='none'||parseFloat(cs.borderTopWidth)>0 }
-    function stack(c){ if(!STRONG||leaf(c)) return false; var k=real(c); return k.length>=2&&k.length<=5&&k.some(function(x){return /^H[1-4]$/.test(x.tagName)}) }
-    function push(c,lv){ if(lv<4&&(group(c)||row(c)||tall(c)||stack(c))){ if(ground(c)){ c.setAttribute('data-rv-ground',''); out.push(c) } real(c).forEach(function(x){push(x,lv+1)}); return } out.push(c) }
+    function stack(c){ if(leaf(c)) return false;  /* r66: a text block splits into its lines, so they arrive one by one */ var k=real(c); return k.length>=2&&k.length<=5&&k.some(function(x){return /^H[1-4]$/.test(x.tagName)}) }
+    function push(c,lv){ var kk; while(lv<4&&!leaf(c)&&(kk=real(c)).length===1&&!leaf(kk[0])) c=kk[0];  /* r66: through a lone wrapper to the cards */
+      if(lv<4&&c.getAttribute('role')!=='row'&&(group(c)||row(c)||tall(c)||stack(c))){  /* r70: a table row arrives whole */ if(ground(c)){ c.setAttribute('data-rv-ground',''); out.push(c) } real(c).forEach(function(x){push(x,lv+1)}); return } out.push(c) }
     if(leaf(root)) out.push(root); else k.forEach(function(c){push(c,0)});
     return out.filter(function(u){return box(u).height>0}) }
   var wait=[], squares=[];
@@ -11485,18 +11481,21 @@ html{font-size-adjust:ex-height .53}
      section waits until the heading has had a beat to land, even across batches. */
   function sx(u){ for(var i=0;i<secs.length;i++) if(secs[i].contains(u)) return i; return -1 }
   function head(u){ return /^H[12]$/.test(u.tagName)||!!(u.querySelector&&u.querySelector('h1,h2')) }
-  var hs={}, LAG=STRONG?200:180;
+  var hs={}, LAG=STRONG?200:180, cnt={}, STG=110;
   /* 10.12 (hers): TWO beats per section, no more. The moment any part of a section reaches the screen,
      the whole section comes: its heading first, then everything else TOGETHER one beat later. No picture
      wipe, no card zoom, no item-by-item stagger - and nothing of a section may show before its heading. */
   function show(list){
+    /* r70 (16.12, hers): only what is ON the screen opens. The rest of a tall section waits until the user
+       scrolls to it, instead of playing out of sight the moment the section's top arrived */
+    var VHn=window.innerHeight; list=list.filter(function(u){ return box(u).top<VHn });
     var on={}; list.forEach(function(u){ on[sx(u)]=1 });
-    wait.slice().forEach(function(w){ if(on[sx(w)]&&list.indexOf(w)<0) list.push(w) });
-    list.sort(function(a,b){ return (head(a)?0:1)-(head(b)?0:1) });
-    var now=performance.now();
+    wait.slice().forEach(function(w){ if(on[sx(w)]&&list.indexOf(w)<0&&box(w).top<VHn) list.push(w) });
+    list.sort(function(a,b){ var h=(head(a)?0:1)-(head(b)?0:1); return h||(a.compareDocumentPosition(b)&4?-1:1) });  /* r66: heading first, then reading order */
+    var now=performance.now(), bc={};  /* r70: the stagger counts within this arrival, not the whole section */
     list.forEach(function(u){ io.unobserve(u); var i=wait.indexOf(u); if(i<0) return; wait.splice(i,1); u.classList.remove('rv-wait');
       var s=sx(u), dl;
-      if(head(u)){ dl=0; if(!(s in hs)) hs[s]=now } else dl=(s in hs)?Math.max(0,hs[s]+LAG-now):0;
+      if(head(u)){ dl=0; if(!(s in hs)) hs[s]=now } else { var nn=(bc[s]=(bc[s]||0)+1)-1; dl=((s in hs)?Math.max(0,hs[s]+LAG-now):0)+Math.min(nn*STG,900) }  /* r66: gradual - one after another, STG apart */
       if(u.hasAttribute('data-rv-ground')) u.animate([{opacity:0},{opacity:1}],{duration:500,delay:dl,easing:'ease-out',fill:'backwards'});
       else u.animate([{opacity:0,translate:'0 '+DIST+'px'},{opacity:1,translate:'0 0'}],{duration:DUR,delay:dl,easing:EASE,fill:'backwards'}) }) }
   /* a decoration (a field of squares, a lone point) never beats its section's heading: it pulls the
@@ -11530,5 +11529,177 @@ html{font-size-adjust:ex-height .53}
   window.addEventListener('resize',sweep);
 })();</script>
 <!-- /ORIAN ENTRY REVEAL -->
+<!-- ORIAN PICTURES TOP-DOWN + THE LAST NET (2026-12-16, hers: "כל תמונה צריכה להחשף מלמעלה למטה"): every picture after
+     the hero (img, video, a photographic background) is drawn open from its top edge down, the inner
+     hero's own curtain language (same ease), the moment it reaches the screen and never before. A
+     picture inside a unit the ENTRY REVEAL is holding opens with that unit's delay; a unit that is
+     nothing but a picture drops the rise and fade, so the wipe reads clean. Off under reduced motion. -->
+<style>.rv-pic{clip-path:inset(0 0 100% 0)!important}.rv-late{opacity:0!important}</style>
+<script>(function(){
+  if(!('IntersectionObserver' in window)||!Element.prototype.animate) return;
+  if(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  var DUR=1100, EASE='cubic-bezier(.45,0,.2,1)';
+  /* runs once the whole page is parsed: later blocks still set some pictures' backgrounds */
+  if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',init); else init();
+  function init(){
+  var secs=[].filter.call(document.querySelectorAll('body section'),function(s){return !s.parentElement.closest('section')});
+  function photo(e){ var t=e.tagName;
+    if(t==='IMG'){ var s=(e.currentSrc||e.getAttribute('src')||''); return !/logo|\.svg(\?|$)/i.test(s) }
+    if(t==='VIDEO') return true;
+    var b=getComputedStyle(e).backgroundImage; return /url\(/.test(b)&&!/\.svg/i.test(b) }
+  var list=[];
+  secs.forEach(function(s,i){ if(i===0) return;
+    [].forEach.call(s.querySelectorAll('img,video,div,figure,span,a,li'),function(e){
+      if(e.closest('dialog,template,header,nav,svg')||!photo(e)) return;
+      var r=e.getBoundingClientRect(); if(!/^(IMG|VIDEO)$/.test(e.tagName)&&(r.width<60||r.height<60)) return;  /* an img may not have loaded yet: its size is read on arrival */
+      var cs=getComputedStyle(e); if(cs.clipPath!=='none') return;   /* it already owns a clip (a scrub window, a hover cut) */
+      list.push(e) }) });
+  list.forEach(function(e){ if(e.getBoundingClientRect().top>window.innerHeight*.98) e.classList.add('rv-pic') });
+  function lead(e){ /* the reveal animation holding this picture, if any, and how much of its delay is still pending */
+    for(var x=e;x&&x!==document.body;x=x.parentElement){ var a=x.getAnimations?x.getAnimations():[];
+      for(var k=0;k<a.length;k++){ var t=a[k].effect&&a[k].effect.getTiming(); if(!t||t.iterations===Infinity||a[k].playState==='finished') continue;
+        var ct=a[k].currentTime||0; return {el:x,an:a[k],d:Math.max(0,(t.delay||0)-ct)} } } return null }
+  function open(e){ var r=e.getBoundingClientRect(); if(r.width<60||r.height<60){ e.classList.remove('rv-pic'); return }  /* an icon, not a picture */
+    var l=lead(e), d=l?l.d:0;
+    /* a unit that is only this picture: drop its rise and fade, the wipe carries it */
+    if(l&&!(l.el.textContent||'').trim()&&l.el.querySelectorAll('img,video').length<=1) l.an.effect.setKeyframes([{opacity:1},{opacity:1}]);
+    e.classList.remove('rv-pic');
+    e.animate([{clipPath:'inset(0 0 100% 0)'},{clipPath:'inset(0 0 0% 0)'}],{duration:DUR,delay:d,easing:EASE,fill:'backwards'}) }
+  /* r72 (16.12, hers on the air page, again): the wipe starts once HALF of what the screen can show of the picture is
+     in sight (half its height, or half the screen for a picture taller than that). Started at the screen's foot, or a
+     quarter of the way up, a tall picture's edge ran down below the fold and it was already open on arrival. */
+  function ready(r){ var h=window.innerHeight, vis=Math.min(r.bottom,h)-Math.max(r.top,0);
+    return r.width>0&&(vis>=Math.min(r.height,h)*.5||r.bottom<h*.5) }
+  var TH=[]; for(var q=0;q<=20;q++) TH.push(q/20);
+  var io=new IntersectionObserver(function(es){ es.forEach(function(en){ if(!en.isIntersecting||!ready(en.boundingClientRect)) return;
+    io.unobserve(en.target); var e=en.target; setTimeout(function(){ open(e) },0) }) },{rootMargin:'0px',threshold:TH});
+  list.forEach(function(e){ io.observe(e) });
+  /* THE LAST NET (r70): anything below the fold that no entry is holding (it stands at full opacity on load
+     and nothing inside it waits) rises in like the ENTRY REVEAL's units, on arrival - a section added later
+     included. A picture is left to the wipe above. */
+  function pickLate(){
+    var secs=[].filter.call(document.querySelectorAll('body section'),function(s){return !s.parentElement.closest('section')});
+    var VH=window.innerHeight, out=[];
+    function vis(e,stop){ for(var x=e;x&&x!==stop.parentElement;x=x.parentElement){ var c=getComputedStyle(x);
+        if(+c.opacity<.95||c.visibility==='hidden'||x.classList.contains('rv-wait')||x.classList.contains('rv-late')) return false;
+        var a=x.getAnimations?x.getAnimations():[]; for(var k=0;k<a.length;k++){ var t=a[k].effect&&a[k].effect.getTiming(); if(t&&t.iterations!==Infinity&&a[k].playState!=='finished') return false } }
+      return true }
+    function hid(e){ var a=e.querySelectorAll('*'); for(var i=0;i<a.length;i++){ var c=getComputedStyle(a[i]); if(+c.opacity<.05||a[i].classList.contains('rv-wait')) return true } return false }
+    function onlyPic(e){ if(/^(IMG|VIDEO|PICTURE)$/.test(e.tagName)) return true; return !(e.textContent||'').trim()&&!!e.querySelector('img,video') }
+    secs.forEach(function(s,i){ if(i===0) return;
+      [].forEach.call(s.querySelectorAll('h2,h3,h4,p,li,figure,blockquote,dt,dd,table,a,button,img,video'),function(e){
+        if(e.closest('dialog,template,svg,header.bar')) return;
+        if(out.some(function(o){return o.contains(e)})) return;
+        var r=e.getBoundingClientRect(); if(!r.width||!r.height||r.top<VH) return;
+        if(onlyPic(e)||!vis(e,s)||hid(e)) return;
+        out.push(e) }) });
+    return out }
+  var late=pickLate();
+  late.forEach(function(e){ e.classList.add('rv-late') });
+  var lio=new IntersectionObserver(function(es){ var n=0; es.forEach(function(en){ if(!en.isIntersecting) return; lin(en.target,n++) }) },{rootMargin:'0px 0px 0px 0px',threshold:0});
+  function lin(e,n){ lio.unobserve(e); if(!e.classList.contains('rv-late')) return; e.classList.remove('rv-late');
+    e.animate([{opacity:0,translate:'0 28px'},{opacity:1,translate:'0 0'}],{duration:600,delay:Math.min(n*80,400),easing:'cubic-bezier(.16,.84,.24,1)',fill:'backwards'}) }
+  late.forEach(function(e){ lio.observe(e) });
+
+  /* the safety net: a fling past a picture still opens it, and nothing stays clipped above the screen's foot */
+  var pend=0; function sweep(){ pend=0; var h=window.innerHeight, end=window.scrollY+h>=document.documentElement.scrollHeight-4;
+    [].forEach.call(document.querySelectorAll('.rv-pic'),function(e){ var r=e.getBoundingClientRect(); if(r.width&&(ready(r)||end&&r.top<h)){ io.unobserve(e); open(e) } });
+    var n=0; [].forEach.call(document.querySelectorAll('.rv-late'),function(e){ var r=e.getBoundingClientRect(); if(r.top<h*.98) lin(e,n++) }) }
+  window.addEventListener('scroll',function(){ if(!pend){ pend=1; setTimeout(sweep,120) } },{passive:true});
+  window.addEventListener('resize',sweep); setTimeout(sweep,400);
+  }
+})();</script>
+<!-- /ORIAN PICTURES TOP-DOWN -->
+<style>/* r62:sp-timeline - 15.12, her pick (option 1 of _sp3-options, after two rounds she found boring): the route / process
+   template (.sp: plain, on grey, with the map's marked station, and sea's three paragraphs) is ONE template now, the about
+   page's timeline (.ab4 #generations): over each step a row of red 12px cubes that COUNTS it (one, two, three...) standing on
+   a hairline, then a 4:3 photograph, the step's name in --fs-name, its line. No numbers anywhere. The arrival is .ab4's one
+   clock: the cubes build glyph after glyph, each photograph opens once its glyph is up, the words follow. */
+section.sp.sp-tl .kp-head{display:block!important}
+section.sp.sp-tl .kp-head .kp-p{margin-top:var(--sp-4)!important;max-width:40em!important}
+.spt{display:grid;grid-template-columns:repeat(var(--n,4),minmax(0,1fr));column-gap:var(--gut,30px);margin:var(--sp-6) var(--cx) 0;padding:0;list-style:none}
+.spt-st{min-width:0;padding-inline-end:var(--sp-5)}
+.spt-gl{display:flex;align-items:flex-end;height:12px;box-sizing:content-box;padding:var(--sp-5) 0 var(--sp-3);border-bottom:1px solid rgba(20,22,25,.16)}
+.spt-sq{display:flex;gap:6px}
+.spt-sq > i{display:block;width:12px;height:12px;background:var(--red)}
+.spt-ph{position:relative;overflow:hidden;margin-top:var(--sp-4);aspect-ratio:4 / 3;background:var(--sheet)}
+.spt-ph > img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.spt-era{display:block;margin-top:var(--sp-5);color:var(--ink);font-weight:500;font-size:var(--fs-name);line-height:var(--lh-head,1.15);letter-spacing:var(--tr-head,-.01em)}
+.spt-t{margin:var(--sp-1,6px) 0 0;color:var(--ink);font-size:var(--fs-text);line-height:var(--lh-body,1.6);font-weight:300;text-wrap:pretty}
+.spt-ph + .spt-t{margin-top:var(--sp-5)}
+/* the map's marked station (border crossings): its cubes framed, its name red, its tag kept */
+.spt-st.mk .spt-sq{outline:1px solid var(--red);outline-offset:6px}
+.spt-st.mk .spt-era{color:var(--red)}
+.spt-mk{display:inline-block;margin-top:var(--sp-3);font-size:var(--fs-text);font-weight:500;color:#fff;background:var(--red);padding:2px 8px}
+section.sp.sp-tl .sp-foot{margin:var(--sp-6) var(--cx) 0}
+/* the arrival (only with the script on) */
+html.spt-js .spt-sq > i{transform:scale(0);transform-origin:100% 100%;transition:transform .4s cubic-bezier(.16,.84,.24,1) var(--d,0s)}
+html.spt-js .spt-ph{clip-path:inset(0 0 100% 0);transition:clip-path 1.1s cubic-bezier(.62,0,.2,1) var(--d,0s)}
+html.spt-js .spt-ph > img{scale:1.18;transition:scale 2s cubic-bezier(.22,.61,.2,1) var(--d,0s)}
+html.spt-js .spt-era,html.spt-js .spt-t,html.spt-js .spt-mk{opacity:0;transform:translateY(12px);transition:opacity .7s ease var(--d,0s),transform .9s cubic-bezier(.16,.84,.24,1) var(--d,0s)}
+html.spt-js .sp-tl.in .spt-sq > i,html.spt-js .sp-tl.in .spt-era,html.spt-js .sp-tl.in .spt-t,html.spt-js .sp-tl.in .spt-mk{transform:none;opacity:1}
+html.spt-js .sp-tl.in .spt-ph{clip-path:inset(0)}
+html.spt-js .sp-tl.in .spt-ph > img{scale:1}
+@media (prefers-reduced-motion:reduce){html.spt-js .spt-sq > i,html.spt-js .spt-ph,html.spt-js .spt-ph > img,html.spt-js .spt-era,html.spt-js .spt-t,html.spt-js .spt-mk{transition:none;transform:none;opacity:1;clip-path:none;scale:1}}
+@media (max-width:1024px){.spt{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:var(--sp-6)}}
+@media (max-width:700px){.spt{display:block}.spt-st{padding-inline-end:0}.spt-st + .spt-st{margin-top:var(--sp-6)}.spt-gl{padding-top:0}}
+</style>
+<script>/* r62:sp-timeline - .ab4's clock, per section */
+(function(){
+  var S=[].slice.call(document.querySelectorAll('section.sp-tl')); if(!S.length) return;
+  if(!('IntersectionObserver' in window)) return;
+  if(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  document.documentElement.classList.add('spt-js');
+  S.forEach(function(sec){
+    var t=.2;
+    [].forEach.call(sec.querySelectorAll('.spt-st'),function(st){
+      var q=st.querySelectorAll('.spt-sq > i');
+      [].forEach.call(q,function(c,i){c.style.setProperty('--d',(t+i*.12).toFixed(3)+'s')});
+      t+=q.length*.12+.1;
+      var ph=st.querySelector('.spt-ph'); if(ph){ph.style.setProperty('--d',t.toFixed(2)+'s'); var im=ph.querySelector('img'); if(im) im.style.setProperty('--d',t.toFixed(2)+'s');}
+      [].forEach.call(st.querySelectorAll('.spt-era,.spt-t,.spt-mk'),function(e,k){e.style.setProperty('--d',(t+.35+k*.1).toFixed(2)+'s')});
+      t+=.15;
+    });
+    var io=new IntersectionObserver(function(es){ if(!es[0].isIntersecting) return; sec.classList.add('in'); io.disconnect(); },{threshold:.12});
+    io.observe(sec);
+  });
+})();
+</script>
+<style>/* r66:gradual - 15.12, hers ("the same entry animations on the other pages", after r65 on air freight): EVERY section
+   arrives gradually, one thing after another, lifting 10.12's two-beat rule (r56). The entry reveal (script above) staggers a
+   section's units 110ms apart in reading order after the heading, splits a text block into its lines and walks through a lone
+   wrapper to the cards; FAQ and the AEO strip, which r56 had collapsed into two beats, get their own sequences back. */
+html body .fq .fq-side > *,html body .fq .fq-i{transition-duration:.9s,1.1s!important}
+html body .fq .fq-h{transition-delay:.25s!important}
+html body .fq .fq-side > :not(.fq-h){transition-delay:.45s!important}
+html body .fq .fq-i{transition-delay:calc(.65s + var(--i) * .1s)!important}
+html body .tp .tp-fx{transition-delay:0s!important}
+html body .tp .tp-bk{--dl:.35s!important}
+html body .tp .tp-t{--dl:.5s!important}
+html body .tp .tp-d{--dl:.7s!important}
+</style>
+<style>/* r35:route-centre (2026-12-15, "את סקשן מהנמל ועד הדלת - תמרכז"): the heading, each step's red squares and its words on the centre line.
+   The steps lose their end-side inset so the three columns sit symmetric about the page centre. */
+#route .kp-head{text-align:center}
+#route .kp-head .kp-h{text-wrap:balance}
+#route .spt-st{padding-inline-end:0;text-align:center}
+#route .spt-gl{justify-content:center}
+#route .spt-t{max-width:30em;margin-inline:auto}
+</style>
+<style id="sec-gaps">/* r76:sec-gaps - 16.12, hers: "תעשה סדר במרווחים". ONE gap between every two sections of a solution/industry
+   page: 2 x --ab-air of white, measured INK TO INK, and from the EDGE of a grey band (not from the type inside it).
+   Two white neighbours carry one --ab-air each; a white section beside a grey band or under the hero carries both.
+   The px terms are what each section's own first/last ink sits inside its padding (measured at 1440/1024/390).
+   Exempt: the hero's own air, a kp-band stuck to the hero, and the AEO strip (centred 78/78, aeo-centre). */
+html body section#industries:not(#_):not(#_g){padding-top:calc(var(--ab-air) * 2 - 9px)!important}
+html body section#industries:not(#_):not(#_g){padding-bottom:calc(var(--ab-air) * 2 + 11px)!important}
+html body section#more:not(#_):not(#_g){padding-top:calc(var(--ab-air) * 2 + 1px)!important}
+@media(max-width:1180px){
+html body section#more:not(#_):not(#_g){padding-top:calc(var(--ab-air) * 2 - 7px)!important}
+}
+@media(max-width:700px){
+html body section#more:not(#_):not(#_g){padding-top:calc(var(--ab-air) * 2 - 8px)!important}
+}
+</style>
 </body>
 </html>
