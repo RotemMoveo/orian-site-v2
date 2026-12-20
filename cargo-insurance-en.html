@@ -9245,9 +9245,10 @@ html.kb-js .kp-bento .kp-g.kb-in > .kp-i{opacity:1;transform:none}
         <span class="bd">understanding the risk.</span>
       </h1>
     </div>
-    <div class="sol-p hp" style="--n:2"><p class="hp-i" style="--i:0">Through Orian's insurance agency, we offer insurance for cargo moving by sea, air and land, matched to the type of cargo, its value, the route and the customer's needs.</p><p class="hp-i" style="--i:1">The agency works with leading insurers and provides professional advice and support, from reviewing the cover to assisting in the event of a loss or claim.</p></div>
+    <p class="sol-p">Through Orian's insurance agency, we offer insurance for cargo moving by sea, air and land, matched to the type of cargo, its value, the route and the customer's needs.</p>
   </div>
   <div class="ix-fig" aria-hidden="true"><img src="files/r-orian-port-night.jpg" alt="" fetchpriority="high"></div>
+    <div class="ix-after"><p>The agency works with leading insurers and provides professional advice and support, from reviewing the cover to assisting in the event of a loss or claim.</p></div>
 </section>
 <style>
 /* ==== INNER HERO · ONE CURTAIN, TOP DOWN (2026-11-11, second pass) ====
@@ -11677,6 +11678,25 @@ html body .kp.kp-bento:not(.kp-even) .kp-g .kp-i:last-child:nth-child(odd){grid-
 #hero.ix .hp .hp-i{animation:hpIn .8s cubic-bezier(.2,.7,.2,1) both;animation-delay:calc(.55s + var(--i) * .22s)}
 @keyframes hpIn{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
 @media (prefers-reduced-motion:reduce){#hero.ix .hp .hp-i{animation:none}}
+</style>
+<style>
+/* r77:hero-o1 - client pick 2026-12-20 = option 1 of _hero-par-options: ONE paragraph beside the heading (r19's place,
+   the columns of r26 undone), the rest of the hero text under the photo in one column on a hairline + red point. */
+@media (min-width:901px){
+  #hero.ix .ix-top{grid-template-columns:minmax(0,1fr) minmax(0,1fr)!important}
+  html[dir="ltr"] #hero.ix .ix-top{grid-template-columns:minmax(0,7fr) minmax(0,5fr)!important}
+  #hero.ix .ix-top>.sol-p,#hero.ix .ix-top>.ix-side{grid-column:2!important;grid-row:3!important;align-self:start;max-width:36em!important}
+  #hero.ix .ix-top>.sol-p{margin-top:calc(var(--fs-sec) * .274 - .552em)!important}
+  html[dir="ltr"] #hero.ix .ix-top>.sol-p{margin-top:calc(var(--fs-sec) * .185 - .464em)!important}
+  #hero.ix .ix-side>.sol-p:first-child{margin-top:calc(var(--fs-sec) * .274 - .552em)!important}
+  html[dir="ltr"] #hero.ix .ix-side>.sol-p:first-child{margin-top:calc(var(--fs-sec) * .185 - .464em)!important}
+}
+#hero.ix .sol-p{color:var(--ink)}
+#hero.ix .ix-after{position:relative;margin-top:var(--sp-6);max-width:880px;padding-top:var(--sp-4);border-top:1px solid rgba(20,22,25,.18)}
+#hero.ix .ix-after::before{content:"";position:absolute;top:-6.5px;inset-inline-start:0;width:12px;height:12px;background:var(--red)}
+#hero.ix .ix-after p{margin:0;font-size:var(--fs-lede);line-height:1.6;font-weight:var(--w-light);color:var(--ink)}
+#hero.ix .ix-after p+p{margin-top:var(--sp-3)}
+@media (max-width:900px){#hero.ix .ix-after{margin-top:var(--sp-5)}}
 </style>
 <style>/* r50:st-px-white - 9.12: a statement on grey wears WHITE squares (as bulk-ship-agency, food, data-center); the red ones stay red */
 .st.on-grey .st-px,#statement.st .st-px{fill:#fff}
