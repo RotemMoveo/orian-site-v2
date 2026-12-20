@@ -7138,6 +7138,29 @@ h1 .rl::after{content:"";position:absolute;right:0;left:0;bottom:.02em;height:.0
 @media(prefers-reduced-motion:reduce){
   .svc.armed .ico .ico-real{-webkit-mask-image:none!important;mask-image:none!important}
 }
+
+/* ===================== מסמכים ותנאים (2026-12-20) =====================
+   Option 3 of _docs-options, heading hers ("מסמכים ותנאים"), the line under it mine:
+   a centred GREY band (the #aeo ground) with the documents as white chips, standing
+   on the page's white so the grey footer below stays a separate field. The files are
+   the client's on orian.com, opened in a new tab. */
+.dcs{background:var(--white);padding:0}
+.dcs-band{background:var(--white);padding:0 var(--cx);text-align:center}
+.dcs-h{margin:0;font-size:calc(var(--fs-sec) * .57);line-height:var(--lh-head);letter-spacing:var(--tr-head);color:var(--ink)}
+.dcs-h .lt{font-weight:var(--w-light)} .dcs-h .bd{font-weight:var(--w-bold)}
+.dcs-p{margin:var(--sp-2) auto 0;font-size:var(--fs-lede);font-weight:var(--w-light);color:var(--muted)}
+.dcs-g{list-style:none;margin:var(--sp-5) 0 0;padding:0;display:flex;justify-content:center;flex-wrap:wrap;gap:var(--sp-2)}
+.dcs-c{display:flex;align-items:center;gap:var(--sp-3);background:var(--sheet);color:var(--ink);text-decoration:none;
+  padding-block:var(--sp-1);padding-inline:var(--sp-3) var(--sp-1)}
+.dcs-n{font-size:var(--fs-text);font-weight:var(--w-med);line-height:1.3;transition:color .28s cubic-bezier(.62,0,.2,1)}
+.dcs-f{font-size:13px;color:var(--muted)}
+.dcs .ar-sq{--ring:var(--ctl-h);flex:none}
+.dcs-c:hover .dcs-n,.dcs-c:focus-visible .dcs-n{color:var(--red)}
+.dcs-c:focus-visible{outline:var(--ln) solid var(--ink);outline-offset:3px}
+.dcs-c:hover .ar-sq,.dcs-c:focus-visible .ar-sq{--ar-ink:var(--red-deep);--ah:1;
+  transition:background .28s cubic-bezier(.62,0,.2,1),--ah .2s cubic-bezier(.62,0,.2,1) .08s}
+.dcs-c:hover .ar-sq svg,.dcs-c:focus-visible .ar-sq svg{transform:scale(.7)}
+@media (max-width:700px){.dcs-g{flex-direction:column;align-items:stretch}.dcs-c{justify-content:space-between}}
 </style>
 <style>
 /* ==================== ABOUT · HERO (2026-10-01) =========================
@@ -9573,6 +9596,13 @@ html body #aeo + section.kp:not(.fq){padding-top:0!important}
 </section>
 
 
+<section class="dcs" id="documents" aria-labelledby="dcsTitle">
+  <div class="dcs-band">
+    <h2 class="dcs-h" id="dcsTitle"><span class="lt">Documents</span> <span class="bd">&amp; Terms</span></h2>
+    <ul class="dcs-g"><li><a class="dcs-c" href="https://www.orian.com/uploads/sites/35/files/Standard-Trading-Conditions%20.pdf" target="_blank" rel="noopener"><bdi class="dcs-n" dir="ltr">Standard Trading Conditions</bdi><span class="sr-only">(opens in a new tab)</span><span class="btn-ring ar-sq" aria-hidden="true"><svg class="ar" viewBox="0 0 19 19"><path d="M16.2 2.8L1.2 17.8M1.2 2.8H16.2V17.8"/></svg></span></a></li></ul>
+  </div>
+</section>
+
 <section class="mo" id="more" aria-labelledby="moTitle">
   <div class="mo-sheet">
     <div class="mo-top">
@@ -9588,6 +9618,9 @@ html body #aeo + section.kp:not(.fq){padding-top:0!important}
     </div>
   </div>
 </section>
+
+<!-- ===================== מסמכים ותנאים (2026-12-20) =====================
+     Option 3 of _docs-options: the client's documents as chips on a grey band. -->
 
 
 <footer class="ft" id="footer">

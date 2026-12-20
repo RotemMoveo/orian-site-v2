@@ -7139,6 +7139,21 @@ h1 .rl::after{content:"";position:absolute;right:0;left:0;bottom:.02em;height:.0
 @media(prefers-reduced-motion:reduce){
   .svc.armed .ico .ico-real{-webkit-mask-image:none!important;mask-image:none!important}
 }
+
+/* ===================== ONLY HER COPY (2026-12-20) =====================
+   "צריך שיהיה רק התוכן שכתוב במייל": the page carries the client's email and nothing else.
+   The hero is the page name alone; the form has no heading, note, consent line or thank-you;
+   the "ישירות אלינו" column holds HER band "בתחתית" under a photograph (her vans), and
+   מחפשים משהו אחר? is gone. What the form does on submit is the developers' to wire. */
+.cx .cd{align-self:stretch;display:flex;flex-direction:column;padding:0;overflow:hidden}
+.cd-img{display:block;width:100%;flex:1 1 auto;min-height:260px;object-fit:cover;object-position:40% 60%}
+.cd-b{padding:var(--sp-5)}
+.cd-t{margin:0;font-size:22px;line-height:1.25;font-weight:700;color:var(--ink)}
+.cd-s{margin:6px 0 0;font-size:15px;line-height:1.45;color:var(--muted)}
+.cd-p{display:inline-block;margin-top:var(--sp-3);font-size:28px;line-height:1;font-weight:700;color:var(--ink);text-decoration:none}
+.cd-p:hover{color:var(--red)}
+@media(max-width:1000px){.cd-img{flex:none;aspect-ratio:16/9;min-height:0}}
+.cf{padding-top:var(--sp-5)}
 </style>
 <style>
 /* ==================== ABOUT · HERO (2026-10-01) =========================
@@ -8769,6 +8784,17 @@ html[lang="he"] .doc-note{display:none}          /* the note is for the English 
 .cf-topics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
 .cf-topics label{display:flex;gap:10px;align-items:center;padding:11px 12px;border:1px solid rgba(20,22,25,.2);cursor:pointer;font-size:14px;line-height:1.3;background:#fff}
 .cf-topics input{accent-color:var(--red);margin:0;flex:none}
+/* THE THREE KINDS, 2026-12-20 (the client's contact copy): only the domestic one is this form;
+   abroad goes to OEX and a quote to the quote form on orian.com, both in a new tab. So the first
+   tile is the CURRENT one (red square, ink frame) and the other two are links wearing .ar. */
+.cf-lgd{font-size:14px;font-weight:600;color:var(--ink);margin:0 0 10px}
+.cf-ask{margin:0 0 24px}
+.cf-topics .cf-tp{display:flex;gap:10px;align-items:center;padding:11px 12px;border:1px solid rgba(20,22,25,.2);font-size:14px;line-height:1.3;background:#fff;color:var(--ink);text-decoration:none}
+.cf-tp.is-on{border-color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink)}
+.cf-tp .cf-sq{flex:none;width:12px;height:12px;background:var(--red)}
+a.cf-tp .ar{flex:none;width:12px;height:12px;margin-inline-start:auto;color:var(--ink);--ar-w:1.8}
+a.cf-tp:hover,a.cf-tp:focus-visible{border-color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink);outline:none}
+a.cf-tp:hover .ar,a.cf-tp:focus-visible .ar{color:var(--red)}
 .cf-topics label:has(input:checked){border-color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink)}
 .cf-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 20px}
 .cf-f{display:flex;flex-direction:column;gap:6px}
@@ -8778,10 +8804,17 @@ html[lang="he"] .doc-note{display:none}          /* the note is for the English 
 .cf-f input,.cf-f textarea{font:inherit;font-size:15px;padding:10px 12px;height:44px;box-sizing:border-box;border:1px solid rgba(20,22,25,.28);background:#fff;color:var(--ink);border-radius:0;width:100%}
 .cf-f textarea{height:auto;min-height:110px;resize:vertical}
 .cf-f input:focus,.cf-f textarea:focus{outline:none;border-color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink)}
-.cf-f[data-err] input,.cf-f[data-err] textarea{border-color:var(--red)}
+.cf-f[data-err] input,.cf-f[data-err] textarea,.cf-f[data-err] select{border-color:var(--red)}
+/* נושא (2026-12-20, the client's list): a select in the inputs' own box, the native arrow
+replaced by a thin chevron on the END side; the placeholder option reads grey until chosen. */
+.cf-f select{font:inherit;font-size:15px;height:44px;box-sizing:border-box;padding:0 12px;padding-inline-end:38px;border:1px solid rgba(20,22,25,.28);border-radius:0;width:100%;color:var(--ink);-webkit-appearance:none;appearance:none;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1.5l5 5 5-5' fill='none' stroke='%23141619' stroke-width='1.5'/%3E%3C/svg%3E") no-repeat right 14px center;cursor:pointer}
+html[dir=rtl] .cf-f select{background-position:left 14px center}
+.cf-f select:invalid{color:rgba(20,22,25,.5)}
+.cf-f select option{color:var(--ink)}
+.cf-f select:focus{outline:none;border-color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink)}
 .cf-e{font-size:13px;color:var(--red);min-height:0}
 .cf-f:not([data-err]) .cf-e{display:none}
-.cf-ship[hidden]{display:none}
+.cf-f[hidden]{display:none}
 .cf-ok{display:flex;gap:10px;align-items:flex-start;margin:18px 0 0;font-size:13px;line-height:1.5;color:rgba(20,22,25,.8)}
 .cf-ok input{accent-color:var(--red);margin-top:3px}
 .cf-ok a{color:var(--ink);text-decoration:underline;text-underline-offset:.2em}
@@ -8875,6 +8908,7 @@ a.cd-v:hover{color:var(--red)}
   .mg + .m-util{border-top:0}
 }
 </style>
+<script>document.documentElement.classList.add('cte-a')</script>
 </head>
 <body>
 
@@ -9041,46 +9075,30 @@ a.cd-v:hover{color:var(--red)}
      (files/air-hero-film-poster.jpg) so the wing reaches in from the far side. Copy is hers. -->
 <section class="dh" id="hero" aria-labelledby="dhT">
   <nav class="crumb" aria-label="פירורי לחם"><a href="concept-3-hero.html">ראשי</a><i>/</i><b aria-current="page">צור קשר</b></nav>
-  <p class="sol-k">צור קשר</p>
-  <h1 class="dh-h" id="dhT"><span class="lt">דברו איתנו.</span><span class="bd">אנחנו כאן.</span></h1>
-  <p class="dh-p">ספרו לנו במה מדובר ונחזור אליכם, או פנו ישירות לצוות המתאים.</p>
+  <h1 class="dh-h" id="dhT"><span class="bd">צור קשר</span></h1>
 </section>
 
 <section class="cx" id="contact-main">
   <div class="cf" id="cf">
-    <h2 class="cf-h">השאירו פרטים</h2>
-    <p class="cf-sub">השדות המסומנים בכוכבית הם חובה.</p>
     <form novalidate>
-      <fieldset><legend>במה נוכל לעזור?</legend><div class="cf-topics"><label><input type="radio" name="topic" value="0" checked data-ship> <span>פניה לשירות לקוחות פנים ארצי</span></label><label><input type="radio" name="topic" value="1" data-ship> <span>פניה לשירות לקוחות למשלוחים מחו״ל</span></label><label><input type="radio" name="topic" value="2"> <span>בקשה להצעת מחיר</span></label></div></fieldset>
+      <div class="cf-ask"><div class="cf-topics" role="list"><span class="cf-tp is-on" role="listitem" aria-current="true"><i class="cf-sq" aria-hidden="true"></i><span>פניה לשירות לקוחות פנים ארצי</span></span><a class="cf-tp" role="listitem" href="https://oex.orian.com/" target="_blank" rel="noopener"><span>פניה לשירות לקוחות למשלוחים מחו״ל</span><span class="sr-only">(נפתח בחלון חדש)</span><svg class="ar" viewBox="0 0 19 19" aria-hidden="true"><path d="M2.8 2.8L17.8 17.8M17.8 2.8H2.8V17.8"/></svg></a><a class="cf-tp" role="listitem" href="https://www.orian.com/menu/misc/%D7%99%D7%A6%D7%99%D7%A8%D7%AA-%D7%A7%D7%A9%D7%A8/" target="_blank" rel="noopener"><span>בקשה להצעת מחיר</span><span class="sr-only">(נפתח בחלון חדש)</span><svg class="ar" viewBox="0 0 19 19" aria-hidden="true"><path d="M2.8 2.8L17.8 17.8M17.8 2.8H2.8V17.8"/></svg></a></div></div>
       <div class="cf-grid">
-        <div class="cf-f"><label for="cf-name">שם מלא <i aria-hidden="true">*</i></label><input id="cf-name" name="cf-name" type="text" required autocomplete="name"><span class="cf-e" id="cf-name-e"></span></div>
-        <div class="cf-f"><label for="cf-co">חברה</label><input id="cf-co" name="cf-co" type="text" autocomplete="organization"><span class="cf-e" id="cf-co-e"></span></div>
-        <div class="cf-f"><label for="cf-tel">טלפון <i aria-hidden="true">*</i></label><input id="cf-tel" name="cf-tel" type="tel" required autocomplete="tel" inputmode="tel" dir="ltr"><span class="cf-e" id="cf-tel-e"></span></div>
-        <div class="cf-f"><label for="cf-mail">אימייל <i aria-hidden="true">*</i></label><input id="cf-mail" name="cf-mail" type="email" required autocomplete="email" dir="ltr"><span class="cf-e" id="cf-mail-e"></span></div>
-        <div class="cf-f wide cf-ship"><label for="cf-ship">מספר הזמנה או שטר מטען</label><input id="cf-ship" name="cf-ship" type="text" dir="ltr"><span class="cf-e" id="cf-ship-e"></span></div>
-        <div class="cf-f wide"><label for="cf-msg">הודעה <i aria-hidden="true">*</i></label><textarea id="cf-msg" name="cf-msg" required></textarea><span class="cf-e" id="cf-msg-e"></span></div>
+        <div class="cf-f"><label for="cf-ship">מספר הזמנה / שט״מ <i aria-hidden="true">*</i></label><input id="cf-ship" name="cf-ship" type="text" required dir="ltr"><span class="cf-e" id="cf-ship-e"></span></div>
+        <div class="cf-f"><label for="cf-name">שם <i aria-hidden="true">*</i></label><input id="cf-name" name="cf-name" type="text" required autocomplete="name"><span class="cf-e" id="cf-name-e"></span></div>
+        <div class="cf-f wide"><label for="cf-subj">נושא <i aria-hidden="true">*</i></label><select id="cf-subj" name="cf-subj" required><option value="" selected disabled></option><option>משלוח עד הבית</option><option>משלוח ללוקר</option><option>עדכון כתובת משלוח</option><option>עדכון טלפון ליצירת קשר</option></select><span class="cf-e" id="cf-subj-e"></span></div>
+        <div class="cf-f wide"><label for="cf-msg">תוכן</label><textarea id="cf-msg" name="cf-msg"></textarea><span class="cf-e" id="cf-msg-e"></span></div>
+        <div class="cf-f"><label for="cf-mail">דוא״ל <i aria-hidden="true">*</i></label><input id="cf-mail" name="cf-mail" type="email" required autocomplete="email" dir="ltr"><span class="cf-e" id="cf-mail-e"></span></div>
+        <div class="cf-f"><label for="cf-tel">טלפון</label><input id="cf-tel" name="cf-tel" type="tel" autocomplete="tel" inputmode="tel" dir="ltr"><span class="cf-e" id="cf-tel-e"></span></div>
       </div>
-      <label class="cf-ok"><input type="checkbox" id="cf-agree" required> <span>קראתי ואני מסכים/ה ל<a href="privacy.html">מדיניות הפרטיות</a>.</span></label>
-      <div class="cf-go"><button class="btn cf-btn" type="submit"><span class="btn-ring" aria-hidden="true"><svg class="ar" viewBox="0 0 19 19"><path d="M2.8 2.8L17.8 17.8M17.8 2.8H2.8V17.8"/></svg></span><span class="btn-label">שליחה</span></button><span class="cf-note">נחזור אליכם ביום העסקים הקרוב.</span></div>
+      <div class="cf-go"><button class="btn cf-btn" type="submit"><span class="btn-ring" aria-hidden="true"><svg class="ar" viewBox="0 0 19 19"><path d="M2.8 2.8L17.8 17.8M17.8 2.8H2.8V17.8"/></svg></span><span class="btn-label">שליחה</span></button></div>
     </form>
-    <div class="cf-done" role="status" tabindex="-1"><b>תודה, הפנייה התקבלה.</b>נציג מהצוות המתאים יחזור אליכם בהקדם.</div>
   </div>
-  <aside class="cd" aria-labelledby="cdT">
-    <h2 class="cd-h" id="cdT">ישירות אלינו</h2>
-    <ul class="cd-l">
-      <li><svg class="v2-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="square" stroke-linejoin="miter"><path d="M5 3H9L11 8L8.5 9.5C9.7 12 12 14.3 14.5 15.5L16 13L21 15V19C21 20.1 20.1 21 19 21C10.2 21 3 13.8 3 5C3 3.9 3.9 3 5 3Z"/><rect class="pt" x="15" y="3" width="3" height="3"/></svg><div><span class="cd-k">הפצה בארץ, לקוחות עסקיים</span><a class="cd-v" href="tel:+97236503300"><bdi dir="ltr">03-6503300</bdi></a></div></li>
-      <li><svg class="v2-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="square" stroke-linejoin="miter"><path d="M3.5 4H20.5V16H9L4.5 20V16H3.5Z"/><rect class="pt" x="7" y="8.5" width="3" height="3"/></svg><div><span class="cd-k">וואטסאפ</span><a class="cd-v" href="https://api.whatsapp.com/send?phone=97236503300" target="_blank" rel="noopener"><bdi dir="ltr">03-6503300</bdi></a><span class="cd-d">שירות ללקוחות עסקיים, גם בהודעה.</span></div></li>
-      <li><svg class="v2-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="square" stroke-linejoin="miter"><path d="M2.5 5H21.5V19H2.5Z"/><path d="M2.5 5.5L12 13L21.5 5.5"/><rect class="pt" x="16.5" y="14.5" width="3" height="3"/></svg><div><span class="cd-k">מייל שירות</span><a class="cd-v" href="mailto:orian.service@orian.com"><bdi dir="ltr">orian.service@orian.com</bdi></a><span class="cd-d">פניות ובירורים בנושאי הפצה.</span></div></li>
-      <li><svg class="v2-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="square" stroke-linejoin="miter"><path d="M2.5 5H21.5V19H2.5Z"/><path d="M2.5 5.5L12 13L21.5 5.5"/><rect class="pt" x="16.5" y="14.5" width="3" height="3"/></svg><div><span class="cd-k">לקוחות חדשים</span><a class="cd-v" href="mailto:sales@orian.com"><bdi dir="ltr">sales@orian.com</bdi></a><span class="cd-d">הצעת מחיר והסכם התקשרות.</span></div></li>
-      <li><svg class="v2-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="square" stroke-linejoin="miter"><path d="M12 22C12 22 5 15 5 9.5C5 5.4 8.1 2.5 12 2.5C15.9 2.5 19 5.4 19 9.5C19 15 12 22 12 22Z"/><rect class="pt" x="10.5" y="8" width="3" height="3"/></svg><div><span class="cd-k">המטה</span><span class="cd-v">שד׳ המעלה 1, מודיעין</span><span class="cd-d"><a href="tel:+97289181818" style="color:inherit"><bdi dir="ltr">08-9181818</bdi></a></span><span class="cd-nav"><a href="https://waze.com/ul?q=%D7%A9%D7%93%D7%A8%D7%95%D7%AA%20%D7%94%D7%9E%D7%A2%D7%9C%D7%94%201%20%D7%9E%D7%95%D7%93%D7%99%D7%A2%D7%99%D7%9F" target="_blank" rel="noopener">Waze</a><a href="https://www.google.com/maps/search/?api=1&amp;query=%D7%A9%D7%93%D7%A8%D7%95%D7%AA%20%D7%94%D7%9E%D7%A2%D7%9C%D7%94%201%20%D7%9E%D7%95%D7%93%D7%99%D7%A2%D7%99%D7%9F" target="_blank" rel="noopener">גוגל מפות</a></span></div></li>
-    </ul>
-    <p class="cd-fine">השירות הטלפוני ניתן ללקוחות עסקיים בלבד. אוריין אינה מעניקה את שירותיה ללקוחות מזדמנים.</p>
-  </aside>
+  <aside class="cd" aria-label="פניות/בירורים בנושאי הפצה בלבד"><div class="cd-ph"><img class="cd-img" src="files/about-family-vans.jpg" alt=""><svg class="cd-ar" viewBox="0 0 156 156" width="156" height="156" aria-hidden="true" focusable="false"><rect class="tip" x="0" y="0" width="12" height="12" style="--k:0"/><rect x="0" y="24" width="12" height="12" style="--k:1"/><rect x="24" y="0" width="12" height="12" style="--k:1"/><rect x="24" y="24" width="12" height="12" style="--k:1"/><rect x="0" y="48" width="12" height="12" style="--k:2"/><rect x="48" y="0" width="12" height="12" style="--k:2"/><rect x="48" y="48" width="12" height="12" style="--k:2"/><rect x="0" y="72" width="12" height="12" style="--k:3"/><rect x="72" y="0" width="12" height="12" style="--k:3"/><rect x="72" y="72" width="12" height="12" style="--k:3"/><rect x="0" y="96" width="12" height="12" style="--k:4"/><rect x="96" y="0" width="12" height="12" style="--k:4"/><rect x="96" y="96" width="12" height="12" style="--k:4"/><rect x="120" y="120" width="12" height="12" style="--k:5"/><rect x="144" y="144" width="12" height="12" style="--k:6"/></svg></div><div class="cd-b"><p class="cd-t">פניות/בירורים בנושאי הפצה בלבד</p><p class="cd-s">השירות הטלפוני ניתן ללקוחות עסקיים בלבד</p><a class="cd-p" href="tel:+97236503300"><bdi dir="ltr">03-6503300</bdi></a></div></aside>
 </section>
 <script>
 (function(){var w=document.getElementById('cf');if(!w)return;var f=w.querySelector('form'),en=document.documentElement.lang==='en';
-var ship=w.querySelector('.cf-ship');
-function topic(){var r=f.querySelector('input[name=topic]:checked');ship.hidden=!(r&&r.hasAttribute('data-ship'));}
+var cond=w.querySelectorAll('.cf-f[data-for]');
+function topic(){var r=f.querySelector('input[name=topic]:checked'),v=r?r.value:'';[].forEach.call(cond,function(b){b.hidden=b.getAttribute('data-for').split(' ').indexOf(v)<0});}
 var q=/[?&]topic=(\d)/.exec(location.search);if(q){var r=f.querySelectorAll('input[name=topic]')[+q[1]];if(r)r.checked=true;}
 f.addEventListener('change',function(e){if(e.target.name==='topic')topic()});topic();
 var msg={req:en?'Please fill this in.':'\u05e9\u05d3\u05d4 \u05d7\u05d5\u05d1\u05d4.',mail:en?'Please enter a valid email.':'\u05db\u05ea\u05d5\u05d1\u05ea \u05de\u05d9\u05d9\u05dc \u05dc\u05d0 \u05ea\u05e7\u05d9\u05e0\u05d4.',tel:en?'Please enter a valid phone number.':'\u05de\u05e1\u05e4\u05e8 \u05d8\u05dc\u05e4\u05d5\u05df \u05dc\u05d0 \u05ea\u05e7\u05d9\u05df.'};
@@ -9088,26 +9106,14 @@ function check(el){var box=el.closest('.cf-f');if(!box)return true;var v=el.valu
 if(el.required&&!v)err=msg.req;else if(v&&el.type==='email'&&!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v))err=msg.mail;else if(v&&el.type==='tel'&&v.replace(/\D/g,'').length<9)err=msg.tel;
 if(err){box.setAttribute('data-err','');el.setAttribute('aria-invalid','true');el.setAttribute('aria-describedby',el.id+'-e');box.querySelector('.cf-e').textContent=err}
 else{box.removeAttribute('data-err');el.removeAttribute('aria-invalid');box.querySelector('.cf-e').textContent=''}return !err}
-f.addEventListener('blur',function(e){if(e.target.matches('input,textarea'))check(e.target)},true);
+f.addEventListener('blur',function(e){if(e.target.matches('input,textarea,select'))check(e.target)},true);
+f.addEventListener('change',function(e){if(e.target.matches('select'))check(e.target)});
 f.addEventListener('submit',function(e){e.preventDefault();var ok=true,first=null;
-[].forEach.call(f.querySelectorAll('.cf-grid input,.cf-grid textarea'),function(el){if(el.closest('[hidden]'))return;if(!check(el)){ok=false;first=first||el}});
-var ag=f.querySelector('#cf-agree');if(!ag.checked){ok=false;ag.focus();ag.closest('label').style.color='#D9222B'}else ag.closest('label').style.color='';
+[].forEach.call(f.querySelectorAll('.cf-grid input,.cf-grid textarea,.cf-grid select'),function(el){if(el.closest('[hidden]'))return;if(!check(el)){ok=false;first=first||el}});
 if(!ok){if(first)first.focus();return}
-w.classList.add('sent');w.querySelector('.cf-done').focus();});})();
+/* sending to Orian.Service@orian.com is the developers' to wire */});})();
 </script>
 
-<section class="kp kp-4 hd-stack kp-svc" id="routes" aria-labelledby="routesT">
-  <div class="kp-head">
-    <h2 class="kp-h" id="routesT"><span class="lt">מחפשים</span><span class="bd">משהו אחר?</span></h2>
-    
-  </div>
-  <ol class="kp-g">
-    <li class="kp-i kp-l"><a class="kp-a" href="e-commerce.html#track"><span class="kp-n">01</span><b class="kp-t">איפה החבילה שלי?</b><span class="kp-d">לקוחות פרטיים, לוקרים ונקודות מסירה.</span><span class="btn-ring ar-sq" aria-hidden="true"><svg class="ar" viewBox="0 0 19 19"><path d="M2.8 2.8L17.8 17.8M17.8 2.8H2.8V17.8"/></svg></span></a></li>
-    <li class="kp-i kp-l"><a class="kp-a" href="https://orian.dc2.made4net.com/PORTAL/m4nScreens/Login.aspx" target="_blank" rel="noopener"><span class="kp-n">02</span><b class="kp-t">פורטל לקוחות</b><span class="kp-d">כניסה ללקוחות עם שם משתמש וסיסמה.</span><span class="btn-ring ar-sq" aria-hidden="true"><svg class="ar" viewBox="0 0 19 19"><path d="M2.8 2.8L17.8 17.8M17.8 2.8H2.8V17.8"/></svg></span></a></li>
-    <li class="kp-i kp-l"><a class="kp-a" href="careers.html"><span class="kp-n">03</span><b class="kp-t">קריירה</b><span class="kp-d">המשרות הפתוחות באוריין.</span><span class="btn-ring ar-sq" aria-hidden="true"><svg class="ar" viewBox="0 0 19 19"><path d="M2.8 2.8L17.8 17.8M17.8 2.8H2.8V17.8"/></svg></span></a></li>
-    <li class="kp-i kp-l"><a class="kp-a" href="investor-relations.html"><span class="kp-n">04</span><b class="kp-t">קשרי משקיעים</b><span class="kp-d">דוחות ומצגות שוק ההון.</span><span class="btn-ring ar-sq" aria-hidden="true"><svg class="ar" viewBox="0 0 19 19"><path d="M2.8 2.8L17.8 17.8M17.8 2.8H2.8V17.8"/></svg></span></a></li>
-  </ol>
-</section>
 
 <script>
 /* INNER HERO · THE HOMEPAGE'S ENTRANCE (2026-10-06) - concept-3-hero.html's
@@ -11429,5 +11435,85 @@ html body .tp .tp-d{--dl:.7s!important}
 .kp-head .kp-h.ol1{white-space:normal!important;text-wrap:balance!important}
 .kp-head .kp-h.ol1>*:not(br){display:block!important}
 </style>
+
+<style id="ct-entrance">
+/* ==================== צור קשר · THE ARROW + THE ENTRANCE (2026-12-20) ====================
+   _ct-side-options round 2, option 6: the arrow of 12px squares is CUT OUT of the photo -
+   its squares are holes in --sheet (the panel's own grey), the tip alone is red. It sits in
+   the photo's far top corner (top-left in Hebrew, top-right in English: the SVG is drawn
+   for Hebrew and flipped for LTR), 24px in, on the fields' own 24px unit.
+   THE ENTRANCE (html.cte-a set in <head>, .cte-in two frames after the script):
+   the crumb and the h1 (letter by letter, the homepage's spring) · the form's red rule draws
+   from the reading edge · the topics, then the fields, rise one after another · the side
+   column (its own .in, on screen) - the red tip lands, the photo opens out of it, then the
+   holes punch from the arrow's far end UP to the tip, one square per step (6 - --k).
+   Reduced motion: everything stands at once. */
+.cd-ph{position:relative;flex:1 1 auto;display:flex;min-height:260px}
+.cd-ph .cd-img{flex:1 1 auto;min-height:0}
+.cd-ar{position:absolute;top:24px;inset-inline-end:24px;overflow:visible;pointer-events:none}
+html[dir=ltr] .cd-ar{transform:scaleX(-1)}
+.cd-ar rect{fill:var(--sheet)}.cd-ar rect.tip{fill:var(--red)}
+@media(max-width:1000px){.cd-ph{flex:none;aspect-ratio:16/9;min-height:0}}
+
+@media (prefers-reduced-motion:no-preference){
+  /* keyframes, not transitions: the start state needs no committed frame, so nothing can be skipped.
+     Every hidden state is .cte-a's; every play is .cte-in's (the side column: .cd.in), fill both */
+  @keyframes cteRise{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+  @keyframes cteCh{from{opacity:0;transform:translateY(26%) scaleY(0)}40%{opacity:1}to{opacity:1;transform:none}}
+  @keyframes cteDraw{from{transform:scaleX(0)}to{transform:none}}
+  @keyframes cteOn{from{opacity:0}to{opacity:1}}
+  @keyframes cteTip{from{transform:scale(0)}to{transform:none}}
+  @keyframes cteOpenRtl{from{clip-path:inset(24px calc(100% - 36px) calc(100% - 36px) 24px)}to{clip-path:inset(0 0 0 0)}}
+  @keyframes cteOpenLtr{from{clip-path:inset(24px 24px calc(100% - 36px) calc(100% - 36px))}to{clip-path:inset(0 0 0 0)}}
+
+  .cte-a #hero .crumb{opacity:0}
+  .cte-in #hero .crumb{animation:cteRise .8s cubic-bezier(.22,1,.36,1) .1s both}
+  .cte-a .dh-h .wd{display:inline-block}
+  .cte-a .dh-h .ch{display:inline-block;opacity:0;transform-origin:50% 0%}
+  .cte-in .dh-h .ch{animation:cteCh .8s cubic-bezier(.34,1.56,.64,1) calc(.25s + var(--i,0) * .03s) both}
+  /* the form's rule: the 3px border hands over to a drawn line, from the reading edge */
+  .cte-a .cf{position:relative;border-top-color:transparent}
+  .cte-a .cf::before{content:"";position:absolute;top:-3px;inset-inline:0;height:3px;background:var(--red);
+    transform:scaleX(0);transform-origin:right center}
+  html[dir=ltr].cte-a .cf::before{transform-origin:left center}
+  .cte-in .cf::before{animation:cteDraw .9s cubic-bezier(.65,0,.35,1) .5s both}
+  .cte-a .cf .cf-rv{opacity:0}
+  .cte-in .cf .cf-rv{animation:cteRise .8s cubic-bezier(.22,1,.36,1) calc(.75s + var(--i,0) * .07s) both}
+  /* the side column: the red tip lands, the photo opens out of it, the holes punch along the arms, the words */
+  .cte-a .cd{background:transparent}
+  .cte-a .cd .cd-b{opacity:0;background:var(--sheet)}
+  .cte-a .cd.in .cd-b{animation:cteRise .8s cubic-bezier(.22,1,.36,1) 1.5s both}
+  .cte-a .cd .cd-img{clip-path:inset(24px calc(100% - 36px) calc(100% - 36px) 24px)}
+  html[dir=ltr].cte-a .cd .cd-img{clip-path:inset(24px 24px calc(100% - 36px) calc(100% - 36px))}
+  .cte-a .cd.in .cd-img{animation:cteOpenRtl 1s cubic-bezier(.25,1,.5,1) .7s both}
+  html[dir=ltr].cte-a .cd.in .cd-img{animation-name:cteOpenLtr}
+  .cte-a .cd-ar rect{opacity:0}
+  .cte-a .cd.in .cd-ar rect{animation:cteOn .12s linear calc(1.75s + (6 - var(--k)) * .09s) both}
+  .cte-a .cd-ar rect.tip{opacity:1;transform-box:fill-box;transform-origin:center;transform:scale(0)}
+  .cte-a .cd.in .cd-ar rect.tip{animation:cteTip .5s cubic-bezier(.34,1.56,.64,1) .45s both}
+}
+</style>
+<script>
+/* צור קשר · the entrance (see #ct-entrance): split the h1 into letters, tag the form's rows,
+   then .cte-in two frames on; the side column takes its own .in when it is on screen */
+(function(){
+  var d=document.documentElement;if(!d.classList.contains('cte-a'))return;
+  var h=document.querySelector('.dh-h');
+  if(h){var t=h.textContent.trim(),i=0;h.setAttribute('aria-label',t);
+    [].forEach.call(h.querySelectorAll('span'),function(sp){
+      var words=sp.textContent.split(' ');sp.textContent='';
+      words.forEach(function(w,wi){var wd=document.createElement('span');wd.className='wd';wd.setAttribute('aria-hidden','true');
+        Array.from(w).forEach(function(ch){var c=document.createElement('span');c.className='ch';c.style.setProperty('--i',i++);c.textContent=ch;wd.appendChild(c)});
+        sp.appendChild(wd);if(wi<words.length-1)sp.appendChild(document.createTextNode(' '))});
+    });}
+  var n=0;[].forEach.call(document.querySelectorAll('.cf-topics > *, .cf-grid > .cf-f, .cf-go'),function(el){el.classList.add('cf-rv');el.style.setProperty('--i',n++)});
+  var side=document.querySelector('.cx .cd');
+  requestAnimationFrame(function(){requestAnimationFrame(function(){d.classList.add('cte-in');if(side)watch()})});
+  function watch(){
+  if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){if(es[0].isIntersecting){side.classList.add('in');io.disconnect()}},{threshold:.25});io.observe(side)}
+  else side.classList.add('in');
+  }
+})();
+</script>
 </body>
 </html>

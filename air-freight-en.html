@@ -7139,6 +7139,29 @@ h1 .rl::after{content:"";position:absolute;right:0;left:0;bottom:.02em;height:.0
 @media(prefers-reduced-motion:reduce){
   .svc.armed .ico .ico-real{-webkit-mask-image:none!important;mask-image:none!important}
 }
+
+/* ===================== מסמכים ותנאים (2026-12-20) =====================
+   Option 3 of _docs-options, heading hers ("מסמכים ותנאים"), the line under it mine:
+   a centred GREY band (the #aeo ground) with the documents as white chips, standing
+   on the page's white so the grey footer below stays a separate field. The files are
+   the client's on orian.com, opened in a new tab. */
+.dcs{background:var(--white);padding:0}
+.dcs-band{background:var(--white);padding:0 var(--cx);text-align:center}
+.dcs-h{margin:0;font-size:calc(var(--fs-sec) * .57);line-height:var(--lh-head);letter-spacing:var(--tr-head);color:var(--ink)}
+.dcs-h .lt{font-weight:var(--w-light)} .dcs-h .bd{font-weight:var(--w-bold)}
+.dcs-p{margin:var(--sp-2) auto 0;font-size:var(--fs-lede);font-weight:var(--w-light);color:var(--muted)}
+.dcs-g{list-style:none;margin:var(--sp-5) 0 0;padding:0;display:flex;justify-content:center;flex-wrap:wrap;gap:var(--sp-2)}
+.dcs-c{display:flex;align-items:center;gap:var(--sp-3);background:var(--sheet);color:var(--ink);text-decoration:none;
+  padding-block:var(--sp-1);padding-inline:var(--sp-3) var(--sp-1)}
+.dcs-n{font-size:var(--fs-text);font-weight:var(--w-med);line-height:1.3;transition:color .28s cubic-bezier(.62,0,.2,1)}
+.dcs-f{font-size:13px;color:var(--muted)}
+.dcs .ar-sq{--ring:var(--ctl-h);flex:none}
+.dcs-c:hover .dcs-n,.dcs-c:focus-visible .dcs-n{color:var(--red)}
+.dcs-c:focus-visible{outline:var(--ln) solid var(--ink);outline-offset:3px}
+.dcs-c:hover .ar-sq,.dcs-c:focus-visible .ar-sq{--ar-ink:var(--red-deep);--ah:1;
+  transition:background .28s cubic-bezier(.62,0,.2,1),--ah .2s cubic-bezier(.62,0,.2,1) .08s}
+.dcs-c:hover .ar-sq svg,.dcs-c:focus-visible .ar-sq svg{transform:scale(.7)}
+@media (max-width:700px){.dcs-g{flex-direction:column;align-items:stretch}.dcs-c{justify-content:space-between}}
 </style>
 <style>
 /* ==================== ABOUT · HERO (2026-10-01) =========================
@@ -9557,20 +9580,27 @@ html.kb-js .kp-bento .kp-g.kb-in > .kp-i{opacity:1;transform:none}
       <div class="fq-i" style="--i:2"><h3 class="fq-hq"><button class="fq-q" type="button" id="fqQ2" aria-expanded="false" aria-controls="fqA2"><span class="fq-m" aria-hidden="true"></span><span class="fq-t">How is the weight of an air shipment calculated?</span></button></h3>
         <div class="fq-a" id="fqA2" role="region" aria-labelledby="fqQ2"><div><p>Chargeable weight is generally the greater of the actual weight and the volumetric weight of the cargo. Volumetric weight is based on the package dimensions and the calculation rules that apply to the shipment.<br>To calculate volumetric weight in kilograms, multiply length, width and height in centimetres and divide by 6,000.</p><p>For example, a 60×40×50 cm carton counts as 20 kg, even if it weighs less. Express services sometimes divide by 5,000.</p><p>In metres: length × width × height in metres × 167, because one tonne equals 6 m³, so 1 m³ = 167 kg.</p></div></div></div>
       <div class="fq-i" style="--i:3"><h3 class="fq-hq"><button class="fq-q" type="button" id="fqQ3" aria-expanded="false" aria-controls="fqA3"><span class="fq-m" aria-hidden="true"></span><span class="fq-t">What do I need to ship dangerous goods?</span></button></h3>
-        <div class="fq-a" id="fqA3" role="region" aria-labelledby="fqQ3"><div><p>Classify the material under <bdi dir="ltr">IATA</bdi>rules and provide a safety data sheet, approved packaging and the required markings. Our team is certified to handle dangerous goods and can pack the shipment at your premises.</p></div></div></div>
+        <div class="fq-a" id="fqA3" role="region" aria-labelledby="fqQ3"><div><p>Classify the material under <bdi dir="ltr">IATA</bdi> rules and provide a safety data sheet, approved packaging and the required markings. Our team is certified to handle dangerous goods and can pack the shipment at your premises.</p></div></div></div>
       <div class="fq-i" style="--i:4"><h3 class="fq-hq"><button class="fq-q" type="button" id="fqQ4" aria-expanded="false" aria-controls="fqA4"><span class="fq-m" aria-hidden="true"></span><span class="fq-t">Can I ship lithium batteries by air?</span></button></h3>
         <div class="fq-a" id="fqA4" role="region" aria-labelledby="fqQ4"><div><p>Yes, under <bdi dir="ltr">IATA</bdi> lithium battery rules: the battery type, its power, the packaging and the marking decide how it flies. <a href="files/lithium-battery-guidance-2026.pdf" target="_blank" rel="noopener">Read the full battery guide (PDF)</a></p></div></div></div>
       <div class="fq-i" style="--i:5"><h3 class="fq-hq"><button class="fq-q" type="button" id="fqQ5" aria-expanded="false" aria-controls="fqA5"><span class="fq-m" aria-hidden="true"></span><span class="fq-t">Which documents do I need to ship?</span></button></h3>
         <div class="fq-a" id="fqA5" role="region" aria-labelledby="fqQ5"><div><p>A commercial invoice and a packing list are the basis. Depending on the goods and the destination, a certificate of origin, permits or licences may also be needed, and our customs team will make sure everything is ready.</p></div></div></div>
       <div class="fq-i" style="--i:6"><h3 class="fq-hq"><button class="fq-q" type="button" id="fqQ6" aria-expanded="false" aria-controls="fqA6"><span class="fq-m" aria-hidden="true"></span><span class="fq-t">How do I give a customs broker power of attorney?</span></button></h3>
         <div class="fq-a" id="fqA6" role="region" aria-labelledby="fqQ6"><div><p>A power of attorney lets us file documents and act on your behalf with the Tax Authority. <a href="https://www.gov.il/he/service/power-of-attorney" target="_blank" rel="noopener">See the instructions and form on gov.il.</a></p></div></div></div>
-      <div class="fq-i" style="--i:7"><h3 class="fq-hq"><button class="fq-q" type="button" id="fqQ7" aria-expanded="false" aria-controls="fqA7"><span class="fq-m" aria-hidden="true"></span><span class="fq-t">What is an<bdi dir="ltr">ATA Carnet</bdi>)?</span></button></h3>
+      <div class="fq-i" style="--i:7"><h3 class="fq-hq"><button class="fq-q" type="button" id="fqQ7" aria-expanded="false" aria-controls="fqA7"><span class="fq-m" aria-hidden="true"></span><span class="fq-t">What is an <bdi dir="ltr">ATA Carnet</bdi>?</span></button></h3>
         <div class="fq-a" id="fqA7" role="region" aria-labelledby="fqQ7"><div><p>An ATA Carnet is an international customs document used to move goods temporarily between countries, such as exhibition equipment, commercial samples or professional equipment. <a href="https://www.chamber.org.il/foreigntrade/carnet/37765/" target="_blank" rel="noopener">Details and applications through the Chamber of Commerce</a></p></div></div></div>
       <div class="fq-i" style="--i:8"><h3 class="fq-hq"><button class="fq-q" type="button" id="fqQ8" aria-expanded="false" aria-controls="fqA8"><span class="fq-m" aria-hidden="true"></span><span class="fq-t">How do I know if there is a trade agreement with the destination?</span></button></h3>
         <div class="fq-a" id="fqA8" role="region" aria-labelledby="fqQ8"><div><p>Trade agreements can reduce duty or remove it altogether. <a href="https://www.gov.il/he/Departments/DynamicCollectors/bilateral-agreements-search?skip=0" target="_blank" rel="noopener">Search the Ministry of Economy's trade agreements database</a>, and our customs team will check how you can benefit.</p></div></div></div>
   </div>
 </section>
 
+
+<section class="dcs" id="documents" aria-labelledby="dcsTitle">
+  <div class="dcs-band">
+    <h2 class="dcs-h" id="dcsTitle"><span class="lt">Documents</span> <span class="bd">&amp; Terms</span></h2>
+    <ul class="dcs-g"><li><a class="dcs-c" href="https://www.orian.com/uploads/sites/35/files/Standard-Trading-Conditions%20.pdf" target="_blank" rel="noopener"><bdi class="dcs-n" dir="ltr">Standard Trading Conditions</bdi><span class="sr-only">(opens in a new tab)</span><span class="btn-ring ar-sq" aria-hidden="true"><svg class="ar" viewBox="0 0 19 19"><path d="M16.2 2.8L1.2 17.8M1.2 2.8H16.2V17.8"/></svg></span></a></li><li><a class="dcs-c" href="https://orian.com/uploads/sites/35/files/AirFreight_TnC-Aug2026.pdf" target="_blank" rel="noopener"><bdi class="dcs-n" dir="ltr">Air Freight Terms &amp; Conditions</bdi><span class="sr-only">(opens in a new tab)</span><span class="btn-ring ar-sq" aria-hidden="true"><svg class="ar" viewBox="0 0 19 19"><path d="M16.2 2.8L1.2 17.8M1.2 2.8H16.2V17.8"/></svg></span></a></li></ul>
+  </div>
+</section>
 
 <section class="mo" id="more" aria-labelledby="moTitle">
   <div class="mo-sheet">
@@ -9587,6 +9617,9 @@ html.kb-js .kp-bento .kp-g.kb-in > .kp-i{opacity:1;transform:none}
     </div>
   </div>
 </section>
+
+<!-- ===================== מסמכים ותנאים (2026-12-20) =====================
+     Option 3 of _docs-options: the client's documents as chips on a grey band. -->
 
 
 <footer class="ft" id="footer">
