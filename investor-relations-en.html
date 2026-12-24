@@ -11790,7 +11790,9 @@ html body .tp .tp-d{--dl:.7s!important}
   html[lang="en"] .ft-cols{column-gap:var(--sp-4);grid-template-columns:repeat(4,minmax(min-content,auto))}
   html[lang="en"] .ft-l{white-space:normal}html[lang="en"] .ft-lbl{letter-spacing:.04em}}
 @media(min-width:641px) and (max-width:1024px){.ft-foot{column-gap:var(--sp-3)}.ft-foot .ft-rights{white-space:nowrap}
-  .ft-foot .ft-rights,.ft-foot .ft-legal a,.ft-foot a{font-size:13px}.ft-foot .ft-legal{column-gap:var(--sp-2)}}
+  .ft-foot .ft-legal{column-gap:var(--sp-3)}}
+@media(min-width:641px) and (max-width:900px){.ft-foot{flex-direction:column;align-items:center;row-gap:var(--sp-2)}
+  html[lang="en"] .ft-l a{flex-wrap:wrap}html[lang="en"] .ft-l bdi{white-space:nowrap}}
 /* about, English: the light line was cut by its own mask */
 @media(min-width:761px){html[lang="en"] .ab3-h{font-size:calc(var(--fs-sec) * .93)}}
 /* the people grid: three columns that share the width, and a long role wraps */
@@ -11818,6 +11820,28 @@ html body .tp .tp-d{--dl:.7s!important}
 .lcd .lcx-ph:has(img)::before{display:none}
 /* English heads break between words, never inside one */
 html[lang="en"] :is(h1,h2),html[lang="en"] :is(h1,h2) *{hyphens:manual!important;-webkit-hyphens:manual!important}
+/* TYPE HOLDS ITS SIZE (2026-12-24): one unbroken scale from phone to desktop. It holds its laptop size
+   down to a phone and only then eases, so narrowing the window never makes a word grow. */
+:root{
+  --fs-h1:clamp(44.28px,14.27vw,max(72px,min(6.11vw,104.96px)));
+  --fs-sec:clamp(41px,12.63vw,max(54.6px,min(4.63vw,94.3px)));
+  --fs-h2:clamp(22.96px,5.34vw,max(37.8px,min(3.2vw,47.56px)));
+  --fs-name:clamp(19.8px,4.6vw,max(23.8px,min(2.02vw,30.6px)));
+  --fs-lede:clamp(17.5px,4.07vw,max(19px,min(1.46vw,23px)));
+  --fs-text:clamp(15px,3.5vw,max(16px,min(1.11vw,17.5px)))}
+@media(max-width:900px){.st-t{font-size:clamp(17.2px,5.3vw,calc(var(--fs-sec) * .5))}
+  .cv-t{font-size:clamp(17.8px,4.6vw,23.8px)}
+  .nm{--nm-cf:min(calc(var(--nm-fw) * .15),56px)}
+  #cold .tc-num{font-size:clamp(48px,13vw,52px)}}
+@media(min-width:901px){.nm{--nm-cf:max(calc(var(--nm-fw) * .0657),56px)}}
+@media(max-width:760px){html[lang="en"] .ab3-h{font-size:min(var(--fs-sec),50.8px)}}
+/* the larger heads on a tablet break between words instead of pushing the page wide */
+@media(max-width:1180px){:is(h1,h2) > span,:is(h1,h2) > span > span{white-space:normal!important}
+  .ab5-go b{font-size:min(5.2cqi,23.8px)}}
+@media(min-width:641px) and (max-width:1180px){#more .mo-n{white-space:normal;min-width:0}#more ul{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:1320px){.rd-ps .pp-r{white-space:normal}}
+@media(max-width:1180px){.ab5-ln{max-width:100%;margin-inline-end:0}}
+@media(min-width:641px) and (max-width:900px){.ft-foot .ft-rights{align-self:center!important;margin-inline:auto!important;order:0}}
 </style>
 </body>
 </html>
