@@ -12126,5 +12126,49 @@ html body section#points:not(#_):not(#_g){padding-top:calc(var(--ab-air) * 1 - 8
 html body section#more:not(#_):not(#_g){padding-top:calc(var(--ab-air) * 2 - 9px)!important}
 }
 </style>
+<style id="resp-pass-2412">/* RESPONSIVE PASS, 24.12.2026 - one block, the same on every page (all pages x 14 sizes, 320-2560).
+   It only touches what was cut or ran off the screen. */
+/* section heads: one-line heads were released only under 560, so around 600 they widened the page and took the burger off */
+@media(max-width:760px){:is(h2,h3) > span,:is(h2,h3) > span > span{white-space:normal!important}}
+/* a long label wraps inside its button instead of pushing it past the margin */
+@media(max-width:1024px){.btn:not(.btn-min){max-width:100%;box-sizing:border-box}
+  .btn:not(.btn-min) .btn-label{white-space:normal;min-width:0;line-height:1.15;text-align:end}}
+/* the route: a head too long for its column wraps, and the drawings give the words room on a small laptop */
+@media(min-width:901px){.cv-h > span{white-space:normal;text-wrap:balance}}
+@media(min-width:901px) and (max-width:1100px){.cv{--cv-ic:84px}.cv-l li{column-gap:var(--sp-3)}}
+/* the English footer: longer words, so its four columns ran off the far edge */
+@media(min-width:641px) and (max-width:1360px){html[lang="en"] .ft-body{--ft-brand-w:calc(var(--col) * 3 + var(--gut) * 2)}
+  html[lang="en"] .ft-cols{column-gap:var(--sp-4);grid-template-columns:repeat(4,minmax(min-content,auto))}
+  html[lang="en"] .ft-l{white-space:normal}html[lang="en"] .ft-lbl{letter-spacing:.04em}}
+@media(min-width:641px) and (max-width:1024px){.ft-foot{column-gap:var(--sp-3)}.ft-foot .ft-rights{white-space:nowrap}
+  .ft-foot .ft-rights,.ft-foot .ft-legal a,.ft-foot a{font-size:13px}.ft-foot .ft-legal{column-gap:var(--sp-2)}}
+/* about, English: the light line was cut by its own mask */
+@media(min-width:761px){html[lang="en"] .ab3-h{font-size:calc(var(--fs-sec) * .93)}}
+/* the people grid: three columns that share the width, and a long role wraps */
+@media(max-width:1240px){.z3-c .pp-n,.z3-c .pp-r{white-space:normal}}
+@media(min-width:601px) and (max-width:1240px){.rd-ps{grid-template-columns:repeat(3,minmax(0,1fr));column-gap:var(--sp-3)}
+  .z3-c{width:auto}.z3-c .pp-ph{width:min(100%,var(--ph))}}
+/* the border crossing's four stops */
+@media(max-width:900px){#route .bcr-l{grid-template-columns:repeat(2,minmax(0,1fr))}#route .bcr-mk{white-space:normal}
+  #route .bcr-n,#route .bcr-t{overflow-wrap:anywhere}}
+@media(max-width:480px){#route .bcr-l li{padding:var(--sp-4) var(--sp-3)}}
+/* iOS zooms the page into a field under 16px */
+@media(max-width:820px){input:not([type=checkbox]):not([type=radio]),select,textarea{font-size:16px!important}}
+/* photo cards on a phone: a card grows with its words */
+@media(max-width:480px){#industries .ind-mos{grid-auto-rows:minmax(clamp(280px,72vw,360px),auto)}}
+@media(max-width:480px){#cold .tc-top{grid-template-columns:minmax(0,1fr)}#cold .tc-top > *{min-width:0}.btn:not(.btn-min) .btn-label{text-wrap:balance}}
+@media(max-width:360px){#hero .xh-cta .btn-label{font-size:var(--fs-text)}}
+/* the centre popup on a phone held sideways: photo beside the words, the close button always in view */
+@media(min-width:600px) and (max-width:900px) and (max-height:500px){
+  .lcd .lcd-in{grid-template-columns:minmax(0,2fr) minmax(0,3fr)!important;max-height:none!important}
+  .lcd .lcx-ph{aspect-ratio:auto!important;height:100%!important;min-height:0!important}
+  .lcd .lcd-x{position:sticky!important;justify-self:end;float:inline-end;top:12px!important}.lcd .lcd-h{padding-inline-end:44px!important}}
+/* the tracker's hint on a phone: smaller than the 16px a typed number needs, so the line fits */
+@media(max-width:480px){.pz-card .m-box input::placeholder{font-size:14px}.pz-card .m-box input:placeholder-shown{text-overflow:ellipsis}}
+/* a hidden 8px placeholder dot pushed the popup photo 4px off its edge */
+.lcd .lcx-ph:has(img)::before{display:none}
+/* English heads break between words, never inside one */
+html[lang="en"] :is(h1,h2),html[lang="en"] :is(h1,h2) *{hyphens:manual!important;-webkit-hyphens:manual!important}
+</style>
 </body>
 </html>
