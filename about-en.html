@@ -378,15 +378,9 @@ location.replace(f.replace(/\.html$/,'-en.html')+location.search+location.hash)}
      and not a stack written into that part's rule. */
   --ff:"Narkiss Block","Assistant",system-ui,Arial,sans-serif;
 
-  --fs-h1:clamp(39.36px,6.11vw,104.96px);        /* 107  at 1440 · 40.6 at 390 (the ≤1180/≤640 steps reset it) */
-  --fs-h2:clamp(22.96px,3.2vw,47.56px);         /* 56.2 at 1440 · 28   at 390 */
-  --fs-name:clamp(19.8px,2.02vw,30.6px);      /* 32.4 at 1440 · 22   at 390 */
-  --fs-lede:clamp(17.5px,1.46vw,23px);    /* 21.0 at 1440 · 17.5 at 390 */
-  --fs-text:clamp(15px,1.11vw,17.5px);    /* 16.0 at 1440 · 15   at 390 */
   /* EVERY SECTION HEADING, ONE SIZE (2026-09-30, "שכל הכותרות של הסקשנים יהיו באותו
      הגודל מלבד ההירו"): the midpoint of the two it replaces - פתרונות' 3.9vw
      (too small) and the others' 7.4vw (too big). 81.4 at 1440. */
-  --fs-sec:clamp(24.6px,4.63vw,94.3px);
 
   /* ---- 4 · THE WEIGHTS, THE LEADING AND THE TRACKING.
      FOUR WEIGHTS, each one a role — which is what the page was already doing
@@ -3526,7 +3520,7 @@ h1 .rl::after{content:"";position:absolute;right:0;left:0;bottom:.02em;height:.0
    be wiped on the first tick; `nwrite` re-makes it each time instead. */
 .nm-suf{font-size:.52em;vertical-align:.42em;letter-spacing:var(--tr-body);margin-inline-start:.02em}
 /* the estimate sign on 900, at the unit's size and sitting on the figure's middle */
-.nm-pre{font-size:.52em;vertical-align:.3em;margin-inline-end:.06em}
+.nm-pre{font-size:var(--fs-h2);vertical-align:.3em;margin-inline-end:.06em}
 /* "מאז" rides where the + did, small and high on the figure's reading side -
    it is a Hebrew word and not a sign, so it takes a word space and not .02em. */
 .nm-year .nm-suf{margin-inline-start:.16em;letter-spacing:var(--tr-body)}
@@ -6804,7 +6798,6 @@ h1 .rl::after{content:"";position:absolute;right:0;left:0;bottom:.02em;height:.0
   .pz-copy{grid-column:1 / span 2}
   /* two squares wide here, and line 1 wraps at the 7.45vw of 2026-09-30:
      the old size holds it on one line */
-  :root{--fs-h1:clamp(36.08px,5.08vw,88.56px)}
   .pz-card{grid-column:3}
 }
 @media(max-width:820px){
@@ -6818,7 +6811,6 @@ h1 .rl::after{content:"";position:absolute;right:0;left:0;bottom:.02em;height:.0
   .pz-note .ns-list{margin-top:var(--sp-2)}
 }
 @media(max-width:640px){
-  :root{--fs-h1:clamp(27.88px,8.53vw,59.04px)}
 }
 @media(prefers-reduced-motion:reduce){
   .pz h1 .ch{opacity:1;transform:none;transition:none}
@@ -7272,7 +7264,7 @@ h1 .rl::after{content:"";position:absolute;right:0;left:0;bottom:.02em;height:.0
   transform:translate(-50%,-50%) scale(0);transition:transform .35s cubic-bezier(.34,1.56,.64,1) 1.1s}
 .ab.in .ab-pt{transform:translate(-50%,-50%) scale(1)}
 /* a touch smaller, 2026-10-06 ("טיפה קטנות יותר"): 88% of --fs-h1 */
-.ab .ab-h1{font-size:calc(var(--fs-h1) * .88);line-height:var(--lh-display)}
+.ab .ab-h1{font-size:var(--fs-sec);line-height:var(--lh-display)}
 .ab .ab-h1 .lt,.ab .ab-h1 .bd{font-weight:var(--w-bold);color:var(--ink);letter-spacing:var(--tr-head)}
 /* at this size the fat cut may break (the English one does) */
 .ab .ab-h1 .bd{white-space:normal}
@@ -7645,8 +7637,8 @@ h1 .rl::after{content:"";position:absolute;right:0;left:0;bottom:.02em;height:.0
   .ab5-m{container-type:inline-size}
   .ab5-go{padding:7cqi}
   .ab5-go .ar{height:7.4cqi}
-  .ab5-go b{font-size:5.2cqi}
-  .ab5-go small{margin-top:2.4cqi;font-size:max(12px,2.6cqi)}
+  .ab5-go b{font-size:var(--fs-name)}
+  .ab5-go small{margin-top:2.4cqi;font-size:var(--fs-note)}
 }
 /* TIGHTER GAPS (2026-10-01, "תצמצם את הרווחים בין הסקשנים" ... "צריך צמצום
    משמעותי" ... "תרווח טיפה"): this page's boundaries are 2 x --ab-air, 52% of
@@ -7816,7 +7808,6 @@ h1 .rl::after{content:"";position:absolute;right:0;left:0;bottom:.02em;height:.0
      its floor (--sp-6, already the inner hero's)
    · the bar: logo + burger only; צור קשר is the menu's last row (.m-ct) */
 @media(max-width:640px){
-  :root{--fs-h1:clamp(44.28px,14.27vw,85.28px);--fs-sec:clamp(41px,12.63vw,75.44px)}
 }
 @media(max-width:900px){
   #hero .ab-stage{height:100vh;height:100svh;min-height:560px}
@@ -10392,7 +10383,7 @@ html{font-size-adjust:ex-height .53}
 @media(min-width:641px) and (max-width:900px){.ft-foot{flex-direction:column;align-items:center;row-gap:var(--sp-2)}
   html[lang="en"] .ft-l a{flex-wrap:wrap}html[lang="en"] .ft-l bdi{white-space:nowrap}}
 /* about, English: the light line was cut by its own mask */
-@media(min-width:761px){html[lang="en"] .ab3-h{font-size:calc(var(--fs-sec) * .93)}}
+@media(min-width:901px){html[lang="en"] .ab3-h{width:max-content}}
 /* the people grid: three columns that share the width, and a long role wraps */
 @media(max-width:1240px){.z3-c .pp-n,.z3-c .pp-r{white-space:normal}}
 @media(min-width:601px) and (max-width:1240px){.rd-ps{grid-template-columns:repeat(3,minmax(0,1fr));column-gap:var(--sp-3)}
@@ -10402,7 +10393,7 @@ html{font-size-adjust:ex-height .53}
   #route .bcr-n,#route .bcr-t{overflow-wrap:anywhere}}
 @media(max-width:480px){#route .bcr-l li{padding:var(--sp-4) var(--sp-3)}}
 /* iOS zooms the page into a field under 16px */
-@media(max-width:820px){input:not([type=checkbox]):not([type=radio]),select,textarea{font-size:16px!important}}
+@media(max-width:820px){input:not([type=checkbox]):not([type=radio]),select,textarea{font-size:var(--fs-text)!important}}
 /* photo cards on a phone: a card grows with its words */
 @media(max-width:480px){#industries .ind-mos{grid-auto-rows:minmax(clamp(280px,72vw,360px),auto)}}
 @media(max-width:480px){#cold .tc-top{grid-template-columns:minmax(0,1fr)}#cold .tc-top > *{min-width:0}.btn:not(.btn-min) .btn-label{text-wrap:balance}}
@@ -10413,7 +10404,7 @@ html{font-size-adjust:ex-height .53}
   .lcd .lcx-ph{aspect-ratio:auto!important;height:100%!important;min-height:0!important}
   .lcd .lcd-x{position:sticky!important;justify-self:end;float:inline-end;top:12px!important}.lcd .lcd-h{padding-inline-end:44px!important}}
 /* the tracker's hint on a phone: smaller than the 16px a typed number needs, so the line fits */
-@media(max-width:480px){.pz-card .m-box input::placeholder{font-size:14px}.pz-card .m-box input:placeholder-shown{text-overflow:ellipsis}}
+@media(max-width:480px){.pz-card .m-box input::placeholder{font-size:var(--fs-note)}.pz-card .m-box input:placeholder-shown{text-overflow:ellipsis}}
 /* a hidden 8px placeholder dot pushed the popup photo 4px off its edge */
 .lcd .lcx-ph:has(img)::before{display:none}
 /* English heads break between words, never inside one */
@@ -10421,25 +10412,39 @@ html[lang="en"] :is(h1,h2),html[lang="en"] :is(h1,h2) *{hyphens:manual!important
 /* TYPE HOLDS ITS SIZE (2026-12-24): one unbroken scale from phone to desktop. It holds its laptop size
    down to a phone and only then eases, so narrowing the window never makes a word grow. */
 :root{
+  /* THE SITE'S TYPE SCALE - seven sizes, and every font-size on the site is one of them (1440 / 390):
+     h1   88 / 56  the homepage hero, the homepage figures
+     sec  67 / 49  every section title and every inner page's hero
+     h2   38 / 26  statements, story titles, large codes and figures
+     name 26 / 20  card and item names
+     lede 21 / 18  opening paragraphs, large buttons
+     text 16 / 16  running text, menus, links, fields
+     note 14 / 14  labels, tags, footnotes, dates
+     A new part takes one of these; no font-size of its own. */
   --fs-h1:clamp(44.28px,14.27vw,max(72px,min(6.11vw,104.96px)));
   --fs-sec:clamp(41px,12.63vw,max(54.6px,min(4.63vw,94.3px)));
-  --fs-h2:clamp(22.96px,5.34vw,max(37.8px,min(3.2vw,47.56px)));
-  --fs-name:clamp(19.8px,4.6vw,max(23.8px,min(2.02vw,30.6px)));
+  --fs-h2:clamp(25px,6.67vw,max(31px,min(2.64vw,50px)));
+  --fs-name:clamp(20px,5.1vw,max(23px,min(1.81vw,30px)));
   --fs-lede:clamp(17.5px,4.07vw,max(19px,min(1.46vw,23px)));
-  --fs-text:clamp(15px,3.5vw,max(16px,min(1.11vw,17.5px)))}
-@media(max-width:900px){.st-t{font-size:clamp(17.2px,5.3vw,calc(var(--fs-sec) * .5))}
-  .cv-t{font-size:clamp(17.8px,4.6vw,23.8px)}
-  .nm{--nm-cf:min(calc(var(--nm-fw) * .15),56px)}
-  #cold .tc-num{font-size:clamp(48px,13vw,52px)}}
-@media(min-width:901px){.nm{--nm-cf:max(calc(var(--nm-fw) * .0657),56px)}}
+  --fs-text:max(16px,min(1.11vw,17.5px));
+  --fs-note:14px}
+@media(max-width:900px){.st-t{font-size:var(--fs-h2)}
+  .cv-t{font-size:var(--fs-name)}
+  .nm{--nm-cf:var(--fs-h1)}
+  #cold .tc-num{font-size:var(--fs-sec)}}
+@media(min-width:901px){.nm{--nm-cf:var(--fs-h1)}}
 @media(max-width:760px){html[lang="en"] .ab3-h{font-size:min(var(--fs-sec),50.8px)}}
 /* the larger heads on a tablet break between words instead of pushing the page wide */
 @media(max-width:1180px){:is(h1,h2) > span,:is(h1,h2) > span > span{white-space:normal!important}
-  .ab5-go b{font-size:min(5.2cqi,23.8px)}}
+  .ab5-go b{font-size:var(--fs-name)}}
 @media(min-width:641px) and (max-width:1180px){#more .mo-n{white-space:normal;min-width:0}#more ul{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:1320px){.rd-ps .pp-r{white-space:normal}}
 @media(max-width:1180px){.ab5-ln{max-width:100%;margin-inline-end:0}}
 @media(min-width:641px) and (max-width:900px){.ft-foot .ft-rights{align-self:center!important;margin-inline:auto!important;order:0}}
+@media(max-width:360px){.ab5-go{padding:4cqi}.ab5-go b{font-size:var(--fs-text)}.ab5-go small{margin-top:1cqi;line-height:1.25}}
+/* five figure cards, always one height */
+@media(min-width:901px) and (max-width:1180px){.nm-c{aspect-ratio:auto;min-height:calc(var(--nm-fw) / 5)}}
+.pz-card .tc-form .m-btn,.cf .cf-btn,form .cf-btn,.pk-pan{font-size:var(--fs-text)}
 </style>
 <style>/* 24.12: the English footer columns are wider than the Hebrew ones and ran past the page margin below ~1600 */
 @media(min-width:1181px) and (max-width:1700px){.ft-cols{column-gap:var(--sp-5);grid-template-columns:repeat(4,minmax(min-content,auto))}.ft-l{white-space:normal}.ft-lbl{letter-spacing:.04em}}</style>
